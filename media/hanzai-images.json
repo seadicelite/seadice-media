@@ -1702,5 +1702,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/500px-Courtroom_European_Court_of_Human_Rights_02.JPG",
   "og": "https://hanzai.seadice.win/img/ideal-victim-emotional-demeanor.jpg",
   "local": true
+ },
+ "forgiveness-victim-wellbeing": {
+  "file": "File:HBM Happy Bench Monday (36263718542).jpg",
+  "src": "/img/forgiveness-victim-wellbeing.jpg",
+  "src640": "/img/forgiveness-victim-wellbeing-sm.jpg",
+  "w": 960,
+  "h": 640,
+  "alt": "山あいの湖のほとりにある、丸太のベンチ",
+  "artist": "Thank you for visiting my page from Canada",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HBM_Happy_Bench_Monday_(36263718542).jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/HBM_Happy_Bench_Monday_%2836263718542%29.jpg/960px-HBM_Happy_Bench_Monday_%2836263718542%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/HBM_Happy_Bench_Monday_%2836263718542%29.jpg/500px-HBM_Happy_Bench_Monday_%2836263718542%29.jpg",
+  "og": "https://hanzai.seadice.win/img/forgiveness-victim-wellbeing.jpg",
+  "local": true
  }
 }
