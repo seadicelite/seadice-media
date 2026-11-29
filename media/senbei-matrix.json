@@ -102,7 +102,8 @@
       "label": "醤油と焼き香",
       "cells": {
         "why": [
-          "soy-sauce-grilled-aroma-maillard"
+          "soy-sauce-grilled-aroma-maillard",
+          "rice-toasty-aroma-without-soy"
         ],
         "myth": [
           "dark-soy-sauce-saltier-myth"
