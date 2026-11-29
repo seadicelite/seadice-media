@@ -3853,5 +3853,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Montreal_Double_Red_Traffic_Light_Left_Arrow.jpg/960px-Montreal_Double_Red_Traffic_Light_Left_Arrow.jpg",
   "og": "https://umbra.seadice.win/img/refusal-cues-consent-body-language-research.jpg",
   "local": true
+ },
+ "couple-pet-bed-sharing-sleep-research": {
+  "file": "File:Human sleeping on a bed with a dog.jpg",
+  "src": "/img/couple-pet-bed-sharing-sleep-research.jpg",
+  "src640": "/img/couple-pet-bed-sharing-sleep-research-sm.jpg",
+  "w": 960,
+  "h": 720,
+  "alt": "ベッドで眠る犬",
+  "artist": "Edralis",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_sleeping_on_a_bed_with_a_dog.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Human_sleeping_on_a_bed_with_a_dog.jpg/960px-Human_sleeping_on_a_bed_with_a_dog.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Human_sleeping_on_a_bed_with_a_dog.jpg/500px-Human_sleeping_on_a_bed_with_a_dog.jpg",
+  "og": "https://umbra.seadice.win/img/couple-pet-bed-sharing-sleep-research.jpg",
+  "unconverted": true,
+  "local": true
  }
 }
