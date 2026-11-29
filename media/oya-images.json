@@ -1431,5 +1431,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/DSC_7517_Crisp_white_towels_neatly_rolled_on_a_freshly_made_bed_with_patterned_cushions_and_a_colorful_tiled_headboard_in_the_background.jpg/500px-DSC_7517_Crisp_white_towels_neatly_rolled_on_a_freshly_made_bed_with_patterned_cushions_and_a_colorful_tiled_headboard_in_the_background.jpg",
   "og": "https://oya.seadice.win/img/parent-care-short-stay-respite-og.jpg",
   "local": true
+ },
+ "parent-forgets-stove-burnt-pot": {
+  "file": "File:Percolator coffee and kettle on the stove top.jpg",
+  "src": "/img/parent-forgets-stove-burnt-pot.jpg",
+  "src640": "/img/parent-forgets-stove-burnt-pot-sm.jpg",
+  "w": 960,
+  "h": 720,
+  "alt": "ガスコンロにかけたやかんとコーヒーポット",
+  "artist": "Emily Allen",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Percolator_coffee_and_kettle_on_the_stove_top.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Percolator_coffee_and_kettle_on_the_stove_top.jpg/960px-Percolator_coffee_and_kettle_on_the_stove_top.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Percolator_coffee_and_kettle_on_the_stove_top.jpg/500px-Percolator_coffee_and_kettle_on_the_stove_top.jpg",
+  "og": "https://oya.seadice.win/img/parent-forgets-stove-burnt-pot.jpg",
+  "local": true
  }
 }

@@ -2403,5 +2403,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Money_box_in_Marksburg_castle.jpg/500px-Money_box_in_Marksburg_castle.jpg",
   "og": "https://ledger.seadice.win/img/kids-allowance-raise-request-tips.jpg",
   "local": true
+ },
+ "online-ad-recommendation-influence-checklist": {
+  "file": "File:Woman shops online with a small shopping cart and cash in a modern office setting during the afternoon.jpg",
+  "src": "/img/online-ad-recommendation-influence-checklist.jpg",
+  "src640": "/img/online-ad-recommendation-influence-checklist-sm.jpg",
+  "w": 960,
+  "h": 641,
+  "alt": "ノートパソコンでネット通販の画面を見る様子",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Woman_shops_online_with_a_small_shopping_cart_and_cash_in_a_modern_office_setting_during_the_afternoon.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Woman_shops_online_with_a_small_shopping_cart_and_cash_in_a_modern_office_setting_during_the_afternoon.jpg/960px-Woman_shops_online_with_a_small_shopping_cart_and_cash_in_a_modern_office_setting_during_the_afternoon.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Woman_shops_online_with_a_small_shopping_cart_and_cash_in_a_modern_office_setting_during_the_afternoon.jpg/500px-Woman_shops_online_with_a_small_shopping_cart_and_cash_in_a_modern_office_setting_during_the_afternoon.jpg",
+  "og": "https://ledger.seadice.win/img/online-ad-recommendation-influence-checklist.jpg",
+  "local": true
  }
 }

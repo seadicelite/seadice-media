@@ -3871,5 +3871,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Montreal_Double_Red_Traffic_Light_Left_Arrow.jpg/960px-Montreal_Double_Red_Traffic_Light_Left_Arrow.jpg",
   "og": "https://umbra.seadice.win/img/refusal-cues-consent-body-language-research.jpg",
   "local": true
+ },
+ "blood-type-compatibility-worry-research": {
+  "file": "File:Donated blood.jpg",
+  "src": "/img/blood-type-compatibility-worry-research.jpg",
+  "src640": "/img/blood-type-compatibility-worry-research-sm.jpg",
+  "w": 960,
+  "h": 643,
+  "alt": "ラベルの付いた献血の血液バッグ",
+  "artist": "Antonio from Mijas, España",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Donated_blood.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Donated_blood.jpg/960px-Donated_blood.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Donated_blood.jpg/500px-Donated_blood.jpg",
+  "og": "https://umbra.seadice.win/img/blood-type-compatibility-worry-research.jpg",
+  "local": true
  }
 }
