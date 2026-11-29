@@ -295,7 +295,9 @@
     "why": [
      "door-to-door-inspection-scam"
     ],
-    "prevent": [],
+    "prevent": [
+     "door-to-door-scam-target-selection"
+    ],
     "notice": [
      "door-to-door-inspection-scam"
     ],
