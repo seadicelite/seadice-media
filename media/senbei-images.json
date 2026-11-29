@@ -1133,5 +1133,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Borsch_04.jpg/500px-Borsch_04.jpg",
   "og": "https://senbei.seadice.win/img/senbei-eating-frequency-salt-intake.jpg",
   "local": true
+ },
+ "rice-toasty-aroma-without-soy": {
+  "file": "File:Spicy Puffed Rice - Badami, Bagalkot district - Karnataka - DSC 4046.jpg",
+  "src": "/img/rice-toasty-aroma-without-soy.jpg",
+  "src640": "/img/rice-toasty-aroma-without-soy-sm.jpg",
+  "w": 960,
+  "h": 640,
+  "alt": "香辛料で味付けした膨化米（インドの軽食）",
+  "artist": "Basavaraj M",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spicy_Puffed_Rice_-_Badami,_Bagalkot_district_-_Karnataka_-_DSC_4046.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Spicy_Puffed_Rice_-_Badami%2C_Bagalkot_district_-_Karnataka_-_DSC_4046.jpg/960px-Spicy_Puffed_Rice_-_Badami%2C_Bagalkot_district_-_Karnataka_-_DSC_4046.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Spicy_Puffed_Rice_-_Badami%2C_Bagalkot_district_-_Karnataka_-_DSC_4046.jpg/500px-Spicy_Puffed_Rice_-_Badami%2C_Bagalkot_district_-_Karnataka_-_DSC_4046.jpg",
+  "og": "https://senbei.seadice.win/img/rice-toasty-aroma-without-soy.jpg",
+  "local": true
  }
 }
