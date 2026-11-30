@@ -1720,5 +1720,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/HBM_Happy_Bench_Monday_%2836263718542%29.jpg/500px-HBM_Happy_Bench_Monday_%2836263718542%29.jpg",
   "og": "https://hanzai.seadice.win/img/forgiveness-victim-wellbeing.jpg",
   "local": true
+ },
+ "moral-superiority-illusion": {
+  "file": "File:Modern collapsible balance scale for jewellers 1.jpg",
+  "src": "/img/moral-superiority-illusion.jpg",
+  "src640": "/img/moral-superiority-illusion-sm.jpg",
+  "w": 960,
+  "h": 721,
+  "alt": "宝石の重さを量る、折りたたみ式の天びんばかり",
+  "artist": "W.carter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Modern_collapsible_balance_scale_for_jewellers_1.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Modern_collapsible_balance_scale_for_jewellers_1.jpg/960px-Modern_collapsible_balance_scale_for_jewellers_1.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Modern_collapsible_balance_scale_for_jewellers_1.jpg/500px-Modern_collapsible_balance_scale_for_jewellers_1.jpg",
+  "og": "https://hanzai.seadice.win/img/moral-superiority-illusion.jpg",
+  "local": true
  }
 }
