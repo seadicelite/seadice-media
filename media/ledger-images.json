@@ -2421,5 +2421,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Woman_shops_online_with_a_small_shopping_cart_and_cash_in_a_modern_office_setting_during_the_afternoon.jpg/500px-Woman_shops_online_with_a_small_shopping_cart_and_cash_in_a_modern_office_setting_during_the_afternoon.jpg",
   "og": "https://ledger.seadice.win/img/online-ad-recommendation-influence-checklist.jpg",
   "local": true
+ },
+ "spending-satisfaction-fade-self-check": {
+  "file": "File:Hand bags on sale in Tulshibaug.jpg",
+  "src": "/img/spending-satisfaction-fade-self-check.jpg",
+  "src640": "/img/spending-satisfaction-fade-self-check-sm.jpg",
+  "w": 960,
+  "h": 720,
+  "alt": "色とりどりのバッグが並ぶ露店",
+  "artist": "Meghavbafana",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hand_bags_on_sale_in_Tulshibaug.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Hand_bags_on_sale_in_Tulshibaug.jpg/960px-Hand_bags_on_sale_in_Tulshibaug.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Hand_bags_on_sale_in_Tulshibaug.jpg/500px-Hand_bags_on_sale_in_Tulshibaug.jpg",
+  "og": "https://ledger.seadice.win/img/spending-satisfaction-fade-self-check.jpg",
+  "local": true
  }
 }
