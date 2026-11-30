@@ -3943,5 +3943,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/It%27s_no_Picnic%2C_Yosemite_National_Park_2015_%2831456679922%29.jpg/500px-It%27s_no_Picnic%2C_Yosemite_National_Park_2015_%2831456679922%29.jpg",
   "og": "https://umbra.seadice.win/img/friends-first-relationship-lasting-research.jpg",
   "local": true
+ },
+ "childfree-couple-satisfaction-research": {
+  "file": "File:DFC 2136 A quiet sunlit beach with an empty umbrella and two chairs set up on the sand while a few distant figures walk along the shoreline.jpg",
+  "src": "/img/childfree-couple-satisfaction-research.jpg",
+  "src640": "/img/childfree-couple-satisfaction-research-sm.jpg",
+  "w": 960,
+  "h": 640,
+  "alt": "誰もいない朝の砂浜に並んだビーチチェア",
+  "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DFC_2136_A_quiet_sunlit_beach_with_an_empty_umbrella_and_two_chairs_set_up_on_the_sand_while_a_few_distant_figures_walk_along_the_shoreline.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/DFC_2136_A_quiet_sunlit_beach_with_an_empty_umbrella_and_two_chairs_set_up_on_the_sand_while_a_few_distant_figures_walk_along_the_shoreline.jpg/960px-DFC_2136_A_quiet_sunlit_beach_with_an_empty_umbrella_and_two_chairs_set_up_on_the_sand_while_a_few_distant_figures_walk_along_the_shoreline.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/DFC_2136_A_quiet_sunlit_beach_with_an_empty_umbrella_and_two_chairs_set_up_on_the_sand_while_a_few_distant_figures_walk_along_the_shoreline.jpg/500px-DFC_2136_A_quiet_sunlit_beach_with_an_empty_umbrella_and_two_chairs_set_up_on_the_sand_while_a_few_distant_figures_walk_along_the_shoreline.jpg",
+  "og": "https://umbra.seadice.win/img/childfree-couple-satisfaction-research.jpg",
+  "local": true
  }
 }
