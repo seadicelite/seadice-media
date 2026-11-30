@@ -106,6 +106,17 @@ def _is_real_image(url):
         with urllib.request.urlopen(r, timeout=15) as resp:
             head = resp.read(16)
         return head.startswith(b"\xff\xd8") or head.startswith(b"\x89PNG") or head[8:12] == b"WEBP"
+    except urllib.error.HTTPError as e:
+        # upload.wikimedia.org は urllib(HTTP/1.1) だけをロボット判定で429にすることがある。
+        # curl(HTTP/2) は通ることがあるため、同じ共有egressプロキシ対処(search()参照)をここにも適用する(2026-11-30〜)。
+        if e.code != 429:
+            return False
+        try:
+            out = subprocess.run(["curl", "-fsS", "-A", UA, "--max-time", "15", url], capture_output=True, check=True)
+            head = out.stdout[:16]
+            return head.startswith(b"\xff\xd8") or head.startswith(b"\x89PNG") or head[8:12] == b"WEBP"
+        except Exception:  # noqa: BLE001
+            return False
     except Exception:  # noqa: BLE001
         return False
 
