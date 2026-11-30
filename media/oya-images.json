@@ -1449,5 +1449,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Percolator_coffee_and_kettle_on_the_stove_top.jpg/500px-Percolator_coffee_and_kettle_on_the_stove_top.jpg",
   "og": "https://oya.seadice.win/img/parent-forgets-stove-burnt-pot.jpg",
   "local": true
+ },
+ "parent-forgets-to-take-medicine": {
+  "file": "File:2023 Kasetka z lekami.jpg",
+  "src": "/img/parent-forgets-to-take-medicine.webp",
+  "src640": "/img/parent-forgets-to-take-medicine-sm.webp",
+  "w": 960,
+  "h": 664,
+  "alt": "曜日ごとに分けた薬のケース",
+  "artist": "Jacek Halicki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Kasetka_z_lekami.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/2023_Kasetka_z_lekami.jpg/960px-2023_Kasetka_z_lekami.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/2023_Kasetka_z_lekami.jpg/500px-2023_Kasetka_z_lekami.jpg",
+  "og": "https://oya.seadice.win/img/parent-forgets-to-take-medicine-og.jpg",
+  "local": true
  }
 }
