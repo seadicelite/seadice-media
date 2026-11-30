@@ -1651,5 +1651,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/First_Proof_%2837953048%29.jpg/500px-First_Proof_%2837953048%29.jpg",
   "og": "https://neuro.seadice.win/img/correcting-misinformation.jpg",
   "local": true
+ },
+ "gacha-loot-box": {
+  "file": "File:Venice, Museo Correr, pile of coins.jpg",
+  "src": "/img/gacha-loot-box.webp",
+  "src640": "/img/gacha-loot-box-sm.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "積み重なった硬貨",
+  "artist": "Armin Kleiner",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Venice,_Museo_Correr,_pile_of_coins.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Venice%2C_Museo_Correr%2C_pile_of_coins.jpg/960px-Venice%2C_Museo_Correr%2C_pile_of_coins.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Venice%2C_Museo_Correr%2C_pile_of_coins.jpg/500px-Venice%2C_Museo_Correr%2C_pile_of_coins.jpg",
+  "og": "https://neuro.seadice.win/img/gacha-loot-box-og.jpg",
+  "local": true
  }
 }
