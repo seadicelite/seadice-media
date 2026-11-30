@@ -1264,5 +1264,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Pens%2C_quill_%2851360558449%29.jpg/500px-Pens%2C_quill_%2851360558449%29.jpg",
   "og": "https://tetsugaku.seadice.win/img/hume-is-ought-problem.jpg",
   "local": true
+ },
+ "aquinas-five-ways": {
+  "file": "File:Paintings of Thomas Aquinas and Saint Catherine of Siena in Collégiale Sainte-Marthe de Tarascon 01.jpg",
+  "src": "/img/aquinas-five-ways.jpg",
+  "src640": "/img/aquinas-five-ways-sm.jpg",
+  "w": 960,
+  "h": 720,
+  "alt": "教会に飾られたトマス・アクィナスとシエナのカタリナの絵画",
+  "artist": "Olivier",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Paintings_of_Thomas_Aquinas_and_Saint_Catherine_of_Siena_in_Coll%C3%A9giale_Sainte-Marthe_de_Tarascon_01.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Paintings_of_Thomas_Aquinas_and_Saint_Catherine_of_Siena_in_Coll%C3%A9giale_Sainte-Marthe_de_Tarascon_01.jpg/960px-Paintings_of_Thomas_Aquinas_and_Saint_Catherine_of_Siena_in_Coll%C3%A9giale_Sainte-Marthe_de_Tarascon_01.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Paintings_of_Thomas_Aquinas_and_Saint_Catherine_of_Siena_in_Coll%C3%A9giale_Sainte-Marthe_de_Tarascon_01.jpg/500px-Paintings_of_Thomas_Aquinas_and_Saint_Catherine_of_Siena_in_Coll%C3%A9giale_Sainte-Marthe_de_Tarascon_01.jpg",
+  "og": "https://tetsugaku.seadice.win/img/aquinas-five-ways.jpg",
+  "local": true
  }
 }
