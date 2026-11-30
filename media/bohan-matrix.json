@@ -43,7 +43,8 @@
     ],
     "why": [
      "burglar-target-selection-5-minutes",
-     "repeat-burglary-victimization"
+     "repeat-burglary-victimization",
+     "burglar-decision-occupied-vacant-home"
     ],
     "prevent": [
      "window-glass-breaking-burglary",

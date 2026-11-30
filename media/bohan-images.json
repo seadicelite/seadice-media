@@ -1800,5 +1800,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Door_lock.jpg/500px-Door_lock.jpg",
   "og": "https://bohan.seadice.win/img/door-to-door-scam-target-selection-og.jpg",
   "local": true
+ },
+ "burglar-decision-occupied-vacant-home": {
+  "file": "File:Newport, Rhode Island, USA (8748663039).jpg",
+  "src": "/img/burglar-decision-occupied-vacant-home.jpg",
+  "src640": "/img/burglar-decision-occupied-vacant-home-sm.jpg",
+  "w": 960,
+  "h": 639,
+  "alt": "丘の上に建つ大きな石造りの住宅の外観",
+  "artist": "Martin de Lusenet from Heemskerk, Netherlands",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Newport,_Rhode_Island,_USA_(8748663039).jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Newport%2C_Rhode_Island%2C_USA_%288748663039%29.jpg/960px-Newport%2C_Rhode_Island%2C_USA_%288748663039%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Newport%2C_Rhode_Island%2C_USA_%288748663039%29.jpg/500px-Newport%2C_Rhode_Island%2C_USA_%288748663039%29.jpg",
+  "og": "https://bohan.seadice.win/img/burglar-decision-occupied-vacant-home.jpg",
+  "local": true
  }
 }
