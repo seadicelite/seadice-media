@@ -637,5 +637,14 @@
   "slugs": [
    "ex-thoughts-suppression-rebound-research"
   ]
+ },
+ {
+  "id": "childfree",
+  "term": "チャイルドフリー",
+  "en": "Childfree",
+  "def": "子どもを望めないのではなく、自分の意思で子どもを持たないことを選んだ人・夫婦を指す言葉。子を望みながら持てない「チャイルドレス」とは区別される。",
+  "slugs": [
+   "childfree-couple-satisfaction-research"
+  ]
  }
 ]
