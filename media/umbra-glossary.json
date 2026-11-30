@@ -637,5 +637,14 @@
   "slugs": [
    "childfree-couple-satisfaction-research"
   ]
+ },
+ {
+  "id": "intergenerational-transmission-of-divorce",
+  "term": "離婚の世代間伝達",
+  "en": "Intergenerational transmission of divorce",
+  "def": "親の離婚や関係の破局の経験が、子ども自身の交際・結婚関係の破局のしやすさと関連して見える現象を指す研究用語。遺伝的な要因も一部関わるとされる。",
+  "slugs": [
+   "parental-divorce-own-divorce-risk-research"
+  ]
  }
 ]
