@@ -3925,5 +3925,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/It%27s_no_Picnic%2C_Yosemite_National_Park_2015_%2831456679922%29.jpg/500px-It%27s_no_Picnic%2C_Yosemite_National_Park_2015_%2831456679922%29.jpg",
   "og": "https://umbra.seadice.win/img/friends-first-relationship-lasting-research.jpg",
   "local": true
+ },
+ "parental-divorce-own-divorce-risk-research": {
+  "file": "File:Our rings!.jpg",
+  "src": "/img/parental-divorce-own-divorce-risk-research.jpg",
+  "src640": "/img/parental-divorce-own-divorce-risk-research-sm.jpg",
+  "w": 960,
+  "h": 720,
+  "alt": "重なる2つの結婚指輪",
+  "artist": "Abulic Monkey from Birmingham, UK",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Our_rings!.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Our_rings%21.jpg/960px-Our_rings%21.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Our_rings%21.jpg/500px-Our_rings%21.jpg",
+  "og": "https://umbra.seadice.win/img/parental-divorce-own-divorce-risk-research.jpg",
+  "local": true
  }
 }
