@@ -400,7 +400,8 @@
      "donation-identifiable-victim"
     ],
     "notice": [
-     "spending-happiness-reflection-check"
+     "spending-happiness-reflection-check",
+     "spending-satisfaction-fade-self-check"
     ],
     "fix": [
      "time-over-money-happiness",
