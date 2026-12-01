@@ -139,6 +139,7 @@ AI時代の子育てはSEADICE(https://seadice.win/)が運営する、無料・�
 - [子どもの写真をAIで性的に加工される被害が心配。写真を守るだけでなく、打ち明けられる関係を先に作る](https://kosodate.seadice.win/ai-deepfake-child-photo-sexual-image/): 普通の写真からも作られるため、写真の管理だけでは防げない。被害を話さなかった理由の最多は「家族に叱られると思った」。先に伝えておく一言を整理。
 - [AIの性的・暴力的な返答から子どもを守るには？フィルターと年齢制限だけでは防げない理由](https://kosodate.seadice.win/ai-sexual-violent-content-filter-age-limit/): AIとの性的なやりとりは12歳未満ほど多く、年齢確認は人気AIの25個中9個だけ。フィルターの効果も小さかった。設定に加えて親子で話せる関係が守りの中心になります。
 - [AI搭載の知育おもちゃ・スピーカーが子どもの声を録音している。プライバシーのリスクは？](https://kosodate.seadice.win/ai-smart-toy-voice-privacy/): 調査したスマートトイ11製品すべてが個人情報を収集しており、9製品は第三者とデータを共有していました。
+- [子どもが「裸の写真を送って」と言われたら？相手は知り合いのことも多い。断り方と相談先を前もって話しておく](https://kosodate.seadice.win/child-nude-photo-request-how-to-refuse/): 米国の調査では18歳までに約10人に1人が性的な画像を強く求められていた。相手は知り合いが多め。断り方と「叱らない」約束を先に伝える。
 - [子どもがAIに個人情報を入力してしまったら？履歴の削除と学習オフ、親子でやること](https://kosodate.seadice.win/child-told-ai-name-school-privacy/): 責めずに何を入れたかを聞き、会話を削除して学習に使う設定をオフに。Gemini・Claude・Copilotの消し方と消えるまでの期間を公式ヘルプで確認（2026-11-12）。消しても残る場合があります。
 - [子どものサイバーいじめ、親はどう気づく？サインと家庭でできる対策](https://kosodate.seadice.win/cyberbullying-children-parent-awareness/): SNSやゲームのチャットでのトラブルは親から見えにくいもの。気づく手がかりと家庭でできる対策を研究データで紹介します。
 - [ネットいじめはどれくらい起きている？小中高の件数は11年で約3.1倍、心への影響の研究も](https://kosodate.seadice.win/cyberbullying-statistics-mental-health-effects/): 学校が把握したネットいじめは2024年度に27,365件で、高校ではいじめの13.9%。被害は落ち込みや死にたい気持ちとの関連が研究で報告されている。
