@@ -1,5 +1,14 @@
 [
  {
+  "id": "coparenting",
+  "term": "共同育児(コペアレンティング)",
+  "en": "Coparenting",
+  "def": "夫婦や親どうしが、子育てをどれだけ協力して行えているかを表す言葉。方針の一致だけでなく、互いの育児への支え合いや、子どもの前での対立の少なさなども含む。",
+  "slugs": [
+   "parenting-disagreement-marital-satisfaction-research"
+  ]
+ },
+ {
   "id": "pair-bonding",
   "term": "ペアボンディング",
   "en": "Pair bonding",
