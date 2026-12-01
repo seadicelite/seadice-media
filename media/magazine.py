@@ -18,7 +18,7 @@ main.mag{padding-top:132px}
 .feat svg.bg{position:absolute;right:-30px;top:-20px;width:260px;height:260px;fill:var(--c);opacity:.18}
 .feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .feat .sh{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.78))}
-.feat .in{position:relative;padding:22px 24px}.feat .tag{background:var(--bg)}.feat h2{font-size:clamp(22px,4.2vw,30px);line-height:1.4;margin:10px 0 8px;font-weight:800}.feat p{font-size:14px;opacity:.88;max-width:560px}
+.feat .in{position:relative;padding:22px 24px}.feat .kick{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--bg);background:var(--accent);border-radius:4px;padding:2px 9px;margin-right:8px}.feat .tag{background:var(--bg)}.feat h2{font-size:clamp(22px,4.2vw,30px);line-height:1.4;margin:10px 0 8px;font-weight:800}.feat p{font-size:14px;opacity:.88;max-width:560px}
 .side{display:flex;flex-direction:column;gap:10px}.side h3{font-size:12px;letter-spacing:.14em;color:var(--muted)}
 .srow{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--text)}.srow:hover{border-color:var(--accent)}.srow .t{font-size:14.5px;font-weight:700;line-height:1.5;margin-top:6px}.srow time{font-size:12px;color:var(--muted)}
 .tiles{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-bottom:44px}@media(min-width:760px){.tiles{grid-template-columns:repeat(3,1fr)}}
@@ -58,7 +58,8 @@ def render(cfg, posts, cats, images, types, img_url, card):
     ticker_html = ticker(cfg, posts)
 
     # ヒーロー
-    feat = next((p for p in posts if p.get("featured")), posts[0] if posts else None)
+    # 今日の1本: 日付シードで並べた先頭（featured の固定はやめ、記事が増えない日もトップが毎日変わって見えるようにする）
+    feat = posts[0] if posts else None
     hero = ""
     if feat:
         c = cat(feat)
@@ -66,7 +67,7 @@ def render(cfg, posts, cats, images, types, img_url, card):
         bg = f'<img src="{img_url(im, 960, 540)}" alt="{E(im["alt"], quote=True)}" width="960" height="540"><span class="sh"></span>' if im else f'<svg class="bg" viewBox="0 0 24 24"><path d="{c["icon"]}"/></svg><span class="sh"></span>'
         others = [p for p in posts if p is not feat][:4]
         side = "".join(f'<a class="srow" href="/{p["slug"]}/">{tag(p)}<p class="t">{E(p["title"])}</p></a>' for p in others)
-        hero = (f'<div class="mhero"><a class="feat" style="--c:{c["color"]}" href="/{feat["slug"]}/">{bg}<div class="in">{tag(feat)}'
+        hero = (f'<div class="mhero"><a class="feat" style="--c:{c["color"]}" href="/{feat["slug"]}/">{bg}<div class="in"><span class="kick">今日の1本</span>{tag(feat)}'
                 f'<h2>{E(feat["title"])}</h2><p>{E(feat["summary"])}</p></div></a><div class="side"><h3>PICK UP</h3>{side}</div></div>')
 
     # カテゴリタイル
