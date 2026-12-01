@@ -1282,5 +1282,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Paintings_of_Thomas_Aquinas_and_Saint_Catherine_of_Siena_in_Coll%C3%A9giale_Sainte-Marthe_de_Tarascon_01.jpg/500px-Paintings_of_Thomas_Aquinas_and_Saint_Catherine_of_Siena_in_Coll%C3%A9giale_Sainte-Marthe_de_Tarascon_01.jpg",
   "og": "https://tetsugaku.seadice.win/img/aquinas-five-ways.jpg",
   "local": true
+ },
+ "bergson-duration": {
+  "file": "File:Henri Bergson 2.jpg",
+  "src": "/img/bergson-duration.jpg",
+  "src640": "/img/bergson-duration-sm.jpg",
+  "w": 960,
+  "h": 960,
+  "alt": "アンリ・ベルクソンの肖像写真",
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Henri_Bergson_2.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Henri_Bergson_2.jpg/960px-Henri_Bergson_2.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Henri_Bergson_2.jpg/500px-Henri_Bergson_2.jpg",
+  "og": "https://tetsugaku.seadice.win/img/bergson-duration.jpg",
+  "local": true
  }
 }
