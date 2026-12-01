@@ -177,7 +177,8 @@
           "crunch-sound-and-taste"
         ],
         "make": [
-          "moisture-crunch-sound-liking"
+          "moisture-crunch-sound-liking",
+          "okara-fiber-senbei-crunch-sound"
         ],
         "data": [
           "senbei-crunch-sound-measured"
