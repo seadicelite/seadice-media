@@ -88,6 +88,9 @@ def write_feed(cfg, posts, outdir):
         f.write_text(body)
 
 
+TODAY_CSS = ".today{position:relative;display:flex;align-items:flex-end;min-height:260px;margin:0 0 36px;border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);border:1px solid var(--border);background:linear-gradient(140deg,color-mix(in srgb,var(--c) 40%,var(--bg)),color-mix(in srgb,var(--c) 8%,var(--bg)))}.today img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.today .sh{position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,rgba(0,0,0,.8))}.today>svg{position:absolute;right:-24px;top:-16px;width:220px;height:220px;fill:var(--c);opacity:.18}.today .in{position:relative;padding:20px 22px}.today.ph .in{color:#fff}.today .tag{background:var(--bg)}.today h2{font-size:clamp(20px,4.6vw,28px);line-height:1.4;margin:10px 0 6px;font-weight:800}.today p{font-size:14px;opacity:.9;max-width:600px}.kick{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--bg);background:var(--accent);border-radius:4px;padding:2px 9px;margin-right:8px}"
+
+
 def build(slug, preview=None):
     cfg = json.loads((ROOT / f"media/{slug}.json").read_text())
     pf = ROOT / (f"media/{slug}-posts.sample.json" if preview else f"media/{slug}-posts.json")
@@ -115,7 +118,17 @@ def build(slug, preview=None):
     has = {p["category"] for p in posts}  # 記事がまだ無いカテゴリはハブページが作られないので、トップの見出しへ飛ばす（404を避ける）
     chref = lambda n, v: f'/category/{v["id"]}/' if n in has else f'/#c-{v["id"]}'
     chips = "".join(f'<a class="chip" href="{chref(n, v)}" style="--c:{v["color"]}"><svg viewBox="0 0 24 24"><path d="{v["icon"]}"/></svg>{html.escape(n)}</a>' for n, v in cats.items())
-    latest = "".join(card(p, cats, images, types) for p in posts[:12]) or '<p class="empty">記事を準備中です。</p>'
+    # 今日の1本: 日付シードで並べた先頭を大きく出す（記事が増えない日もトップが毎日変わって見える）
+    today = posts[0] if posts else None
+    today_html = ""
+    if today:
+        tc = cats.get(today["category"], {"color": "#64748b", "icon": ICONS["dot"]})
+        ti = images.get(today["slug"])
+        tbg = (f'<img src="{img_url(ti, 960, 540)}" alt="{html.escape(ti["alt"], quote=True)}" width="960" height="540"><span class="sh"></span>' if ti
+               else f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{tc["icon"]}"/></svg>')
+        today_html = (f'<a class="today{" ph" if ti else ""}" style="--c:{tc["color"]}" href="/{today["slug"]}/">{tbg}<div class="in"><span class="kick">今日の1本</span>'
+                      f'<span class="tag" style="--c:{tc["color"]}">{html.escape(today["category"])}</span><h2>{html.escape(today["title"])}</h2><p>{html.escape(today["summary"])}</p></div></a>')
+    latest = "".join(card(p, cats, images, types) for p in posts[1:13]) or '<p class="empty">記事を準備中です。</p>'
     secs = ""
     # catLimit があればトップのカテゴリ欄はその本数までにし、残りはカテゴリページへ送る（スマホで縦に長くなりすぎるのを防ぐ）
     cat_limit = cfg.get("catLimit")
@@ -130,6 +143,9 @@ def build(slug, preview=None):
     if mag:
         import magazine
         ticker_html, body_html = magazine.render(cfg, posts, cats, images, types, img_url, card)
+        # 今日の1本（ヒーロー）はツール一覧より上、タイトルのすぐ下に出す
+        cut = body_html.find('<h2 class="sec">CATEGORIES')
+        mag_hero, body_html = (body_html[:cut], body_html[cut:]) if body_html.startswith('<div class="mhero">') and cut > 0 else ("", body_html)
         extra_css = magazine.EXTRA_CSS
         secs_html = secs.replace('<section id="c-', '<section style="margin-top:8px" id="c-')
     elif cfg.get("layout") == "hub":
@@ -179,7 +195,7 @@ def build(slug, preview=None):
 <meta name="twitter:card" content="summary">
 {favicon_tag(cfg, theme)}
 <script type="application/ld+json">{ld}</script>
-<style>{CSS % theme}{extra_css if mag or cfg.get("layout") == "hub" else ""}{toolbox.CSS if tb_top else ""}{tick_css}{cfg.get("extraCss", "")}</style>
+<style>{CSS % theme}{extra_css if mag or cfg.get("layout") == "hub" else ""}{toolbox.CSS if tb_top else ""}{tick_css}{"" if mag else TODAY_CSS}{cfg.get("extraCss", "")}</style>
 </head>
 <body>
 <nav class="top">
@@ -187,7 +203,7 @@ def build(slug, preview=None):
   <a href="/" class="r">{html.escape(name)}</a>
 </nav>
 {ticker_html}<main{' class="mag"' if mag else ''}>
-  {(cfg.get("mastheadHtml") or f'<div class="maghead"><h1>{html.escape(name)}</h1><p class="tagline">{html.escape(tagline)}</p></div>').replace("%NAME%", html.escape(name)).replace("%TAGLINE%", html.escape(tagline)).replace("%LEAD%", html.escape(cfg.get("lead", ""))).replace("%POSTS%", str(len(posts))).replace("%CATS%", str(len(cats))).replace("%UPDATED%", max((p["date"] for p in posts), default="")) + tb_top if mag else ''}{'' if mag else (cfg.get("mastheadHtml") or f'<div class="hero"><h1>{html.escape(name)}</h1><p class="tagline">{html.escape(tagline)}</p><p class="lead">{html.escape(lead)}</p></div>').replace("%NAME%", html.escape(name)).replace("%TAGLINE%", html.escape(tagline)).replace("%LEAD%", html.escape(lead)).replace("%POSTS%", str(len(posts))).replace("%CATS%", str(len(cats))).replace("%UPDATED%", max((p["date"] for p in posts), default="")) + tb_top + pick}
+  {(cfg.get("mastheadHtml") or f'<div class="maghead"><h1>{html.escape(name)}</h1><p class="tagline">{html.escape(tagline)}</p></div>').replace("%NAME%", html.escape(name)).replace("%TAGLINE%", html.escape(tagline)).replace("%LEAD%", html.escape(cfg.get("lead", ""))).replace("%POSTS%", str(len(posts))).replace("%CATS%", str(len(cats))).replace("%UPDATED%", max((p["date"] for p in posts), default="")) + mag_hero + tb_top if mag else ''}{'' if mag else (cfg.get("mastheadHtml") or f'<div class="hero"><h1>{html.escape(name)}</h1><p class="tagline">{html.escape(tagline)}</p><p class="lead">{html.escape(lead)}</p></div>').replace("%NAME%", html.escape(name)).replace("%TAGLINE%", html.escape(tagline)).replace("%LEAD%", html.escape(lead)).replace("%POSTS%", str(len(posts))).replace("%CATS%", str(len(cats))).replace("%UPDATED%", max((p["date"] for p in posts), default="")) + today_html + tb_top + pick}
   {body_html + secs_html if mag else secs}
   {faq_html}
   {trust_html}
