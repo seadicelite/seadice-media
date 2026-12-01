@@ -991,7 +991,7 @@
   "src640": "/img/death-penalty-deterrence-sm.webp",
   "w": 960,
   "h": 232,
-  "alt": "誰もいない法廷",
+  "alt": "馬蹄の飾りが並ぶ古い法廷の内部",
   "artist": "Bjengles3",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1737,6 +1737,24 @@
   "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Modern_collapsible_balance_scale_for_jewellers_1.jpg/960px-Modern_collapsible_balance_scale_for_jewellers_1.jpg",
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Modern_collapsible_balance_scale_for_jewellers_1.jpg/500px-Modern_collapsible_balance_scale_for_jewellers_1.jpg",
   "og": "https://hanzai.seadice.win/img/moral-superiority-illusion.jpg",
+  "local": true
+ },
+ "gruesome-photos-jury-decisions": {
+  "file": "File:Horseshoes and Courtroom - geograph.org.uk - 5080978.jpg",
+  "src": "/img/gruesome-photos-jury-decisions.jpg",
+  "src640": "/img/gruesome-photos-jury-decisions-sm.jpg",
+  "w": 960,
+  "h": 640,
+  "alt": "馬蹄の飾りが並ぶ古い法廷の内部",
+  "artist": "Bob Harvey",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Horseshoes_and_Courtroom_-_geograph.org.uk_-_5080978.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Horseshoes_and_Courtroom_-_geograph.org.uk_-_5080978.jpg/960px-Horseshoes_and_Courtroom_-_geograph.org.uk_-_5080978.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Horseshoes_and_Courtroom_-_geograph.org.uk_-_5080978.jpg/500px-Horseshoes_and_Courtroom_-_geograph.org.uk_-_5080978.jpg",
+  "og": "https://hanzai.seadice.win/img/gruesome-photos-jury-decisions.jpg",
   "local": true
  }
 }
