@@ -139,7 +139,9 @@
           "homo-floresiensis"
         ],
         "see": [],
-        "odd": [],
+        "odd": [
+          "human-bottleneck"
+        ],
         "history": [
           "denisovan-discovery"
         ]
