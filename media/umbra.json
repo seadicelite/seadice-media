@@ -1,6 +1,6 @@
 {
  "readCheck": true,
- "enabled": true,
+ "enabled": false,
  "publish": "auto",
  "slug": "umbra",
  "siteType": "article",

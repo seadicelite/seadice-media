@@ -1,5 +1,13 @@
 [
  {
+  "slug": "bergson-duration",
+  "category": "現代思想",
+  "type": "guide",
+  "date": "2026-12-01",
+  "title": "ベルクソンの「持続」とは？ 時計の時間と生きられる時間はどう違うか",
+  "summary": "時計で均等に区切る時間と、意識が質を変えながら流れる経験の時間の違いを、メロディーの例と現代の時間知覚研究から解説します。"
+ },
+ {
   "slug": "aquinas-five-ways",
   "category": "古代・中世哲学",
   "type": "guide",
