@@ -1137,5 +1137,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Barley_Seeds.jpg/500px-Barley_Seeds.jpg",
   "og": "https://senbei.seadice.win/img/barley-mix-senbei-hardness-liking-og.jpg",
   "local": true
+ },
+ "okara-fiber-senbei-crunch-sound": {
+  "file": "File:Soy Okara (8723752108).jpg",
+  "src": "/img/okara-fiber-senbei-crunch-sound.jpg",
+  "src640": "/img/okara-fiber-senbei-crunch-sound-sm.jpg",
+  "w": 960,
+  "h": 640,
+  "alt": "天板に広げたおから（豆乳をしぼった後の大豆のかす）",
+  "artist": "Veganbaking.net from USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Soy_Okara_(8723752108).jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Soy_Okara_%288723752108%29.jpg/960px-Soy_Okara_%288723752108%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Soy_Okara_%288723752108%29.jpg/500px-Soy_Okara_%288723752108%29.jpg",
+  "og": "https://senbei.seadice.win/img/okara-fiber-senbei-crunch-sound.jpg",
+  "local": true
  }
 }
