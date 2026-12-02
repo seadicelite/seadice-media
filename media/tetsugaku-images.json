@@ -1300,5 +1300,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Henri_Bergson_2.jpg/500px-Henri_Bergson_2.jpg",
   "og": "https://tetsugaku.seadice.win/img/bergson-duration.jpg",
   "local": true
+ },
+ "anselm-ontological-argument": {
+  "file": "File:Detail, St Anselm Window, Canterbury Cathedral - geograph.org.uk - 3819979.jpg",
+  "src": "/img/anselm-ontological-argument.jpg",
+  "src640": "/img/anselm-ontological-argument-sm.jpg",
+  "w": 960,
+  "h": 742,
+  "alt": "カンタベリー大聖堂のアンセルムスを描いたステンドグラス",
+  "artist": "Julian P Guffogg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Detail,_St_Anselm_Window,_Canterbury_Cathedral_-_geograph.org.uk_-_3819979.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Detail%2C_St_Anselm_Window%2C_Canterbury_Cathedral_-_geograph.org.uk_-_3819979.jpg/960px-Detail%2C_St_Anselm_Window%2C_Canterbury_Cathedral_-_geograph.org.uk_-_3819979.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Detail%2C_St_Anselm_Window%2C_Canterbury_Cathedral_-_geograph.org.uk_-_3819979.jpg/500px-Detail%2C_St_Anselm_Window%2C_Canterbury_Cathedral_-_geograph.org.uk_-_3819979.jpg",
+  "og": "https://tetsugaku.seadice.win/img/anselm-ontological-argument.jpg",
+  "local": true
  }
 }

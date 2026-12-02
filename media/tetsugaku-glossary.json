@@ -383,6 +383,15 @@
   ]
  },
  {
+  "id": "sonzaironteki-shomei",
+  "term": "存在論的証明",
+  "en": "Ontological argument",
+  "def": "神を「それより大きいものを考えられないもの」と定義し、そのものが頭の中だけでなく現実にも存在するはずだと、概念の中身だけから論じた証明です。観察や経験に頼らない点が特徴です。",
+  "slugs": [
+   "anselm-ontological-argument"
+  ]
+ },
+ {
   "id": "tabula-rasa",
   "term": "タブラ・ラサ",
   "en": "Tabula rasa",
