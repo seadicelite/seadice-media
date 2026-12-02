@@ -148,7 +148,8 @@
      "status-spending-gratitude-self-compassion"
     ],
     "after": [
-     "status-overspending-recovery"
+     "status-overspending-recovery",
+     "status-spending-regret-reflection"
     ],
     "use": [
      "status-spending-checklist-calculator"

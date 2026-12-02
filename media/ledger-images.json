@@ -2488,5 +2488,23 @@
   "remote640": "https://live.staticflickr.com/65535/51718571827_d0f479707f_b.jpg",
   "og": "https://ledger.seadice.win/img/small-amount-investing-hurdle-tips-og.jpg",
   "local": true
+ },
+ "status-spending-regret-reflection": {
+  "file": "File:Pen-writing-notes-studying.jpg",
+  "src": "/img/status-spending-regret-reflection.jpg",
+  "src640": "/img/status-spending-regret-reflection-sm.jpg",
+  "w": 960,
+  "h": 640,
+  "alt": "開いたノートとペン",
+  "artist": "Tookapic",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Pen-writing-notes-studying.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Pen-writing-notes-studying.jpg/960px-Pen-writing-notes-studying.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Pen-writing-notes-studying.jpg/500px-Pen-writing-notes-studying.jpg",
+  "og": "https://ledger.seadice.win/img/status-spending-regret-reflection.jpg",
+  "local": true
  }
 }
