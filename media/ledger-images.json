@@ -2506,5 +2506,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Pen-writing-notes-studying.jpg/500px-Pen-writing-notes-studying.jpg",
   "og": "https://ledger.seadice.win/img/status-spending-regret-reflection.jpg",
   "local": true
+ },
+ "couples-money-misalignment-self-check": {
+  "file": "File:Euro coins in wallet.jpg",
+  "src": "/img/couples-money-misalignment-self-check.jpg",
+  "src640": "/img/couples-money-misalignment-self-check-sm.jpg",
+  "w": 960,
+  "h": 720,
+  "alt": "財布とコイン",
+  "artist": "Santeri Viinamäki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_in_wallet.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Euro_coins_in_wallet.jpg/960px-Euro_coins_in_wallet.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Euro_coins_in_wallet.jpg/500px-Euro_coins_in_wallet.jpg",
+  "og": "https://ledger.seadice.win/img/couples-money-misalignment-self-check.jpg",
+  "local": true
  }
 }
