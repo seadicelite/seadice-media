@@ -52,7 +52,8 @@
           "rest-or-repeat-right-after-studying",
           "self-reference-effect-link-to-yourself",
           "law-revision-relearn-changed-facts",
-          "chunking-long-sequences-how-to"
+          "chunking-long-sequences-how-to",
+          "open-book-practice-questions-memory"
         ],
         "use": [
           "https://dokugaku.seadice.win/review-timing/",
@@ -89,7 +90,10 @@
           "gesture-vocabulary-learning",
           "guess-word-meaning-before-answer",
           "sing-to-memorize-english-phrases",
-          "english-2200-hours-fsi-myth"
+          "english-2200-hours-fsi-myth",
+          "shadowing-english-listening-effect",
+          "adult-language-immersion-like-children",
+          "vocabulary-pictures-vs-translation"
         ],
         "stuck": [
           "forgotten-language-relearning",
@@ -123,7 +127,9 @@
           "past-exam-questions-certification",
           "mozart-effect-before-exam",
           "rosemary-scent-memory-before-exam",
-          "multiple-choice-longest-answer-guessing-myth"
+          "multiple-choice-longest-answer-guessing-myth",
+          "easy-questions-first-exam-order",
+          "open-book-practice-questions-memory"
         ],
         "use": [
           "https://dokugaku.seadice.win/templates/review-calendar/",
@@ -506,7 +512,8 @@
           "why-adult-pronunciation-accent-stays",
           "why-old-habits-block-new-methods-relearning",
           "why-beginners-overconfident-relearning",
-          "why-adults-hard-to-memorize-term-pairs"
+          "why-adults-hard-to-memorize-term-pairs",
+          "ai-era-skills-worth-learning"
         ],
         "how": [
           "adult-relearning-how-to-study",
@@ -537,7 +544,8 @@
           "learning-new-skill-brain-aging",
           "adult-language-grammar-or-conversation-first",
           "weekend-batch-vs-daily-study-adults",
-          "english-2200-hours-fsi-myth"
+          "english-2200-hours-fsi-myth",
+          "adult-language-immersion-like-children"
         ]
       }
     },
@@ -573,7 +581,8 @@
           "why-ai-confidently-wrong-hallucination",
           "why-ai-agrees-with-wrong-answer",
           "why-ai-help-makes-ideas-similar",
-          "why-trust-wrong-ai-answers-automation-bias"
+          "why-trust-wrong-ai-answers-automation-bias",
+          "ai-era-skills-worth-learning"
         ],
         "use": [
           "ai-study-checklist",
