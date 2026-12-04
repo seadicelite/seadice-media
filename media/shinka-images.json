@@ -653,5 +653,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Hamelin_Pool_%28Stromatolites%29_%282051681803%29.jpg/500px-Hamelin_Pool_%28Stromatolites%29_%282051681803%29.jpg",
   "og": "https://shinka.seadice.win/img/oxygen-origin.jpg",
   "local": true
+ },
+ "human-bottleneck": {
+  "file": "File:Daka homo erectus calvaria.jpg",
+  "src": "/img/human-bottleneck.jpg",
+  "src640": "/img/human-bottleneck-sm.jpg",
+  "w": 960,
+  "h": 750,
+  "alt": "ダカ（エチオピア）で見つかったホモ・エレクトスの頭骨（脳を包む部分）の標本",
+  "artist": "Commie cretan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Daka_homo_erectus_calvaria.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Daka_homo_erectus_calvaria.jpg/960px-Daka_homo_erectus_calvaria.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Daka_homo_erectus_calvaria.jpg/500px-Daka_homo_erectus_calvaria.jpg",
+  "og": "https://shinka.seadice.win/img/human-bottleneck.jpg",
+  "local": true
  }
 }
