@@ -146,7 +146,8 @@
      "status-spending-self-check"
     ],
     "fix": [
-     "status-spending-gratitude-self-compassion"
+     "status-spending-gratitude-self-compassion",
+     "status-spending-sns-time-limit-tips"
     ],
     "after": [
      "status-overspending-recovery",
@@ -278,7 +279,8 @@
      "debt-total-count-self-check"
     ],
     "fix": [
-     "debt-repayment-keep-going-tips"
+     "debt-repayment-keep-going-tips",
+     "lending-self-restraint-system-tips"
     ],
     "after": [
      "debt-repayment-small-victories",
@@ -313,7 +315,8 @@
      "sns-investment-scam-recovery-steps"
     ],
     "use": [
-     "investing-readiness-checklist"
+     "investing-readiness-checklist",
+     "sns-investment-offer-checklist"
     ]
    }
   },
@@ -339,7 +342,8 @@
      "money-anxiety-crisis-recovery-steps"
     ],
     "use": [
-     "money-scarcity-checklist-outlook"
+     "money-scarcity-checklist-outlook",
+     "money-trouble-helpline-quick-table"
     ]
    }
   },
