@@ -40,7 +40,9 @@
         "generate-questions-while-reading",
         "draw-to-remember-study",
         "vocab-recognize-but-cannot-produce",
-        "rosemary-scent-memory-before-exam"
+        "rosemary-scent-memory-before-exam",
+        "open-book-practice-questions-memory",
+        "vocabulary-pictures-vs-translation"
       ]
     },
     {
@@ -130,7 +132,8 @@
         "self-explanation-vs-ai-explanation",
         "learning-by-teaching-protege-effect",
         "ai-writing-feedback-revision",
-        "ai-grading-vs-self-grading-accuracy"
+        "ai-grading-vs-self-grading-accuracy",
+        "ai-era-skills-worth-learning"
       ]
     },
     {
@@ -151,7 +154,8 @@
         "exam-nerves-choked-next-time",
         "why-old-habits-block-new-methods-relearning",
         "positive-self-statements-i-can-affirmation",
-        "adult-language-grammar-or-conversation-first"
+        "adult-language-grammar-or-conversation-first",
+        "adult-language-immersion-like-children"
       ]
     }
   ]

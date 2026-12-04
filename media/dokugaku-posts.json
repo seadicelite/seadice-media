@@ -1,5 +1,53 @@
 [
   {
+    "slug": "vocabulary-pictures-vs-translation",
+    "category": "記憶・覚え方",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "英単語は絵やイラストで覚えると覚えやすい？絵と日本語訳を比べた研究（効く・効かないの判定）",
+    "summary": "大人の実験では、絵は日本語訳より良くならず「覚えた」と過信しやすかった。思い出す練習を入れると絵が上回った。"
+  },
+  {
+    "slug": "open-book-practice-questions-memory",
+    "category": "記憶・覚え方",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "教科書を見ながら問題を解いても、覚える練習になる？「見ながら解く」と「見ずに解く」の研究（オープンブックの練習の判定）",
+    "summary": "答え合わせをすれば、見ながら解いても見ずに解くのと同じくらい残った。ただ「見られる」と思うと勉強が減った。"
+  },
+  {
+    "slug": "ai-era-skills-worth-learning",
+    "category": "AIと独学",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "AI時代に学ぶ価値があるスキルは何か。仕事の変化の研究でわかったこと（AIの影響を受けやすい技能・伸びる技能の表）",
+    "summary": "書く・プログラミングはAIの影響を受けやすく、科学的・批判的に考える力は受けにくかった。企業は分析的な思考を最も重視。"
+  },
+  {
+    "slug": "adult-language-immersion-like-children",
+    "category": "勉強法",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "「大人の語学も、子どものように浴びるほど聞けば身につく」は本当？大人と子どもの外国語の学び方の研究（効く・効かないの判定）",
+    "summary": "大人も聞くことで単語を覚え、実験では子どもより多く覚えた。ただ、流すだけより意味をやりとりする聞き方が効く。"
+  },
+  {
+    "slug": "easy-questions-first-exam-order",
+    "category": "勉強法",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "「試験は簡単な問題から解くと点が取れる」は本当？問題の並び順と解く順番の研究（効く・効かないの判定）",
+    "summary": "易しい順に並んだ試験は点がわずかに高く、途中でやめる人も少なかった。ただ差は小さく、手ごたえだけ良くなる実験も。"
+  },
+  {
+    "slug": "shadowing-english-listening-effect",
+    "category": "勉強法",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "シャドーイングは英語の聞き取りに効く？研究でわかったことと、効きやすい人・やり方（効く・効かないの判定）",
+    "summary": "音を聞き分ける力は伸びやすく、聞き取りの点が上がったのは初級の人。研究は少人数・短期間で、まとめた分析はまだない。"
+  },
+  {
     "slug": "working-adults-study-time-average-statistics",
     "category": "時間・計画",
     "type": "guide",
