@@ -99,7 +99,8 @@
      "cashless-overspending-prevention-tips"
     ],
     "after": [
-     "revolving-debt-recovery-steps"
+     "revolving-debt-recovery-steps",
+     "credit-card-bill-shock-recovery-steps"
     ],
     "use": [
      "revolving-balance-savings-calculator",
@@ -148,7 +149,8 @@
      "status-spending-gratitude-self-compassion"
     ],
     "after": [
-     "status-overspending-recovery"
+     "status-overspending-recovery",
+     "status-spending-regret-reflection"
     ],
     "use": [
      "status-spending-checklist-calculator"
@@ -173,7 +175,8 @@
      "gacha-near-miss-urge-coping-tips"
     ],
     "after": [
-     "gambling-loss-chasing-recovery-steps"
+     "gambling-loss-chasing-recovery-steps",
+     "gambling-loss-hidden-family-talk-steps"
     ],
     "use": [
      "gambling-spending-limit-calculator",
@@ -278,7 +281,8 @@
      "debt-repayment-keep-going-tips"
     ],
     "after": [
-     "debt-repayment-small-victories"
+     "debt-repayment-small-victories",
+     "multiple-debt-where-to-consult-first"
     ],
     "use": [
      "https://ledger.seadice.win/ribo-keisan/",
@@ -305,7 +309,8 @@
      "small-amount-investing-hurdle-tips"
     ],
     "after": [
-     "investment-panic-selling-recovery-steps"
+     "investment-panic-selling-recovery-steps",
+     "sns-investment-scam-recovery-steps"
     ],
     "use": [
      "investing-readiness-checklist"
@@ -348,7 +353,8 @@
      "lending-money-friends-family"
     ],
     "notice": [
-     "money-values-family-differences-research"
+     "money-values-family-differences-research",
+     "couples-money-misalignment-self-check"
     ],
     "fix": [
      "couples-money-talk-tips"
@@ -374,7 +380,8 @@
      "cashless-children-money-sense"
     ],
     "notice": [
-     "kids-money-habits-parent-reflection"
+     "kids-money-habits-parent-reflection",
+     "kids-game-spending-signs-self-check"
     ],
     "fix": [
      "kids-allowance-money-skills-tips",
@@ -415,7 +422,8 @@
      "purchase-letdown-reflection-steps"
     ],
     "use": [
-     "happy-spending-pre-purchase-checklist"
+     "happy-spending-pre-purchase-checklist",
+     "raise-bonus-allocation-checklist"
     ]
    }
   },
@@ -430,7 +438,8 @@
     ],
     "notice": [
      "dark-patterns-self-check",
-     "sns-ad-recognition-self-check"
+     "sns-ad-recognition-self-check",
+     "ai-chatbot-recommendation-self-check"
     ],
     "fix": [
      "free-trial-cancel-reminder-tips",
