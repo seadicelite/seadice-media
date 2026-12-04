@@ -432,7 +432,8 @@
     ],
     "notice": [
      "dark-patterns-self-check",
-     "sns-ad-recognition-self-check"
+     "sns-ad-recognition-self-check",
+     "ai-chatbot-recommendation-self-check"
     ],
     "fix": [
      "free-trial-cancel-reminder-tips",
