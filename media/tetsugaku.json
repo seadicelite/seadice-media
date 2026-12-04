@@ -116,19 +116,19 @@
    "path": "/glossary/"
   },
   {
-   "label": "哲学者と話せるアプリ",
+   "label": "偉人と話せるアプリ IJIN",
    "path": "/apps/tetsujin-friends/"
   }
  ],
  "apps": [
   {
    "id": "tetsujin-friends",
-   "name": "哲人フレンド",
+   "name": "IJIN",
    "appStoreId": "6809145872",
    "icon": "/img/apps/tetsujin-friends.webp",
-   "catch": "哲学者を友達に追加すると、1日1回ほど向こうから話しかけてくる。返事はしてもしなくてもいい、LINEのような哲学者との会話",
-   "hubLead": "アプリで話せる哲学者たちの考えを、生活の言葉で解説した記事です。話す前に読んでも、話したあとに読み返しても。",
-   "theme": "アプリに登場する哲学者本人(ソクラテス、プラトン、アリストテレス、エピクテトス、セネカ、マルクス・アウレリウス、孔子、デカルト、カント、ニーチェ、ショーペンハウアー、サルトル、バタイユ、カフカ、ボードリヤール)の記事だけに付ける。登場しない哲学者や、概念・思考実験の記事には付けない",
+   "catch": "偉人を友達に追加すると、1日2回ほど向こうから話しかけてくる。返事はしてもしなくてもいい、LINEのような偉人との会話",
+   "hubLead": "アプリで話せる偉人たちの考えを、生活の言葉で解説した記事です。話す前に読んでも、話したあとに読み返しても。",
+   "theme": "アプリに登場する偉人本人(ソクラテス、プラトン、アリストテレス、エピクテトス、セネカ、マルクス・アウレリウス、孔子、デカルト、カント、ニーチェ、ショーペンハウアー、サルトル、バタイユ、カフカ、ボードリヤール、エピクロス、兼好法師、ソロー、アドラー、老子、ダ・ヴィンチ、マリー・キュリー、坂本龍馬、モンテーニュ、パスカル、夏目漱石)の記事だけに付ける。登場しない人物や、概念・思考実験の記事には付けない",
    "articles": [
     "socrates-know-nothing",
     "plato-allegory-of-the-cave",
@@ -147,15 +147,18 @@
     "bataille-expenditure",
     "baudrillard-simulacra",
     "aristotle-golden-mean",
-    "kant-copernican-revolution"
+    "kant-copernican-revolution",
+    "epicurus-pleasure-ataraxia",
+    "laozi-wu-wei-ziran",
+    "pascal-wager"
    ]
   }
  ],
  "toolbox": [
   {
    "id": "tetsujin-friends",
-   "name": "哲人フレンド",
-   "desc": "ソクラテスやニーチェなど、哲学者と会話しながら考えを深める",
+   "name": "IJIN",
+   "desc": "ソクラテスや夏目漱石など、偉人が話しかけてくる友達アプリ",
    "appStoreId": "6809145872",
    "all": true
   }
