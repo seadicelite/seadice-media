@@ -532,6 +532,48 @@
       "level": "b",
       "text": "採点基準を渡したAIは人の採点に近づきますが、評価がぴったり合ったのは半分ほどで、日によってぶれ、弱い答案に甘めでした。くい違いを教材で確かめる道具として使います。",
       "slug": "ai-grading-vs-self-grading-accuracy"
+    },
+    {
+      "id": "shadowing",
+      "name": "シャドーイング（音声のすぐ後を追って言う）",
+      "belief": "シャドーイングで英語の聞き取りが伸びる",
+      "level": "b",
+      "text": "音を聞き分ける力は伸びやすく、聞き取り問題の点が上がったのは初級の人だけでした。研究は少人数・数週間のものが中心です。",
+      "slug": "shadowing-english-listening-effect"
+    },
+    {
+      "id": "easy-first-order",
+      "name": "試験は易しい問題から解く",
+      "belief": "簡単な問題から解くと点が取れる",
+      "level": "b",
+      "text": "易しい順に並んだ試験は点がわずかに高く（d = 0.11〜0.22）、途中でやめる人も少なかった。ただ差は小さく、手ごたえだけ良くなる実験もあります。",
+      "evidence": "meta",
+      "slug": "easy-questions-first-exam-order"
+    },
+    {
+      "id": "immersion-like-children",
+      "name": "子どものように英語を浴びる",
+      "belief": "大人も浴びるほど聞けば自然に身につく",
+      "level": "b",
+      "text": "大人も聞くことで単語を覚え、実験では子どもより多く覚えた分析もあります。ただ、流すだけより意味に注意を向け、やりとりする聞き方の方が身につきました。",
+      "evidence": "meta",
+      "slug": "adult-language-immersion-like-children"
+    },
+    {
+      "id": "open-book-practice",
+      "name": "教科書を見ながら問題を解く",
+      "belief": "見ながら解いても練習にならない",
+      "level": "b",
+      "text": "答え合わせをすれば、見ながら解いた練習も、後日のテストで見ずに解いた練習と同じくらい残りました。ただ「本番も見られる」と思うと勉強の時間が減りました。",
+      "slug": "open-book-practice-questions-memory"
+    },
+    {
+      "id": "picture-vocab",
+      "name": "英単語を絵やイラストで覚える",
+      "belief": "単語は絵で覚えると残る",
+      "level": "b",
+      "text": "大人の実験では、絵は訳より良くならず、「覚えた」と過信しやすかった。隠して思い出す練習を入れると、絵の方が訳より覚えられました。",
+      "slug": "vocabulary-pictures-vs-translation"
     }
   ]
 }

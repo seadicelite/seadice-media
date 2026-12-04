@@ -351,7 +351,8 @@
   "en": "Positive illusions",
   "def": "相手の欠点に気づいた上で、その重要性を小さく、長所を大きく評価する見方。新婚のころ相手を理想化していた夫婦ほど、その後も愛情が下がりにくい傾向がありました。",
   "slugs": [
-   "love-is-blind-idealization-research"
+   "love-is-blind-idealization-research",
+   "long-distance-reunion-moving-closer-breakup-research"
   ]
  },
  {
@@ -387,7 +388,8 @@
   "en": "Silent treatment",
   "def": "相手を罰したり、コントロールしたりする意図を持って無視・冷遇すること。黙り込む点はストーンウォーリングと似ていますが、意図が違います。",
   "slugs": [
-   "stonewalling-conflict-withdrawal-warning-sign"
+   "stonewalling-conflict-withdrawal-warning-sign",
+   "silent-treatment-punishment-control-research"
   ]
  },
  {
@@ -654,6 +656,69 @@
   "def": "親の離婚や関係の破局の経験が、子ども自身の交際・結婚関係の破局のしやすさと関連して見える現象を指す研究用語。遺伝的な要因も一部関わるとされる。",
   "slugs": [
    "parental-divorce-own-divorce-risk-research"
+  ]
+ },
+ {
+  "id": "economic-abuse",
+  "term": "経済的DV（経済的虐待）",
+  "en": "Economic abuse",
+  "def": "生活費を渡さない、働くのを妨げる、相手の名義で借金を作るなど、お金を通じて相手の自由を狭める支配。研究では暴力の一形態として扱われ、ほかの暴力と重なりやすい。",
+  "slugs": [
+   "economic-abuse-money-control-signs-research"
+  ]
+ },
+ {
+  "id": "social-pain",
+  "term": "社会的な痛み",
+  "en": "Social pain",
+  "def": "拒まれる、仲間外れにされる、大切な人を失うといった人間関係の傷つきで感じるつらさ。脳の画像研究で体の痛みとの重なりと違いが調べられている。",
+  "slugs": [
+   "heartbreak-chest-pain-brain-research"
+  ]
+ },
+ {
+  "id": "coparenting",
+  "term": "コペアレンティング（共同養育）",
+  "en": "Coparenting",
+  "def": "親どうしが子育ての責任を果たすためにどれだけ協力し合えているかを指す研究用語。考え方の一致、分担、支え合いと足の引っ張り合い、家族の切り盛りに分けて調べられる。",
+  "slugs": [
+   "parenting-disagreement-coparenting-marriage-research"
+  ]
+ },
+ {
+  "id": "ostracism",
+  "term": "オストラシズム（仲間外れ）",
+  "en": "Ostracism",
+  "def": "無視されたり、仲間から外されたりすること。数分間でも心への影響が大きいことが実験で確かめられており、恋人からの罰としての無視（サイレントトリートメント）もその一種とされる。",
+  "slugs": [
+   "silent-treatment-punishment-control-research"
+  ]
+ },
+ {
+  "id": "misattribution-of-arousal",
+  "term": "興奮の錯誤帰属（吊り橋効果）",
+  "en": "Misattribution of arousal",
+  "def": "怖さや緊張で起きた心臓のドキドキなどの体の興奮を、そばにいる相手への好意など、別の原因によるものと取り違えること。吊り橋効果の説明に使われるが、追試では再現しないことも多い。",
+  "slugs": [
+   "suspension-bridge-effect-arousal-attraction-research"
+  ]
+ },
+ {
+  "id": "point-light-display",
+  "term": "ポイントライト表示",
+  "en": "Point-light display",
+  "def": "人の関節の位置だけを光る点で示し、服装や顔を消して体の動きだけを見せる実験の方法。歩き方などの動きから受ける印象を調べるのに使われる。",
+  "slugs": [
+   "walking-style-personality-gait-research"
+  ]
+ },
+ {
+  "id": "male-breadwinner-norm",
+  "term": "稼ぎ手の規範",
+  "en": "Male-breadwinner norm",
+  "def": "「男性が一家の主な稼ぎ手であるべき」という社会の考え方。妻の収入が夫を上回る夫婦の満足度や別れやすさを説明する仮説として研究されてきたが、根拠には反論もある。",
+  "slugs": [
+   "wife-earns-more-marriage-satisfaction-research"
   ]
  }
 ]

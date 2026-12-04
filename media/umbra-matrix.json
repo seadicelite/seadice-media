@@ -103,7 +103,8 @@
      "heart-rate-synchrony-attraction-research",
      "red-clothing-attraction-replication-research",
      "ovulatory-cycle-face-preference-myth-research",
-     "alcohol-beer-goggles-attractiveness-research"
+     "alcohol-beer-goggles-attractiveness-research",
+     "suspension-bridge-effect-arousal-attraction-research"
     ],
     "act": [
      "liking-reciprocity-research",
@@ -274,7 +275,9 @@
      "frequent-hand-gestures-speaking-research",
      "shoulder-shrug-confidence-signal-research",
      "hands-behind-back-posture-confidence-research",
-     "sleep-deprivation-attractiveness-research"
+     "sleep-deprivation-attractiveness-research",
+     "handshake-strength-first-impression-personality-research",
+     "walking-style-personality-gait-research"
     ],
     "why": [
      "appearance-first-impression-accuracy-research",
@@ -421,7 +424,8 @@
      "partner-scent-stress-sleep-research",
      "couple-touch-mood-stress-research",
      "oxytocin-love-hormone-myth-research",
-     "dyadic-coping-relationship-satisfaction-research"
+     "dyadic-coping-relationship-satisfaction-research",
+     "long-distance-reunion-moving-closer-breakup-research"
     ],
     "act": [
      "gratitude-relationship-maintenance-research",
@@ -430,7 +434,8 @@
      "relationship-effort-decline-duration-research",
      "schedule-sharing-love-or-anxiety-research",
      "couple-touch-mood-stress-research",
-     "dyadic-coping-relationship-satisfaction-research"
+     "dyadic-coping-relationship-satisfaction-research",
+     "parenting-disagreement-coparenting-marriage-research"
     ],
     "after": [
      "relationship-boredom-novel-activities-research",
@@ -443,7 +448,8 @@
      "shared-excitement-partner-reaction-compatibility-research",
      "gift-choosing-skill-love-depth-research",
      "partner-bragging-to-friends-relationship-depth-research",
-     "friends-first-relationship-lasting-research"
+     "friends-first-relationship-lasting-research",
+     "in-laws-closeness-couple-agreement-research"
     ],
     "use": [
      "https://umbra.seadice.win/nikki/"
@@ -477,7 +483,8 @@
      "demand-withdraw-repeating-fights-research",
      "quick-reconciliation-after-fight-attachment-research",
      "bringing-up-past-during-fights-research",
-     "tears-chemosignal-aggression-research"
+     "tears-chemosignal-aggression-research",
+     "wife-earns-more-marriage-satisfaction-research"
     ],
     "use": [
      "https://umbra.seadice.win/nikki/"
@@ -492,7 +499,8 @@
      "engagement-ring-commitment-signal-research",
      "marriage-compatibility-research",
      "premarital-doubts-cold-feet-research",
-     "partners-family-cohesion-marriage-satisfaction-research"
+     "partners-family-cohesion-marriage-satisfaction-research",
+     "wife-earns-more-marriage-satisfaction-research"
     ],
     "why": [
      "childfree-couple-satisfaction-research",
@@ -502,14 +510,17 @@
      "marriage-satisfaction-u-curve-myth-research",
      "household-chores-fairness-conflict-research",
      "marital-history-happiness-health-research",
-     "parental-divorce-own-divorce-risk-research"
+     "parental-divorce-own-divorce-risk-research",
+     "in-laws-closeness-couple-agreement-research",
+     "parenting-disagreement-coparenting-marriage-research"
     ],
     "act": [
      "sliding-vs-deciding-commitment-research",
      "marriage-compatibility-research",
      "money-talk-before-marriage-cohabitation-research",
      "household-chores-fairness-conflict-research",
-     "marital-history-happiness-health-research"
+     "marital-history-happiness-health-research",
+     "long-distance-reunion-moving-closer-breakup-research"
     ],
     "after": [
      "couple-therapy-relationship-education-effectiveness-research",
@@ -557,7 +568,8 @@
      "financial-infidelity-warning-signs-research",
      "location-sharing-couple-love-or-control-research",
      "punching-wall-object-violence-danger-research",
-     "subtle-coercive-control-overlooked-research"
+     "subtle-coercive-control-overlooked-research",
+     "economic-abuse-money-control-signs-research"
     ],
     "why": [
      "dating-violence-recognition-gender-gap-research",
@@ -584,7 +596,8 @@
     "read": [
      "darvo-deny-attack-reverse-victim-research",
      "gaslighting-early-warning-signs",
-     "moral-harassment-behavior-patterns-research"
+     "moral-harassment-behavior-patterns-research",
+     "silent-treatment-punishment-control-research"
     ],
     "why": [
      "trauma-bonding-why-hard-to-leave-research",
@@ -609,7 +622,8 @@
    "cells": {
     "why": [
      "breakup-recovery-gender-difference-research",
-     "ghosting-psychological-effects-research"
+     "ghosting-psychological-effects-research",
+     "heartbreak-chest-pain-brain-research"
     ],
     "after": [
      "breakup-recovery-time-research",
