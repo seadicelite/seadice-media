@@ -992,5 +992,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Takaoka_Daibutsu_5.jpg/500px-Takaoka_Daibutsu_5.jpg",
   "og": "https://kogei.seadice.win/img/takaoka-doki-bronze-statue-og.jpg",
   "local": true
+ },
+ "obori-somayaki-namie-dispersed-kilns": {
+  "file": "File:Pullens Yards Open Studios, December 2015 (23775384370).jpg",
+  "src": "/img/obori-somayaki-namie-dispersed-kilns.webp",
+  "src640": "/img/obori-somayaki-namie-dispersed-kilns-sm.webp",
+  "w": 960,
+  "h": 741,
+  "alt": "陶器を焼く登り窯",
+  "artist": "Tim Frost from Braintree, England",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pullens_Yards_Open_Studios,_December_2015_(23775384370).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pullens_Yards_Open_Studios%2C_December_2015_%2823775384370%29.jpg/960px-Pullens_Yards_Open_Studios%2C_December_2015_%2823775384370%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pullens_Yards_Open_Studios%2C_December_2015_%2823775384370%29.jpg/500px-Pullens_Yards_Open_Studios%2C_December_2015_%2823775384370%29.jpg",
+  "og": "https://kogei.seadice.win/img/obori-somayaki-namie-dispersed-kilns-og.jpg",
+  "local": true
  }
 }

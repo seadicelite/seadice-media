@@ -1,5 +1,53 @@
 [
  {
+  "slug": "sns-investment-scam-recovery-steps",
+  "category": "お金の不安",
+  "type": "guide",
+  "date": "2026-12-04",
+  "title": "SNSの投資話でお金を振り込んでしまったら？最初の24時間でする連絡と、「取り戻せます」広告への注意",
+  "summary": "まず警察と振込先の金融機関へ連絡。救済法の仕組み、「取り戻せます」広告の二次被害、自分を責めやすい心理の研究を整理した。"
+ },
+ {
+  "slug": "multiple-debt-where-to-consult-first",
+  "category": "お金の不安",
+  "type": "guide",
+  "date": "2026-12-04",
+  "title": "多重債務で身動きできないとき、最初にどこへ相談する？公的な窓口の選び方と順番",
+  "summary": "多重債務の人は孤立しやすく、心の健康も崩れやすい。法テラス・日本貸金業協会・財務局・188の違いと、相談する順番を整理した。"
+ },
+ {
+  "slug": "kids-game-spending-signs-self-check",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-04",
+  "title": "子どものゲーム課金、のめり込みのサインに気づくには？親が見る8つの質問",
+  "summary": "課金額より「予定外の課金」「やめられない」「昼夜逆転」に表れやすい。WHOの基準と国内調査から、親が見る8つの質問を整理した。"
+ },
+ {
+  "slug": "ai-chatbot-recommendation-self-check",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-04",
+  "title": "AIチャットに勧められて欲しくなった物、それは自分で決めた？気づくための質問",
+  "summary": "AIチャットへの信頼は、商品説明の正確さより話し方の相性ややり取りの回数から育ちやすい。Gen Z480人の調査などから、自分の判断かに気づく質問を整理した。"
+ },
+ {
+  "slug": "couples-money-misalignment-self-check",
+  "category": "家計管理",
+  "type": "guide",
+  "date": "2026-12-03",
+  "title": "パートナーとお金ですれ違っていない？研究でわかった3つのサインに気づく質問",
+  "summary": "既婚者481人・946人の調査から、貢献の公平さ・隠し事・話し合いの長引きやすさという3つのサインに気づく質問を整理した。"
+ },
+ {
+  "slug": "status-spending-regret-reflection",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-02",
+  "title": "見栄で買って後悔したら、どう気持ちを整理する？自分を責めない立て直し方の研究",
+  "summary": "見栄やSNSの比較で買って後悔したとき、自分を責めるほど後悔は長引く。自分への思いやりと、一歩引いて出来事を見る視点が気持ちを和らげる研究を整理した。"
+ },
+ {
   "slug": "cashless-weekly-spending-log",
   "category": "浪費・衝動買い",
   "type": "guide",
