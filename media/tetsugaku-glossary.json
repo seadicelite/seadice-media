@@ -208,6 +208,15 @@
   ]
  },
  {
+  "id": "que-sais-je",
+  "term": "ク・セ・ジュ（私は何を知っているか）",
+  "en": "Que sais-je? (What do I know?)",
+  "def": "モンテーニュが1576年ごろ、自分のメダルに刻んだ標語です。「私は何も知らない」と言い切るのではなく、問いの形で判断を保留し、自分の知の限界を確かめ続ける態度を表します。",
+  "slugs": [
+   "montaigne-que-sais-je"
+  ]
+ },
+ {
   "id": "experience-machine",
   "term": "経験機械",
   "en": "Experience machine",
@@ -535,6 +544,15 @@
   "slugs": [
    "popper-falsifiability",
    "kuhn-paradigm-shift"
+  ]
+ },
+ {
+  "id": "virtu-fortuna",
+  "term": "ヴィルトゥとフォルトゥナ",
+  "en": "Virtù and fortuna",
+  "def": "マキャヴェリが『君主論』で使った対の言葉です。フォルトゥナ（運命）は人の行いの半分を左右する、氾濫する川のような力。ヴィルトゥは道徳的な徳ではなく、状況に応じて振る舞いを変え、運命に備えて権力を保つ力量を指します。",
+  "slugs": [
+   "machiavelli-the-prince"
   ]
  },
  {

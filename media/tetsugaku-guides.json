@@ -70,7 +70,8 @@
     "parmenides-what-is",
     "nietzsche-eternal-recurrence",
     "zhu-xi-li-qi",
-    "zeno-paradoxes"
+    "zeno-paradoxes",
+    "machiavelli-the-prince"
    ],
    "app": "tetsujin-friends",
    "appLabel": "覚えた哲学者と、会話で復習するなら"
@@ -103,7 +104,8 @@
     "kafka-metamorphosis",
     "aristotle-golden-mean",
     "taylor-ethics-of-authenticity",
-    "nietzsche-eternal-recurrence"
+    "nietzsche-eternal-recurrence",
+    "montaigne-que-sais-je"
    ],
    "app": "tetsujin-friends",
    "appLabel": "迷ったとき、哲学者に話しかけてみるなら"
@@ -203,7 +205,8 @@
     "arendt-vita-activa",
     "han-feizi-legalism",
     "butler-gender-performativity",
-    "habermas-communicative-action"
+    "habermas-communicative-action",
+    "machiavelli-the-prince"
    ]
   }
  ]

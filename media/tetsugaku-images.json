@@ -1445,5 +1445,39 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Old_wooden_barn.jpg/500px-Old_wooden_barn.jpg",
   "og": "https://tetsugaku.seadice.win/img/gettier-problem-og.jpg",
   "local": true
+ },
+ "machiavelli-the-prince": {
+  "file": "File:Palazzo Vecchio by nigth.jpg",
+  "src": "/img/machiavelli-the-prince.webp",
+  "src640": "/img/machiavelli-the-prince-sm.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "フィレンツェのヴェッキオ宮殿",
+  "artist": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Vecchio_by_nigth.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Palazzo_Vecchio_by_nigth.jpg/960px-Palazzo_Vecchio_by_nigth.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Palazzo_Vecchio_by_nigth.jpg/500px-Palazzo_Vecchio_by_nigth.jpg",
+  "og": "https://tetsugaku.seadice.win/img/machiavelli-the-prince-og.jpg",
+  "local": true
+ },
+ "montaigne-que-sais-je": {
+  "file": "File:Château de Montaigne - tower - view from tower (26654400590).jpg",
+  "src": "/img/montaigne-que-sais-je.webp",
+  "src640": "/img/montaigne-que-sais-je-sm.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "モンテーニュ城の塔からの眺め",
+  "artist": "Jacques Bodin",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Montaigne_-_tower_-_view_from_tower_(26654400590).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ch%C3%A2teau_de_Montaigne_-_tower_-_view_from_tower_%2826654400590%29.jpg/960px-Ch%C3%A2teau_de_Montaigne_-_tower_-_view_from_tower_%2826654400590%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ch%C3%A2teau_de_Montaigne_-_tower_-_view_from_tower_%2826654400590%29.jpg/500px-Ch%C3%A2teau_de_Montaigne_-_tower_-_view_from_tower_%2826654400590%29.jpg",
+  "og": "https://tetsugaku.seadice.win/img/montaigne-que-sais-je-og.jpg",
+  "local": true
  }
 }
