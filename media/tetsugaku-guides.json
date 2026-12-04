@@ -65,7 +65,10 @@
     "han-feizi-legalism",
     "hume-is-ought-problem",
     "aquinas-five-ways",
-    "anselm-ontological-argument"
+    "anselm-ontological-argument",
+    "mozi-jian-ai",
+    "parmenides-what-is",
+    "nietzsche-eternal-recurrence"
    ],
    "app": "tetsujin-friends",
    "appLabel": "覚えた哲学者と、会話で復習するなら"
@@ -97,7 +100,8 @@
     "seneca-shortness-of-life",
     "kafka-metamorphosis",
     "aristotle-golden-mean",
-    "taylor-ethics-of-authenticity"
+    "taylor-ethics-of-authenticity",
+    "nietzsche-eternal-recurrence"
    ],
    "app": "tetsujin-friends",
    "appLabel": "迷ったとき、哲学者に話しかけてみるなら"
@@ -131,7 +135,8 @@
     "adam-smith-sympathy",
     "berlin-two-concepts-of-liberty",
     "han-feizi-legalism",
-    "hume-is-ought-problem"
+    "hume-is-ought-problem",
+    "mozi-jian-ai"
    ]
   },
   {
