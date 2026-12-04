@@ -99,7 +99,8 @@
      "cashless-overspending-prevention-tips"
     ],
     "after": [
-     "revolving-debt-recovery-steps"
+     "revolving-debt-recovery-steps",
+     "credit-card-bill-shock-recovery-steps"
     ],
     "use": [
      "revolving-balance-savings-calculator",
@@ -174,7 +175,8 @@
      "gacha-near-miss-urge-coping-tips"
     ],
     "after": [
-     "gambling-loss-chasing-recovery-steps"
+     "gambling-loss-chasing-recovery-steps",
+     "gambling-loss-hidden-family-talk-steps"
     ],
     "use": [
      "gambling-spending-limit-calculator",
@@ -420,7 +422,8 @@
      "purchase-letdown-reflection-steps"
     ],
     "use": [
-     "happy-spending-pre-purchase-checklist"
+     "happy-spending-pre-purchase-checklist",
+     "raise-bonus-allocation-checklist"
     ]
    }
   },
