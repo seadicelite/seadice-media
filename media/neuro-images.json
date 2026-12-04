@@ -1668,5 +1668,23 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Venice%2C_Museo_Correr%2C_pile_of_coins.jpg/500px-Venice%2C_Museo_Correr%2C_pile_of_coins.jpg",
   "og": "https://neuro.seadice.win/img/gacha-loot-box-og.jpg",
   "local": true
+ },
+ "video-vs-text": {
+  "file": "File:Sony television camera with DIGI SUPER 86II xs 20120211a.jpg",
+  "src": "/img/video-vs-text.jpg",
+  "src640": "/img/video-vs-text-sm.jpg",
+  "w": 960,
+  "h": 643,
+  "alt": "テレビ用のビデオカメラ",
+  "artist": "ArildV",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg",
+  "source_label": "Wikimedia Commons",
+  "unconverted": true,
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg/960px-Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg/500px-Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg",
+  "og": "https://neuro.seadice.win/img/video-vs-text.jpg",
+  "local": true
  }
 }

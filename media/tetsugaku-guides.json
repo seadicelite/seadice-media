@@ -64,7 +64,14 @@
     "berlin-two-concepts-of-liberty",
     "han-feizi-legalism",
     "hume-is-ought-problem",
-    "aquinas-five-ways"
+    "aquinas-five-ways",
+    "anselm-ontological-argument",
+    "mozi-jian-ai",
+    "parmenides-what-is",
+    "nietzsche-eternal-recurrence",
+    "zhu-xi-li-qi",
+    "zeno-paradoxes",
+    "machiavelli-the-prince"
    ],
    "app": "tetsujin-friends",
    "appLabel": "覚えた哲学者と、会話で復習するなら"
@@ -96,7 +103,9 @@
     "seneca-shortness-of-life",
     "kafka-metamorphosis",
     "aristotle-golden-mean",
-    "taylor-ethics-of-authenticity"
+    "taylor-ethics-of-authenticity",
+    "nietzsche-eternal-recurrence",
+    "montaigne-que-sais-je"
    ],
    "app": "tetsujin-friends",
    "appLabel": "迷ったとき、哲学者に話しかけてみるなら"
@@ -130,7 +139,9 @@
     "adam-smith-sympathy",
     "berlin-two-concepts-of-liberty",
     "han-feizi-legalism",
-    "hume-is-ought-problem"
+    "hume-is-ought-problem",
+    "mozi-jian-ai",
+    "habermas-communicative-action"
    ]
   },
   {
@@ -161,7 +172,9 @@
     "pragmatism-what-works-is-true",
     "berkeley-esse-est-percipi",
     "heidegger-ready-to-hand",
-    "bergson-duration"
+    "bergson-duration",
+    "zeno-paradoxes",
+    "gettier-problem"
    ]
   },
   {
@@ -191,7 +204,9 @@
     "berlin-two-concepts-of-liberty",
     "arendt-vita-activa",
     "han-feizi-legalism",
-    "butler-gender-performativity"
+    "butler-gender-performativity",
+    "habermas-communicative-action",
+    "machiavelli-the-prince"
    ]
   }
  ]
