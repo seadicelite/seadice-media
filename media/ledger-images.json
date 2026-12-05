@@ -2709,5 +2709,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/House_interior_with_an_old_wall-mounted_telephone%2C_%C3%8Ele_d%27Orl%C3%A9ans.jpg/500px-House_interior_with_an_old_wall-mounted_telephone%2C_%C3%8Ele_d%27Orl%C3%A9ans.jpg",
   "og": "https://ledger.seadice.win/img/money-trouble-helpline-quick-table-og.jpg",
   "local": true
+ },
+ "sale-overbuying-declutter-tips": {
+  "file": "File:Textiles collection box at Kurzemes prospekts 3, Riga.jpg",
+  "src": "/img/sale-overbuying-declutter-tips.webp",
+  "src640": "/img/sale-overbuying-declutter-tips-sm.webp",
+  "w": 960,
+  "h": 723,
+  "alt": "寄付のために箱に入れられた服",
+  "artist": "Андрей Романенко",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Textiles_collection_box_at_Kurzemes_prospekts_3,_Riga.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Textiles_collection_box_at_Kurzemes_prospekts_3%2C_Riga.jpg/960px-Textiles_collection_box_at_Kurzemes_prospekts_3%2C_Riga.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Textiles_collection_box_at_Kurzemes_prospekts_3%2C_Riga.jpg/500px-Textiles_collection_box_at_Kurzemes_prospekts_3%2C_Riga.jpg",
+  "og": "https://ledger.seadice.win/img/sale-overbuying-declutter-tips-og.jpg",
+  "local": true
  }
 }

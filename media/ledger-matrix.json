@@ -74,7 +74,8 @@
      "sale-overbuying-opportunity-cost"
     ],
     "after": [
-     "sale-overbuying-recovery"
+     "sale-overbuying-recovery",
+     "sale-overbuying-declutter-tips"
     ],
     "use": [
      "sale-purchase-checklist-calculator"
