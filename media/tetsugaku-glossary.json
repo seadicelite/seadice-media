@@ -144,6 +144,15 @@
   ]
  },
  {
+  "id": "kanso-ni-ikiru",
+  "term": "簡素に生きる",
+  "en": "Simplicity (Thoreau)",
+  "def": "生活に本当に必要なものだけを見極め、それ以外を削って暮らすという、ソローが『森の生活』で説いた考え方です。多数の人が「静かな絶望」の中で生きていると述べ、意図的に生きることの対になる状態として挙げました。",
+  "slugs": [
+   "thoreau-walden"
+  ]
+ },
+ {
   "id": "kigai-genri",
   "term": "危害原理",
   "en": "Harm principle",
