@@ -95,7 +95,8 @@
      "small-change-invisible-spending"
     ],
     "notice": [
-     "cashless-overspending-self-check"
+     "cashless-overspending-self-check",
+     "bnpl-overspending-self-check"
     ],
     "fix": [
      "cashless-overspending-prevention-tips"

@@ -2743,5 +2743,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Volla_WIndow_Oulu_20151202.JPG/500px-Volla_WIndow_Oulu_20151202.JPG",
   "og": "https://ledger.seadice.win/img/live-commerce-impulse-buying-recovery-steps-og.jpg",
   "local": true
+ },
+ "bnpl-overspending-self-check": {
+  "file": "File:Mobile Payment.jpg",
+  "src": "/img/bnpl-overspending-self-check.webp",
+  "src640": "/img/bnpl-overspending-self-check-sm.webp",
+  "w": 960,
+  "h": 716,
+  "alt": "スマートフォンのキャッシュレス決済アプリ",
+  "artist": "Richard Tanzer Fotografie / VeroPay",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Mobile_Payment.jpg/960px-Mobile_Payment.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Mobile_Payment.jpg/500px-Mobile_Payment.jpg",
+  "og": "https://ledger.seadice.win/img/bnpl-overspending-self-check-og.jpg",
+  "local": true
  }
 }
