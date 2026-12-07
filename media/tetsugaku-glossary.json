@@ -464,6 +464,15 @@
   ]
  },
  {
+  "id": "sofisuto",
+  "term": "ソフィスト",
+  "en": "Sophist",
+  "def": "お金を取って弁論術や「徳」（政治で生きる力）を教えた、古代ギリシャの知恵の教師の呼び名です。プロタゴラスはその代表格とされ、「人間は万物の尺度である」という言葉で知られます。",
+  "slugs": [
+   "protagoras-man-is-the-measure"
+  ]
+ },
+ {
   "id": "sonzaironteki-shomei",
   "term": "存在論的証明",
   "en": "Ontological argument",

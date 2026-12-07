@@ -1496,5 +1496,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Google_Art_Project.jpg/500px-Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Google_Art_Project.jpg",
   "og": "https://tetsugaku.seadice.win/img/thoreau-walden-og.jpg",
   "local": true
+ },
+ "protagoras-man-is-the-measure": {
+  "file": "File:Ancient Messene (6).jpg",
+  "src": "/img/protagoras-man-is-the-measure.webp",
+  "src640": "/img/protagoras-man-is-the-measure-sm.webp",
+  "w": 960,
+  "h": 634,
+  "alt": "古代ギリシャの都市メッセーネに残るアゴラ（公共広場）の列柱",
+  "artist": "Peulle",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ancient_Messene_(6).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ancient_Messene_%286%29.jpg/960px-Ancient_Messene_%286%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ancient_Messene_%286%29.jpg/500px-Ancient_Messene_%286%29.jpg",
+  "og": "https://tetsugaku.seadice.win/img/protagoras-man-is-the-measure-og.jpg",
+  "local": true
  }
 }
