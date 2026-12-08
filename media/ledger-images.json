@@ -2760,5 +2760,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Mobile_Payment.jpg/500px-Mobile_Payment.jpg",
   "og": "https://ledger.seadice.win/img/bnpl-overspending-self-check-og.jpg",
   "local": true
+ },
+ "card-notification-spending-awareness-tips": {
+  "file": "File:Cashless-Payment-Devices CreditCard-and-Code-payment.jpg",
+  "src": "/img/card-notification-spending-awareness-tips.webp",
+  "src640": "/img/card-notification-spending-awareness-tips-sm.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "クレジットカードのタッチ決済",
+  "artist": "RuinDig/Yuki Uchida",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg/960px-Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg/500px-Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg",
+  "og": "https://ledger.seadice.win/img/card-notification-spending-awareness-tips-og.jpg",
+  "local": true
  }
 }

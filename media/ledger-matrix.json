@@ -99,7 +99,8 @@
      "bnpl-overspending-self-check"
     ],
     "fix": [
-     "cashless-overspending-prevention-tips"
+     "cashless-overspending-prevention-tips",
+     "card-notification-spending-awareness-tips"
     ],
     "after": [
      "revolving-debt-recovery-steps",
