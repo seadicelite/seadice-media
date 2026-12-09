@@ -365,7 +365,8 @@
      "couples-money-misalignment-self-check"
     ],
     "fix": [
-     "couples-money-talk-tips"
+     "couples-money-talk-tips",
+     "parent-money-request-limit-tips"
     ],
     "after": [
      "couples-money-fight-after-repair",

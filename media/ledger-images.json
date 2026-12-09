@@ -2777,5 +2777,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg/500px-Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg",
   "og": "https://ledger.seadice.win/img/card-notification-spending-awareness-tips-og.jpg",
   "local": true
+ },
+ "parent-money-request-limit-tips": {
+  "file": "File:The conversation.jpg",
+  "src": "/img/parent-money-request-limit-tips.webp",
+  "src640": "/img/parent-money-request-limit-tips-sm.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "親子で話し合う様子",
+  "artist": "Armup Media",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_conversation.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_conversation.jpg/960px-The_conversation.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_conversation.jpg/500px-The_conversation.jpg",
+  "og": "https://ledger.seadice.win/img/parent-money-request-limit-tips-og.jpg",
+  "local": true
  }
 }
