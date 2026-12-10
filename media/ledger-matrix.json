@@ -262,7 +262,8 @@
      "shrinkflation-unit-price-shopping-tips"
     ],
     "after": [
-     "budget-deficit-month-recovery"
+     "budget-deficit-month-recovery",
+     "direct-debit-low-balance-first-steps"
     ],
     "use": [
      "irregular-expenses-monthly-setaside-calculator",

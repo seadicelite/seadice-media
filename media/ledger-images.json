@@ -2794,5 +2794,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_conversation.jpg/500px-The_conversation.jpg",
   "og": "https://ledger.seadice.win/img/parent-money-request-limit-tips-og.jpg",
   "local": true
+ },
+ "direct-debit-low-balance-first-steps": {
+  "file": "File:Leather bi-fold wallet by Eugene Pik (2021) 06.jpg",
+  "src": "/img/direct-debit-low-balance-first-steps.webp",
+  "src640": "/img/direct-debit-low-balance-first-steps-sm.webp",
+  "w": 960,
+  "h": 540,
+  "alt": "空っぽの財布",
+  "artist": "Eugenepik",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Leather_bi-fold_wallet_by_Eugene_Pik_(2021)_06.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_06.jpg/960px-Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_06.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_06.jpg/500px-Leather_bi-fold_wallet_by_Eugene_Pik_%282021%29_06.jpg",
+  "og": "https://ledger.seadice.win/img/direct-debit-low-balance-first-steps-og.jpg",
+  "local": true
  }
 }
