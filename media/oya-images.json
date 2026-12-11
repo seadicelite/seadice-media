@@ -1494,5 +1494,22 @@
   "remote640": "https://live.staticflickr.com/65535/52706303113_30606792c8_b.jpg",
   "og": "https://oya.seadice.win/img/parent-phone-scam-call-sms-settings-og.jpg",
   "local": true
+ },
+ "parent-empty-house-burglary": {
+  "file": "File:Old style house build up by mud and stones and wide wooden gates.jpg",
+  "src": "/img/parent-empty-house-burglary.webp",
+  "src640": "/img/parent-empty-house-burglary-sm.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "古い木造の家の玄関",
+  "artist": "Mahi zahidi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_style_house_build_up_by_mud_and_stones_and_wide_wooden_gates.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Old_style_house_build_up_by_mud_and_stones_and_wide_wooden_gates.jpg/960px-Old_style_house_build_up_by_mud_and_stones_and_wide_wooden_gates.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Old_style_house_build_up_by_mud_and_stones_and_wide_wooden_gates.jpg/500px-Old_style_house_build_up_by_mud_and_stones_and_wide_wooden_gates.jpg",
+  "og": "https://oya.seadice.win/img/parent-empty-house-burglary-og.jpg",
+  "local": true
  }
 }
