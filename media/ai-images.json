@@ -3755,5 +3755,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Laptop_and_lamp_on_table_%28Unsplash%29.jpg/500px-Laptop_and_lamp_on_table_%28Unsplash%29.jpg",
   "og": "https://ai.seadice.win/img/google-ai-overview-hide-web-filter-og.jpg",
   "local": true
+ },
+ "search-confidence-lost-relearn-checking": {
+  "file": "File:Computer desk Before.jpg",
+  "src": "/img/search-confidence-lost-relearn-checking.webp",
+  "src640": "/img/search-confidence-lost-relearn-checking-sm.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "机の上のノート",
+  "artist": "Stefan Ledwina",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Computer_desk_Before.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Computer_desk_Before.jpg/960px-Computer_desk_Before.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Computer_desk_Before.jpg/500px-Computer_desk_Before.jpg",
+  "og": "https://ai.seadice.win/img/search-confidence-lost-relearn-checking-og.jpg",
+  "local": true
  }
 }

@@ -1,5 +1,14 @@
 [
  {
+  "slug": "search-confidence-lost-relearn-checking",
+  "category": "Web・検索の変化",
+  "type": "guide",
+  "stage": "立て直す",
+  "date": "2026-12-11",
+  "title": "検索がAIの答え中心になり、自分で調べる自信をなくした。研究では、元の情報をたどる確かめ方は授業で身につき、正しく見分ける人が増えていた",
+  "summary": "米国の大学の研究では、元の情報をたどる「横読み」を授業で学んだ学生は、情報の信頼性を正しく見分けやすくなっていた。調べる自信を取り戻す3つの問いと、1日1回の練習。"
+ },
+ {
   "slug": "google-ai-overview-hide-web-filter",
   "category": "Web・検索の変化",
   "type": "guide",
