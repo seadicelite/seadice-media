@@ -2828,5 +2828,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Re-publica_23_-_Tag_2_%2852955296405%29.jpg/500px-Re-publica_23_-_Tag_2_%2852955296405%29.jpg",
   "og": "https://ledger.seadice.win/img/family-phone-unauthorized-subscription-check-order-og.jpg",
   "local": true
+ },
+ "debt-mental-bandwidth-number-of-accounts": {
+  "file": "File:Soroban (Abacus).JPG",
+  "src": "/img/debt-mental-bandwidth-number-of-accounts.webp",
+  "src640": "/img/debt-mental-bandwidth-number-of-accounts-sm.webp",
+  "w": 960,
+  "h": 385,
+  "alt": "そろばん",
+  "artist": "Fisle",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Soroban_(Abacus).JPG",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Soroban_%28Abacus%29.JPG/960px-Soroban_%28Abacus%29.JPG",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Soroban_%28Abacus%29.JPG/500px-Soroban_%28Abacus%29.JPG",
+  "og": "https://ledger.seadice.win/img/debt-mental-bandwidth-number-of-accounts-og.jpg",
+  "local": true
  }
 }
