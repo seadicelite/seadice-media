@@ -268,6 +268,7 @@ def build(slug, preview=None):
     if (sn := sidenav.apply(cfg, posts, cats)):
         print(f"side index: {sn} pages")
     site_og(cfg)
+    caption_links(cfg)
     if (bn := title_brand(cfg)):
         print(f"title brand: {bn} pages -> {cfg['titleName']}")
     print(f"built {cfg['path']}index.html ({len(posts)} posts), seo-patched {n} articles, {len(pages)} trust pages, {len(cat_urls)} category hubs"
@@ -298,6 +299,24 @@ def title_brand(cfg):
             f.write_text(s2)
             n += 1
     return n
+
+
+CAPLINK = "/*caplink*/.hero figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}"
+
+
+def caption_links(cfg):
+    """写真の出典リンク（Photo: … / CC BY … / Wikimedia Commons）を、キャプションと同じ色＋下線にする。
+    以前の photo.py は var(--link,#7dd3fc) で、--link の無い明るいテーマでは水色が背景に溶け、
+    リンク色の指定が無いテンプレート（umbra 等）では暗い背景に既定の青が出ていた。"""
+    for f in (ROOT / cfg["path"]).rglob("index.html"):
+        t = f.read_text()
+        if '<figure class="hero">' not in t or "/*caplink*/" in t:
+            continue
+        i = t.find("</head>")
+        j = t.rfind("</style>", 0, i)
+        if j < 0:
+            continue
+        f.write_text(t[:j] + CAPLINK + t[j:])
 
 
 def site_og(cfg):

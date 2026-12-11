@@ -288,7 +288,7 @@ AI時代の困りごとはSEADICE(https://seadice.win/)が運営する、無料�
 ## ツールとアプリ（無料・登録不要）
 
 - 一覧: https://ai.seadice.win/tools/
-- [詐欺チェッカー](https://tantei.seadice.win/check/): Webツール。届いたSMS・メールの文面が怪しいかを、その場で無料で確かめる
+- [詐欺チェッカー](https://seadice-tantei.web.app/check/): Webツール。届いたSMS・メールの文面が怪しいかを、その場で無料で確かめる
 - [Decoy Notes（ダミー付き暗号メモ）](https://seadice.win/tools/decoy-notes/): Webツール。正しい合言葉なら本物、ちがう合言葉ならダミーのメモが開く。暗号化してブラウザ内だけに保存
 - [こまめ休憩タイマー](https://seadice.win/tools/kyukei-timer/): Webツール。10分作業→90秒休憩を自動でくり返す、集中を保つためのタイマー
 - [先に動く5分タイマー](https://seadice.win/tools/saki-ni-ugoku/): Webツール。やる気を待たずに5分だけ動き、前後の気分を記録する（行動活性化の研究がもと）

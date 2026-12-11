@@ -212,7 +212,7 @@ def top_links(cfg):
     m = t.find("<!--mastend-->")  # mastheadHtml を使うメディアは、このマーカーの直後に置く
     if m >= 0:
         t = t[:m] + nav + t[m:]
-        if ".gnav{" not in t:
+        if ".gnav{display:flex" not in t:  # テーマの extraCss に .gnav{...} の上書きだけがあっても土台を入れる
             t = t.replace("</style>", EXTRA_CSS + "</style>", 1)
         f.write_text(t)
         return
@@ -223,7 +223,7 @@ def top_links(cfg):
         return
     j = t.find(k, i) + len(k)
     t = t[:j] + nav + t[j:]
-    if ".gnav{" not in t:
+    if ".gnav{display:flex" not in t:  # テーマの extraCss に .gnav{...} の上書きだけがあっても土台を入れる
         t = t.replace("</style>", EXTRA_CSS + "</style>", 1)
     f.write_text(t)
 
