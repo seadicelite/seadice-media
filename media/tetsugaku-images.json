@@ -1479,5 +1479,39 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ch%C3%A2teau_de_Montaigne_-_tower_-_view_from_tower_%2826654400590%29.jpg/500px-Ch%C3%A2teau_de_Montaigne_-_tower_-_view_from_tower_%2826654400590%29.jpg",
   "og": "https://tetsugaku.seadice.win/img/montaigne-que-sais-je-og.jpg",
   "local": true
+ },
+ "thoreau-walden": {
+  "file": "File:Benjamin D. Maxham - Henry David Thoreau - Google Art Project.jpg",
+  "src": "/img/thoreau-walden.webp",
+  "src640": "/img/thoreau-walden-sm.webp",
+  "w": 960,
+  "h": 569,
+  "alt": "ソローの肖像写真",
+  "artist": "B. D. Maxham",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Google_Art_Project.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Google_Art_Project.jpg/960px-Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Google_Art_Project.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Google_Art_Project.jpg/500px-Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Google_Art_Project.jpg",
+  "og": "https://tetsugaku.seadice.win/img/thoreau-walden-og.jpg",
+  "local": true
+ },
+ "protagoras-man-is-the-measure": {
+  "file": "File:Ancient Messene (6).jpg",
+  "src": "/img/protagoras-man-is-the-measure.webp",
+  "src640": "/img/protagoras-man-is-the-measure-sm.webp",
+  "w": 960,
+  "h": 634,
+  "alt": "古代ギリシャの都市メッセーネに残るアゴラ（公共広場）の列柱",
+  "artist": "Peulle",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ancient_Messene_(6).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ancient_Messene_%286%29.jpg/960px-Ancient_Messene_%286%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ancient_Messene_%286%29.jpg/500px-Ancient_Messene_%286%29.jpg",
+  "og": "https://tetsugaku.seadice.win/img/protagoras-man-is-the-measure-og.jpg",
+  "local": true
  }
 }

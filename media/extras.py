@@ -564,8 +564,8 @@ SYM_CSS = (".sym{border:1px solid var(--text);margin:0 0 28px}"
 
 def _symptom(title):
     import re
-    m = re.match(r"(.+?[。？])", title)
-    return (m.group(1) if m else title).rstrip("。")
+    m = re.match(r"(.+?[。？｜])", title)
+    return (m.group(1) if m else title).rstrip("。｜")
 
 
 def symptoms(cfg, posts, cats, theme, favicon, css):

@@ -950,5 +950,39 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Chocolate_tempering_1.jpg/500px-Chocolate_tempering_1.jpg",
   "og": "https://choco.seadice.win/img/maker-bias-ikea-effect-og.jpg",
   "local": true
+ },
+ "giving-chocolate-happiness": {
+  "file": "File:Coconut Balls.jpg",
+  "src": "/img/giving-chocolate-happiness.webp",
+  "src640": "/img/giving-chocolate-happiness-sm.webp",
+  "w": 960,
+  "h": 768,
+  "alt": "贈り物にする手作りのチョコ",
+  "artist": "bjacobdawson",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Coconut_Balls.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Coconut_Balls.jpg/960px-Coconut_Balls.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Coconut_Balls.jpg/500px-Coconut_Balls.jpg",
+  "og": "https://choco.seadice.win/img/giving-chocolate-happiness-og.jpg",
+  "local": true
+ },
+ "bloom-whiteness-index": {
+  "file": "File:Marzipanosterei mit Fettreif.JPG",
+  "src": "/img/bloom-whiteness-index.webp",
+  "src640": "/img/bloom-whiteness-index-sm.webp",
+  "w": 960,
+  "h": 663,
+  "alt": "表面が白くなったチョコ",
+  "artist": "Salino01",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Marzipanosterei_mit_Fettreif.JPG",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Marzipanosterei_mit_Fettreif.JPG/960px-Marzipanosterei_mit_Fettreif.JPG",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Marzipanosterei_mit_Fettreif.JPG/500px-Marzipanosterei_mit_Fettreif.JPG",
+  "og": "https://choco.seadice.win/img/bloom-whiteness-index-og.jpg",
+  "local": true
  }
 }
