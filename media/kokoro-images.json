@@ -6781,5 +6781,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Mohamed_Saeed_Financial_%26_Business_Advisor.jpg/500px-Mohamed_Saeed_Financial_%26_Business_Advisor.jpg",
   "og": "https://mentalai.seadice.win/img/work-tension-posture-head-up-og.jpg",
   "local": true
+ },
+ "ai-fake-or-real-cant-tell-tired": {
+  "file": "File:Ross wide-angle surveillance lens closeup view.jpg",
+  "src": "/img/ai-fake-or-real-cant-tell-tired.webp",
+  "src640": "/img/ai-fake-or-real-cant-tell-tired-sm.webp",
+  "w": 960,
+  "h": 960,
+  "alt": "カメラのレンズのアップ",
+  "artist": "Hakkasberra",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ross_wide-angle_surveillance_lens_closeup_view.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Ross_wide-angle_surveillance_lens_closeup_view.jpg/960px-Ross_wide-angle_surveillance_lens_closeup_view.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Ross_wide-angle_surveillance_lens_closeup_view.jpg/500px-Ross_wide-angle_surveillance_lens_closeup_view.jpg",
+  "og": "https://mentalai.seadice.win/img/ai-fake-or-real-cant-tell-tired-og.jpg",
+  "local": true
  }
 }
