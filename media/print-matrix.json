@@ -102,6 +102,12 @@
     "fix": [
      "first-layer-not-sticking",
      "remove-print-from-bed"
+    ],
+    "know": [
+     "elephant-foot-first-layer"
+    ],
+    "use": [
+     "elephant-foot-first-layer"
     ]
    }
   },

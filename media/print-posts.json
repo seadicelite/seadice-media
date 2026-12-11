@@ -1,5 +1,13 @@
 [
  {
+  "slug": "elephant-foot-first-layer",
+  "category": "失敗と直し方",
+  "type": "guide",
+  "date": "2026-12-11",
+  "title": "3Dプリントの底が広がる「象の足」はなぜ起きる？ 原因と直し方・補正値の測り方",
+  "summary": "熱でやわらかい1層目がつぶれて広がる。ノズルの高さ→ベッド温度→補正（0.2mm前後）の順に直し、寸法は測って決める"
+ },
+ {
   "slug": "what-can-3d-printer-make",
   "category": "はじめる",
   "type": "guide",

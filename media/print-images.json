@@ -508,5 +508,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Fully_assembled_3D_printable_wrench.jpg/500px-Fully_assembled_3D_printable_wrench.jpg",
   "og": "https://print.seadice.win/img/print-large-parts-split-og.jpg",
   "local": true
+ },
+ "elephant-foot-first-layer": {
+  "file": "File:3D-Printed Biodegradable Human Bone Scaffold 4.jpg",
+  "src": "/img/elephant-foot-first-layer.webp",
+  "src640": "/img/elephant-foot-first-layer-sm.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "3Dプリンターで刷った造形物",
+  "artist": "Donvikro",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:3D-Printed_Biodegradable_Human_Bone_Scaffold_4.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/3D-Printed_Biodegradable_Human_Bone_Scaffold_4.jpg/960px-3D-Printed_Biodegradable_Human_Bone_Scaffold_4.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/3D-Printed_Biodegradable_Human_Bone_Scaffold_4.jpg/500px-3D-Printed_Biodegradable_Human_Bone_Scaffold_4.jpg",
+  "og": "https://print.seadice.win/img/elephant-foot-first-layer-og.jpg",
+  "local": true
  }
 }
