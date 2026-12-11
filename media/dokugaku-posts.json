@@ -1,5 +1,13 @@
 [
   {
+    "slug": "ai-text-to-speech-voice-learning",
+    "category": "AIと独学",
+    "date": "2026-12-11",
+    "title": "「AIの読み上げ音声で勉強しても、人の声と同じくらい身につく？」合成音声と学習の研究（昔の機械音声・今の合成音声・本人の声のクローンの比べ）",
+    "summary": "今の自然な合成音声なら、人の声とテストの点はほぼ同じだった。昔の機械的な声では下がった。差がつくのは一気に聞くか、間をあけて聞くか。",
+    "type": "guide"
+  },
+  {
     "slug": "listening-test-question-preview",
     "category": "勉強法",
     "type": "guide",

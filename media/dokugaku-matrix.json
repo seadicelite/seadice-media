@@ -563,7 +563,8 @@
           "ai-writing-feedback-revision",
           "self-explanation-vs-ai-explanation",
           "ai-grading-vs-self-grading-accuracy",
-          "ai-made-flashcards-vs-self-made"
+          "ai-made-flashcards-vs-self-made",
+          "ai-text-to-speech-voice-learning"
         ],
         "how": [
           "ai-practice-questions-how-to",

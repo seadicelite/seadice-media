@@ -5964,5 +5964,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/JLab_Studio_Black_Headphones.jpg/500px-JLab_Studio_Black_Headphones.jpg",
   "og": "https://dokugaku.seadice.win/img/listening-test-question-preview-og.jpg",
   "local": true
+ },
+ "ai-text-to-speech-voice-learning": {
+  "file": "File:Passport documents desk (Unsplash).jpg",
+  "src": "/img/ai-text-to-speech-voice-learning.webp",
+  "src640": "/img/ai-text-to-speech-voice-learning-sm.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "机の上のイヤホンとスマートフォン",
+  "artist": "Alex Robert alexrobert",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Passport_documents_desk_(Unsplash).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Passport_documents_desk_%28Unsplash%29.jpg/960px-Passport_documents_desk_%28Unsplash%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Passport_documents_desk_%28Unsplash%29.jpg/500px-Passport_documents_desk_%28Unsplash%29.jpg",
+  "og": "https://dokugaku.seadice.win/img/ai-text-to-speech-voice-learning-og.jpg",
+  "local": true
  }
 }
