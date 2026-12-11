@@ -83,6 +83,9 @@
         ],
         "data": [
           "bloom-days"
+        ],
+        "use": [
+          "bloom-whiteness-index"
         ]
       }
     },
