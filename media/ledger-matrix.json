@@ -122,7 +122,8 @@
      "retail-therapy-mood-shopping"
     ],
     "notice": [
-     "self-reward-stress-shopping-self-check"
+     "self-reward-stress-shopping-self-check",
+     "oshikatsu-spending-self-check"
     ],
     "fix": [
      "stress-shopping-swap-if-then"
@@ -278,7 +279,8 @@
    "lead": "損得では金利の高い借金から返すのが正解ですが、件数を減らす「小さな勝利」がやる気を保ち、完済しやすくしていました。両方を組み合わせる返し方を研究から読めます。",
    "cells": {
     "why": [
-     "debt-interest-underestimation-exponential-growth-bias"
+     "debt-interest-underestimation-exponential-growth-bias",
+     "debt-mental-bandwidth-number-of-accounts"
     ],
     "notice": [
      "debt-secrecy-self-check",

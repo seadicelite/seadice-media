@@ -1,5 +1,21 @@
 [
  {
+  "slug": "parfit-personal-identity",
+  "category": "現代思想",
+  "type": "guide",
+  "date": "2026-12-11",
+  "title": "パーフィットの人格の同一性とは？「私」が続くとはどういうことか",
+  "summary": "転送装置や脳の分割の思考実験から、「同じ人かどうか」より心のつながりが大事だと論じたパーフィット。『理由と人格』の考えを生活の言葉で整理。"
+ },
+ {
+  "slug": "diogenes-cynic-freedom",
+  "category": "古代・中世哲学",
+  "type": "guide",
+  "date": "2026-12-11",
+  "title": "ディオゲネスと犬儒派とは？ 何も持たないことで自由になろうとした哲学",
+  "summary": "かめに住み、大王に「日が当たらないからどいてくれ」と答えたディオゲネス。犬儒派の自足・率直さ・「世界の市民」の意味を原典の逸話から整理。"
+ },
+ {
   "slug": "protagoras-man-is-the-measure",
   "category": "古代・中世哲学",
   "type": "guide",
