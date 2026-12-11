@@ -60,12 +60,14 @@
         ],
         "myth": [
           "hard-food-eat-less-myth",
-          "fried-senbei-oil-crispness-myth"
+          "fried-senbei-oil-crispness-myth",
+          "thin-senbei-crispness-thickness"
         ],
         "make": [
           "mochigome-blend-lighter",
           "oil-in-dough",
-          "mochi-dough-hardening-time"
+          "mochi-dough-hardening-time",
+          "rice-amylose-senbei-hardness"
         ],
         "data": [
           "senbei-hardness-measured"

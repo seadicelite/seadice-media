@@ -574,6 +574,32 @@
       "level": "b",
       "text": "大人の実験では、絵は訳より良くならず、「覚えた」と過信しやすかった。隠して思い出す練習を入れると、絵の方が訳より覚えられました。",
       "slug": "vocabulary-pictures-vs-translation"
+    },
+    {
+      "id": "speaking-correction",
+      "name": "英会話で間違いを直してもらう",
+      "belief": "会話中に直されると話せなくなるので、直さない方がいい",
+      "level": "a",
+      "text": "話すときの訂正には中くらいの効果があり、後まで残りました。正しく言い直されるより、自分で直すよう促される訂正の方が効果が大きい結果でした。",
+      "evidence": "meta",
+      "slug": "speaking-error-correction-feedback"
+    },
+    {
+      "id": "redundant-captions",
+      "name": "話す内容と同じ文字を画面に出す（読み上げスライド・同じ字幕）",
+      "belief": "目と耳の両方で受け取ると覚えやすい",
+      "level": "b",
+      "text": "図のない説明なら文字＋音声は音声だけより良い結果でした。図やアニメのある授業では、まったく同じ文字は学びを下げやすく、要点の語だけの方が良い結果でした。",
+      "evidence": "meta",
+      "slug": "narration-same-text-slides-redundancy"
+    },
+    {
+      "id": "listening-preview",
+      "name": "リスニング試験で設問を先読みする",
+      "belief": "設問を先に読むと点が上がる",
+      "level": "b",
+      "text": "問いの文を先に読み、選択肢は音声のあとで見る形が最も点が高い実験がありました。選択肢だけを先に読むと正解が少なくなりました。",
+      "slug": "listening-test-question-preview"
     }
   ]
 }

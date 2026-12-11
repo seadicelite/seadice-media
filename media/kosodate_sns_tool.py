@@ -33,7 +33,7 @@ FAQ = [
 ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebApplication", "name": "AIで練習するSNS（子ども向け）", "url": URL, "applicationCategory": "EducationalApplication",
      "operatingSystem": "Any", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"},
-     "description": "本物のSNSを使う前に、知らない人からのDM・悪口・写真の投稿・詐欺リンク・闇バイトのさそいなど20の場面を練習できる子ども向けツール。自由に投稿できるフリーモードつき。返事にAIがアドバイス。無料・広告なし・登録不要。",
+     "description": "子どもが安全にSNSを使い始めるための練習ツール。本物のSNSを使う前に、知らない人からのDM・悪口・写真の投稿・詐欺リンク・闇バイトのさそいなど20の場面を練習できる子ども向けツール。自由に投稿できるフリーモードつき。返事にAIがアドバイス。無料・広告なし・登録不要。",
      "publisher": {"@type": "Organization", "@id": "https://seadice.win/#organization", "name": "SEADICE", "url": "https://seadice.win/"}},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]}
 LD = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
@@ -45,7 +45,7 @@ DATA = {"levels": LEVELS, "events": FREE_EVENTS, "fallback": FALLBACK_COMMENTS, 
                     "steps": [{"id": t["id"], "msgs": t["msgs"], "choices": t["choices"]} for t in s["steps"]]} for s in SCENES]}
 
 BODY = """<script type="application/ld+json">%LD%</script>
-<p>本物のSNSを使う前に、知らない人からのDMや悪口、写真の投稿などを、安全に練習できる子ども向けのページです。20の場面をクリアしていく「ステップモード」と、自由に投稿して試す「フリーモード」があります。無料・広告なし・登録不要です。</p>
+<p>子どもが安全にSNSを使い始めるための、始める前の練習ページです。本物のSNSを使う前に、知らない人からのDMや悪口、写真の投稿などを安全に練習できます。20の場面をクリアしていく「ステップモード」と、自由に投稿して試す「フリーモード」があります。無料・広告なし・登録不要です。</p>
 <div class="sp-app" id="sp">
 <div class="sp-top"><b>れんしゅうSNS</b><span>あいては練習用のキャラクターだよ</span></div>
 <div class="sp-tabs" role="tablist"><button type="button" id="sp-t1" role="tab" aria-selected="true">ステップモード</button><button type="button" id="sp-t2" role="tab" aria-selected="false">フリーモード</button></div>
@@ -84,7 +84,7 @@ BODY = """<script type="application/ld+json">%LD%</script>
 </ul>
 <p>修了証は「スマホを持つ前の約束」に使えます。家族のSNS・スマホのルールは<a href="/rules/">わが家のルールづくり</a>で作って印刷できます。</p>
 <div class="note">危ない相手役の文章は、SEADICEが用意した練習用のものです。AI（Anthropic社のClaude）が行うのは、返事・投稿の判定と短いアドバイス、クラスメイト役の短いコメントだけで、入力は保存しません。AIは1日に決まった回数までで、それを超えても練習は続けられます。</div>
-<p class="note">iPhone・iPadでは、同じ20の場面をアプリ<a href="https://apps.apple.com/app/id6820029513?ct=kosodate" target="_blank" rel="noopener">「れんしゅうSNS」（無料）</a>でも練習できます。アプリ版はAIを使わず、保護者確認つきです。</p>
+<p class="note">iPhone・iPadでは、同じ20の場面をアプリ<a href="https://apps.apple.com/app/id6820029513?ct=kosodate" target="_blank" rel="noopener">「れんしゅうSNS」（無料）</a>でも練習できます。アプリ版はAIを使わず、練習中は通信もしません。チャット・写真・動画などに似た画面で、選んだあと「どうなったか」まで見られます。保護者確認つきで、英語にも対応しています。</p>
 <h2>よくある質問</h2>
 %FAQ%
 <script>

@@ -6781,5 +6781,39 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Mohamed_Saeed_Financial_%26_Business_Advisor.jpg/500px-Mohamed_Saeed_Financial_%26_Business_Advisor.jpg",
   "og": "https://mentalai.seadice.win/img/work-tension-posture-head-up-og.jpg",
   "local": true
+ },
+ "ai-fake-or-real-cant-tell-tired": {
+  "file": "File:Ross wide-angle surveillance lens closeup view.jpg",
+  "src": "/img/ai-fake-or-real-cant-tell-tired.webp",
+  "src640": "/img/ai-fake-or-real-cant-tell-tired-sm.webp",
+  "w": 960,
+  "h": 960,
+  "alt": "カメラのレンズのアップ",
+  "artist": "Hakkasberra",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ross_wide-angle_surveillance_lens_closeup_view.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Ross_wide-angle_surveillance_lens_closeup_view.jpg/960px-Ross_wide-angle_surveillance_lens_closeup_view.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Ross_wide-angle_surveillance_lens_closeup_view.jpg/500px-Ross_wide-angle_surveillance_lens_closeup_view.jpg",
+  "og": "https://mentalai.seadice.win/img/ai-fake-or-real-cant-tell-tired-og.jpg",
+  "local": true
+ },
+ "binge-watching-autoplay-sleep-prevent": {
+  "file": "File:DSC 8562 A luxurious bedroom opens onto a private deck with lounge chairs overlooking a serene pool and ornate fountain blending elegant indoor decor with tranquil outdoor scenery.jpg",
+  "src": "/img/binge-watching-autoplay-sleep-prevent.webp",
+  "src640": "/img/binge-watching-autoplay-sleep-prevent-sm.webp",
+  "w": 960,
+  "h": 639,
+  "alt": "テレビのある薄暗い寝室",
+  "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DSC_8562_A_luxurious_bedroom_opens_onto_a_private_deck_with_lounge_chairs_overlooking_a_serene_pool_and_ornate_fountain_blending_elegant_indoor_decor_with_tranquil_outdoor_scenery.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/DSC_8562_A_luxurious_bedroom_opens_onto_a_private_deck_with_lounge_chairs_overlooking_a_serene_pool_and_ornate_fountain_blending_elegant_indoor_decor_with_tranquil_outdoor_scenery.jpg/960px-thumbnail.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/DSC_8562_A_luxurious_bedroom_opens_onto_a_private_deck_with_lounge_chairs_overlooking_a_serene_pool_and_ornate_fountain_blending_elegant_indoor_decor_with_tranquil_outdoor_scenery.jpg/500px-thumbnail.jpg",
+  "og": "https://mentalai.seadice.win/img/binge-watching-autoplay-sleep-prevent-og.jpg",
+  "local": true
  }
 }

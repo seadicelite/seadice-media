@@ -101,7 +101,9 @@
     "notice": [
      "noise-at-home-burglar-robbery-response"
     ],
-    "after": [],
+    "after": [
+     "home-robbery-victim-aftercare"
+    ],
     "use": []
    }
   },
@@ -418,7 +420,9 @@
    "id": "yami-baito",
    "label": "闇バイトへの勧誘",
    "cells": {
-    "data": [],
+    "data": [
+     "yami-baito-arrests-statistics"
+    ],
     "why": [
      "yami-baito-recruitment-signs"
     ],
