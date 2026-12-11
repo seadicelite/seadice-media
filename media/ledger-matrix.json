@@ -47,6 +47,7 @@
      "online-impulse-buying-tips"
     ],
     "after": [
+     "live-commerce-impulse-buying-recovery-steps",
      "impulse-purchase-regret-return"
     ],
     "use": [
@@ -74,7 +75,8 @@
      "sale-overbuying-opportunity-cost"
     ],
     "after": [
-     "sale-overbuying-recovery"
+     "sale-overbuying-recovery",
+     "sale-overbuying-declutter-tips"
     ],
     "use": [
      "sale-purchase-checklist-calculator"
@@ -93,10 +95,12 @@
      "small-change-invisible-spending"
     ],
     "notice": [
-     "cashless-overspending-self-check"
+     "cashless-overspending-self-check",
+     "bnpl-overspending-self-check"
     ],
     "fix": [
-     "cashless-overspending-prevention-tips"
+     "cashless-overspending-prevention-tips",
+     "card-notification-spending-awareness-tips"
     ],
     "after": [
      "revolving-debt-recovery-steps",
@@ -146,7 +150,8 @@
      "status-spending-self-check"
     ],
     "fix": [
-     "status-spending-gratitude-self-compassion"
+     "status-spending-gratitude-self-compassion",
+     "status-spending-sns-time-limit-tips"
     ],
     "after": [
      "status-overspending-recovery",
@@ -202,7 +207,8 @@
      "subscription-price-hike-downgrade-tips"
     ],
     "after": [
-     "subscription-unused-months-paid-recovery"
+     "subscription-unused-months-paid-recovery",
+     "family-phone-unauthorized-subscription-check-order"
     ],
     "use": [
      "subscription-fixed-cost-review-checklist",
@@ -257,7 +263,8 @@
      "shrinkflation-unit-price-shopping-tips"
     ],
     "after": [
-     "budget-deficit-month-recovery"
+     "budget-deficit-month-recovery",
+     "direct-debit-low-balance-first-steps"
     ],
     "use": [
      "irregular-expenses-monthly-setaside-calculator",
@@ -278,7 +285,8 @@
      "debt-total-count-self-check"
     ],
     "fix": [
-     "debt-repayment-keep-going-tips"
+     "debt-repayment-keep-going-tips",
+     "lending-self-restraint-system-tips"
     ],
     "after": [
      "debt-repayment-small-victories",
@@ -313,7 +321,8 @@
      "sns-investment-scam-recovery-steps"
     ],
     "use": [
-     "investing-readiness-checklist"
+     "investing-readiness-checklist",
+     "sns-investment-offer-checklist"
     ]
    }
   },
@@ -339,7 +348,8 @@
      "money-anxiety-crisis-recovery-steps"
     ],
     "use": [
-     "money-scarcity-checklist-outlook"
+     "money-scarcity-checklist-outlook",
+     "money-trouble-helpline-quick-table"
     ]
    }
   },
@@ -357,7 +367,8 @@
      "couples-money-misalignment-self-check"
     ],
     "fix": [
-     "couples-money-talk-tips"
+     "couples-money-talk-tips",
+     "parent-money-request-limit-tips"
     ],
     "after": [
      "couples-money-fight-after-repair",

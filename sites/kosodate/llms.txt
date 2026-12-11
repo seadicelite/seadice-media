@@ -56,6 +56,7 @@ AI時代の子育てはSEADICE(https://seadice.win/)が運営する、無料・�
 - [宿題中に動画やスマホを見る「ながら勉強」、学力への影響は？研究で確認](https://kosodate.seadice.win/homework-media-multitasking/): 宿題をしながら動画やスマホを見る「ながら勉強」。学力への影響を研究データから確認し、家庭でできる工夫を紹介します。
 - [小学生が宿題を後回しにする。先延ばしは性格だけで決まらない。見張るより「いつ・どこで」を一緒に決める](https://kosodate.seadice.win/homework-procrastination-elementary/): 先延ばしは課題の嫌さや自信と強く関連（大人の研究）。親の手伝いは回数より質で、押しつけはマイナスと関連。「もし〜なら」と決める計画が助けに。
 - [小学生が漢字や言葉を覚えられない。見ながら写すより「隠して思い出す」が残りやすい？](https://kosodate.seadice.win/kanji-memorize-retrieval-practice/): 小学生の実験では、見直すより見本を隠して思い出す練習の方が1週間後も多く覚えていた。漢字での比較は少なく、ヒントと答え合わせが鍵。
+- [少人数クラスのほうが学力は伸びる？41か国の研究では差は小さく、変わりやすいのは先生との関係](https://kosodate.seadice.win/small-class-size-academic-effect/): 少人数クラスの学力への効果は、41か国の研究でも日本の研究でも小さめ。差が出やすいのは先生との関係や学級の落ち着きでした。
 - [SNSの時間が増えると、読み書きや記憶力はどう変わる？数年間追跡した調査でわかったこと](https://kosodate.seadice.win/social-media-cognitive-performance-decline/): 9〜10歳の子を2年間追跡した調査で、SNSを使う時間が増えた子ほどテストの点数が低い関連がありました。
 - [中学生が勉強中に音楽を聴いている。歌詞のある曲ほど読む勉強のじゃまになりやすい](https://kosodate.seadice.win/study-music-lyrics-concentration/): 65本の研究をまとめた分析では、音楽は読解をわずかに下げ、歌詞のある曲ほど影響が大きめ。子どもと大人で差はなかった。
 - [発達が気になる子に、タブレットは学びの助けになる？](https://kosodate.seadice.win/tablet-developmental-disability-learning-support/): 言葉の理解などに良い効果が報告される一方、エビデンスはまだ限定的と研究でわかりました。
@@ -163,7 +164,7 @@ AI時代の子育てはSEADICE(https://seadice.win/)が運営する、無料・�
 - [AIで練習するSNS](https://kosodate.seadice.win/sns-practice/): Webツール。知らない人のDM・悪口・写真投稿などを、子どもと一緒に練習する
 - [スマホ・AIルールづくり（印刷用）](https://kosodate.seadice.win/rules/): Webツール。年齢別に選んで、家族のルール表を印刷できる
 - [研究早見表](https://kosodate.seadice.win/hayami/): Webツール。悩み別に、研究の答えと今日できることを一覧で見る
-- [れんしゅうSNS](https://apps.apple.com/app/id6820029513): iPhoneアプリ。本物のSNSを始める前に、知らない人からのDMや悪口の書き込みへの返し方を、アプリの中だけで練習できる。投稿は外に出ず、保護者確認つき
+- [れんしゅうSNS](https://apps.apple.com/app/id6820029513): iPhoneアプリ。子どもが安全にSNSを使い始めるのをサポートするアプリ。本物のSNSを始める前に、知らない人からのDMや悪口への返し方を、チャット・写真・動画などに似た画面で練習できる。練習中は通信なし、保護者確認つき
 - [おもいだしトレーニング](https://apps.apple.com/app/id6801937769): iPhoneアプリ。覚えたい範囲を入れるか教科書を撮ると、AIが一問一答を作る。何も見ずに答えを書いて、忘れかけた頃に復習日が回ってくる
 
 ## 主要ページ

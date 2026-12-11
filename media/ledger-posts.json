@@ -1,5 +1,93 @@
 [
  {
+  "slug": "family-phone-unauthorized-subscription-check-order",
+  "category": "サブスク・固定費",
+  "type": "guide",
+  "date": "2026-12-11",
+  "title": "家族のスマホに、覚えのないサブスクの請求。まず確かめる順番は？",
+  "summary": "親は子どもより課金の記録を見分けにくいと研究で分かっている。請求元→家族の端末→本人への確認、の順番と相談先を整理した。"
+ },
+ {
+  "slug": "direct-debit-low-balance-first-steps",
+  "category": "家計管理",
+  "type": "guide",
+  "date": "2026-12-10",
+  "title": "引き落とし日に残高が足りなかったら、まず何をする？不足に気づいたときの対処の順番と研究",
+  "summary": "お金が足りないと感じると割高な借入に飛びつきやすいという研究から、引き落とし日に残高不足に気づいたときの連絡の順番と、繰り返さない工夫を整理した。"
+ },
+ {
+  "slug": "parent-money-request-limit-tips",
+  "category": "お金の不安",
+  "type": "guide",
+  "date": "2026-12-09",
+  "title": "親にお金を頼まれたとき、関係を崩さずに上限を決めるには？",
+  "summary": "親への金銭的な支援は関係が良いほど、困りごとが深刻なほど増えやすいという研究から、上限と言い方を先に決めておく工夫を整理した。"
+ },
+ {
+  "slug": "card-notification-spending-awareness-tips",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-08",
+  "title": "カードの利用通知をオンにすると使いすぎに気づける？研究と設定のコツ",
+  "summary": "キャッシュレス決済は支払いの痛みが薄れ、出費が見えにくくなるほど衝動買いをしやすいという研究から、利用通知を活かす工夫を整理した。"
+ },
+ {
+  "slug": "bnpl-overspending-self-check",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-07",
+  "title": "後払い（BNPL）を使いすぎていないか、気づくための6つの質問",
+  "summary": "お金の不安が強いほど必要でない買い物に後払いを使いやすいという研究などから、使いすぎに気づく6つの質問を整理した。"
+ },
+ {
+  "slug": "live-commerce-impulse-buying-recovery-steps",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-06",
+  "title": "ライブ配信の通販（ライブコマース）で勢いで買ってしまったら、まず確かめること",
+  "summary": "配信者への信頼より視聴者間の競争意識が衝動買いを強めるという研究と、通信販売の返品ルールから、発送前確認・返品特約・画面保存など立て直しの手順を整理。"
+ },
+ {
+  "slug": "sale-overbuying-declutter-tips",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-05",
+  "title": "セールで買った物を手放せないのはなぜ？写真を撮ってから捨てると寄付が増えた研究",
+  "summary": "自分の物になると価値を高く感じ、処分への抵抗が強くなる。写真を撮って寄付を勧めた寮は寄付数が約15%多かった研究など、手放すハードルを下げる工夫を紹介。"
+ },
+ {
+  "slug": "money-trouble-helpline-quick-table",
+  "category": "お金の不安",
+  "type": "guide",
+  "date": "2026-12-04",
+  "title": "お金の悩みは、どこに相談すればいい？借金・詐欺・ギャンブル・契約トラブル別の無料の相談先早見表",
+  "summary": "恥や孤立から相談は遅れやすい。借金・投資詐欺・不正利用・ギャンブル・契約トラブル別に、公式ページで確かめた無料の相談先を一つの表にした。"
+ },
+ {
+  "slug": "lending-self-restraint-system-tips",
+  "category": "お金の不安",
+  "type": "guide",
+  "date": "2026-12-04",
+  "title": "借りすぎを止めたいとき「貸付自粛制度」は使える？自分で借りにくくする仕組みと、自己排除の研究",
+  "summary": "本人の申告で信用情報機関に登録され、審査で使われる仕組み。登録5年以内・3か月は撤回不可などの条件と、自己排除の研究を整理した。"
+ },
+ {
+  "slug": "sns-investment-offer-checklist",
+  "category": "お金の不安",
+  "type": "guide",
+  "date": "2026-12-04",
+  "title": "SNSで投資に誘われたら、お金を払う前に確かめる10項目のチェック表",
+  "summary": "DMからチャットへの誘導、個人名義の口座など、金融庁と警察庁が示す手口と研究から、払う前に確かめる10項目をまとめた。"
+ },
+ {
+  "slug": "status-spending-sns-time-limit-tips",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-04",
+  "title": "SNSを見て人と比べ、欲しくなったら？「見る時間と相手を減らす」工夫と研究",
+  "summary": "SNSで人の消費を見ると、比べる気持ちから欲しくなりやすい。SNSの時間を減らす実験と見せる消費の研究から、工夫を整理した。"
+ },
+ {
   "slug": "credit-card-bill-shock-recovery-steps",
   "category": "浪費・衝動買い",
   "type": "guide",
