@@ -207,7 +207,8 @@
      "subscription-price-hike-downgrade-tips"
     ],
     "after": [
-     "subscription-unused-months-paid-recovery"
+     "subscription-unused-months-paid-recovery",
+     "family-phone-unauthorized-subscription-check-order"
     ],
     "use": [
      "subscription-fixed-cost-review-checklist",
