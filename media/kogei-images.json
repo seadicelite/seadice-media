@@ -1009,5 +1009,18 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pullens_Yards_Open_Studios%2C_December_2015_%2823775384370%29.jpg/500px-Pullens_Yards_Open_Studios%2C_December_2015_%2823775384370%29.jpg",
   "og": "https://kogei.seadice.win/img/obori-somayaki-namie-dispersed-kilns-og.jpg",
   "local": true
+ },
+ "arimatsu-narumi-shibori-cnf-antibacterial": {
+  "file": "File:Indigo Dyed Shibori Quilt.JPG",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Indigo_Dyed_Shibori_Quilt.JPG",
+  "src640": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Indigo_Dyed_Shibori_Quilt.JPG",
+  "w": 960,
+  "h": 1439,
+  "alt": "絞り染め（シボリ）のインディゴ染めキルト",
+  "artist": "Saimon2000bd",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Indigo_Dyed_Shibori_Quilt.JPG",
+  "source_label": "Wikimedia Commons"
  }
 }

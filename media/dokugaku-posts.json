@@ -1,5 +1,37 @@
 [
   {
+    "slug": "listening-test-question-preview",
+    "category": "勉強法",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "「リスニング試験は設問を先に読むと点が上がる」は本当？先読みの研究（問いの文・選択肢だけ・何も見ないの比べ）",
+    "summary": "問いの文を先に読むと点が高い結果が多く、選択肢だけを先に読むと点が下がった。先読みは実際以上に役立つと感じやすい。"
+  },
+  {
+    "slug": "cannot-write-kanji-smartphone-reset",
+    "category": "記憶・覚え方",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "スマホばかりで漢字が書けなくなった。どう立て直す？「読めるのに書けない」の研究と、見ずに書いて思い出す練習",
+    "summary": "機器で打つ量が多く手で書く量が少ない人ほど、読めるのに書けない字が多かった。書けない字を集め、見ずに書いて確かめる。"
+  },
+  {
+    "slug": "narration-same-text-slides-redundancy",
+    "category": "勉強法",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "講義動画で、話している内容と同じ文字が画面に出ると覚えやすい？「読み上げスライド」と字幕の研究（冗長性効果の判定）",
+    "summary": "図のない説明なら文字＋音声は音声だけより良い。図やアニメがあると同じ文字はかえって妨げになりやすく、要点の語だけが良い。"
+  },
+  {
+    "slug": "speaking-error-correction-feedback",
+    "category": "勉強法",
+    "type": "guide",
+    "date": "2026-12-04",
+    "title": "英会話で間違いを直してもらうと、話す力は伸びる？「正しく言い直す」と「自分で直させる」訂正の研究（効く・効かないの判定）",
+    "summary": "話すときの訂正には効果があり後まで残った。正しく言い直されるより、自分で直すよう促される方が効果が大きかった。"
+  },
+  {
     "slug": "vocabulary-pictures-vs-translation",
     "category": "記憶・覚え方",
     "type": "guide",
