@@ -65,7 +65,8 @@
         "make": [
           "mochigome-blend-lighter",
           "oil-in-dough",
-          "mochi-dough-hardening-time"
+          "mochi-dough-hardening-time",
+          "rice-amylose-senbei-hardness"
         ],
         "data": [
           "senbei-hardness-measured"

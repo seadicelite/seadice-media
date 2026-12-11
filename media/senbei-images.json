@@ -1140,8 +1140,8 @@
  },
  "okara-fiber-senbei-crunch-sound": {
   "file": "File:Soy Okara (8723752108).jpg",
-  "src": "/img/okara-fiber-senbei-crunch-sound.jpg",
-  "src640": "/img/okara-fiber-senbei-crunch-sound-sm.jpg",
+  "src": "/img/okara-fiber-senbei-crunch-sound.webp",
+  "src640": "/img/okara-fiber-senbei-crunch-sound-sm.webp",
   "w": 960,
   "h": 640,
   "alt": "天板に広げたおから（豆乳をしぼった後の大豆のかす）",
@@ -1150,10 +1150,26 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Soy_Okara_(8723752108).jpg",
   "source_label": "Wikimedia Commons",
-  "unconverted": true,
   "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Soy_Okara_%288723752108%29.jpg/960px-Soy_Okara_%288723752108%29.jpg",
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Soy_Okara_%288723752108%29.jpg/500px-Soy_Okara_%288723752108%29.jpg",
-  "og": "https://senbei.seadice.win/img/okara-fiber-senbei-crunch-sound.jpg",
+  "og": "https://senbei.seadice.win/img/okara-fiber-senbei-crunch-sound-og.jpg",
+  "local": true
+ },
+ "rice-amylose-senbei-hardness": {
+  "file": "File:Thai jasmine rice uncooked periodic.jpg",
+  "src": "/img/rice-amylose-senbei-hardness.webp",
+  "src640": "/img/rice-amylose-senbei-hardness-sm.webp",
+  "w": 960,
+  "h": 960,
+  "alt": "炊く前の白い米粒",
+  "artist": "Seb35",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Thai_jasmine_rice_uncooked_periodic.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Thai_jasmine_rice_uncooked_periodic.jpg/960px-Thai_jasmine_rice_uncooked_periodic.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Thai_jasmine_rice_uncooked_periodic.jpg/500px-Thai_jasmine_rice_uncooked_periodic.jpg",
+  "og": "https://senbei.seadice.win/img/rice-amylose-senbei-hardness-og.jpg",
   "local": true
  }
 }

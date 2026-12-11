@@ -1,5 +1,13 @@
 [
  {
+  "slug": "rice-amylose-senbei-hardness",
+  "category": "材料",
+  "type": "study",
+  "date": "2026-12-11",
+  "title": "うるち米の品種で煎餅の硬さは変わる？茨城県の試作では、アミロースの少ない米だけの煎餅は機械で測った硬さの平均が約1割低かったが有意差はなく、19人の食感の評価も同程度だった（蒸し練り時間も違う、1条件5枚）",
+  "summary": "低アミロース米だけの煎餅は機械の硬さが約1割低い傾向（有意差なし）。量だけで決まらないとする研究も"
+ },
+ {
   "slug": "okara-fiber-senbei-crunch-sound",
   "category": "感じ方",
   "type": "study",
