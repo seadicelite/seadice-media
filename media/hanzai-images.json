@@ -1936,5 +1936,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cleveland_FRB_Vault_Door_-_brightened.jpg/500px-Cleveland_FRB_Vault_Door_-_brightened.jpg",
   "og": "https://hanzai.seadice.win/img/stockholm-syndrome-evidence-og.jpg",
   "local": true
+ },
+ "cognitive-interview-eyewitness": {
+  "file": "File:Desk-laptop-notebook-pen (23958719819).jpg",
+  "src": "/img/cognitive-interview-eyewitness.webp",
+  "src640": "/img/cognitive-interview-eyewitness-sm.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "机の上のノートとペン",
+  "artist": "www.Pixel.la Free Stock Photos",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Desk-laptop-notebook-pen_%2823958719819%29.jpg/960px-Desk-laptop-notebook-pen_%2823958719819%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Desk-laptop-notebook-pen_%2823958719819%29.jpg/500px-Desk-laptop-notebook-pen_%2823958719819%29.jpg",
+  "og": "https://hanzai.seadice.win/img/cognitive-interview-eyewitness-og.jpg",
+  "local": true
  }
 }
