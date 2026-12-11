@@ -1,0 +1,19 @@
+{
+ "3d-printer-fumes-ventilation": {
+  "file": "File:3D printing a snow machine nozzle.jpg",
+  "src": "/img/3d-printer-fumes-ventilation.webp",
+  "src640": "/img/3d-printer-fumes-ventilation-sm.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "作業台の上で造形中の3Dプリンターとパソコン",
+  "artist": "Svitlana Lozova",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:3D_printing_a_snow_machine_nozzle.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/3D_printing_a_snow_machine_nozzle.jpg/960px-3D_printing_a_snow_machine_nozzle.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/3D_printing_a_snow_machine_nozzle.jpg/500px-3D_printing_a_snow_machine_nozzle.jpg",
+  "og": "https://print.seadice.win/img/3d-printer-fumes-ventilation-og.jpg",
+  "local": true
+ }
+}

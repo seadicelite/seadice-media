@@ -1,0 +1,189 @@
+{
+ "enabled": false,
+ "publish": "draft",
+ "slug": "print",
+ "siteType": "article",
+ "name": "3Dプリンター",
+ "path": "sites/print/",
+ "url": "https://print.seadice.win/",
+ "concept": "家庭用3Dプリンターでつまずく所（失敗・材料・設定・安全・お金）を、メーカー公式の資料と材料・環境の研究で解き、今日できる手順にする。実際に A1 mini で刷っている SEADICE CRAFT の経験も添える",
+ "reader": "3Dプリンターを買ったばかり、または買うか迷っている一般の人。「3Dプリンター 糸引き」「3Dプリンター 体に悪い」のように困りごとをそのまま検索してくる",
+ "tone": "やさしく言い切る。専門用語は初出で言い換える。怖がらせない・あおらない。機種の優劣を語らない",
+ "tagline": "つまずきを、根拠で解く。",
+ "lead": "1層目がくっつかない、糸を引く、反る、においが気になる。家庭用3Dプリンターのつまずきを、メーカーの資料と研究から解いて、今日できる手順にします。",
+ "titleSuffix": "家庭用3Dプリンターのつまずきを根拠で解くメディア",
+ "description": "1層目・糸引き・反り・材料の違い・換気・電気代まで。家庭用3Dプリンターのつまずきを、メーカー公式資料と研究から解いて手順にするメディア。出典つき。",
+ "about": "記事はAIがメーカー公式の資料や公開された研究を調べ、出典の内容を確認して作成しています。紹介リンクを載せる場合は、その場所に「紹介リンク」と明記します。",
+ "theme": {
+  "bg": "#0B0D10",
+  "card": "#14181D",
+  "accent": "#FF8A3D",
+  "accent2": "#3DD6C6",
+  "border": "#252B33",
+  "text": "#EEF1F4",
+  "muted": "#8E98A6",
+  "link": "#7FE0D5"
+ },
+ "categories": [
+  {
+   "name": "はじめる",
+   "id": "start",
+   "color": "#FF8A3D",
+   "icon": "dot",
+   "desc": "何が作れるか、始め方の流れ、置き場所・音・におい"
+  },
+  {
+   "name": "材料",
+   "id": "material",
+   "color": "#3DD6C6",
+   "icon": "link",
+   "desc": "PLA・PETG・TPU の違い、湿気と保管、色替え"
+  },
+  {
+   "name": "失敗と直し方",
+   "id": "trouble",
+   "color": "#E0566B",
+   "icon": "shield",
+   "desc": "1層目・糸引き・反り・層ずれ・詰まりの原因と直し方"
+  },
+  {
+   "name": "設定とデータ",
+   "id": "settings",
+   "color": "#8B7FD1",
+   "icon": "eye",
+   "desc": "層の高さ・インフィル・速度、STL・3MFとスライスの基本"
+  },
+  {
+   "name": "仕上げ",
+   "id": "finish",
+   "color": "#E8C547",
+   "icon": "heart",
+   "desc": "サポートの外し方、やすり・塗装、分けて刷って組む"
+  },
+  {
+   "name": "お金と安全",
+   "id": "safety",
+   "color": "#5DA9E9",
+   "icon": "moon",
+   "desc": "電気代・材料費、煙・におい・換気、火の用心"
+  }
+ ],
+ "types": [
+  {
+   "id": "guide",
+   "label": "基本"
+  }
+ ],
+ "template": ".claude/commands/print-template.html",
+ "rulesFrom": ".claude/commands/print.md",
+ "relatedApps": "関連アプリ欄は入れない。記事の最後に SEADICE CRAFT（https://seadice.win/kobo/）への案内を置く",
+ "postsPerRun": 1,
+ "topicQueue": [
+  "3Dプリンターで何が作れる？ できること・できないこと",
+  "3Dプリンターの始め方。データ→スライス→印刷の流れ",
+  "1層目がくっつかない・はがれる原因と直し方",
+  "糸を引く（ストリンギング）の原因と直し方",
+  "反る・角が浮く原因と直し方",
+  "PLA・PETG・TPU の違い。何をどれで刷るか",
+  "フィラメントの湿気と保管",
+  "サポートの付け方と、きれいに外すコツ",
+  "STL・3MFの手に入れ方と作り方",
+  "3Dプリンターの電気代・材料費はいくら？"
+ ],
+ "layout": "magazine",
+ "trust": [
+  [
+   "研究とメーカー資料が根拠",
+   "論文とメーカー公式の資料を、AIが原典と照合して書いています。"
+  ],
+  [
+   "実際に刷っています",
+   "運営の SEADICE は A1 mini で毎日刷り、作った物を SEADICE CRAFT で記録しています。"
+  ],
+  [
+   "紹介リンクは明記",
+   "紹介リンクを載せる所には、その場で「紹介リンク」と書きます。広告はありません。"
+  ]
+ ],
+ "pageSections": {
+  "about": [
+   [
+    "運営",
+    [
+     "{name} は、アプリスタジオ SEADICE（シーダイス）が運営するメディアです。",
+     "{concept_short}"
+    ]
+   ],
+   [
+    "記事の作り方",
+    [
+     "記事は、AI（Claude）がメーカー公式の資料や公開されている研究論文を調べ、内容を確認して整理し、作成しています。",
+     "公開前に、出典の照合など決められた検査を通ったものだけを掲載します。"
+    ]
+   ],
+   [
+    "SEADICE CRAFT",
+    [
+     "運営の SEADICE は、Bambu Lab A1 mini Combo で毎日物を刷り、<a href=\"https://seadice.win/kobo/\">SEADICE CRAFT</a> で作った物と記録を公開しています。"
+    ]
+   ],
+   [
+    "紹介リンクと広告",
+    [
+     "広告は掲載しません。Bambu Lab の紹介リンクを載せる場合は、その場所に「紹介リンク」と明記します。"
+    ]
+   ],
+   [
+    "お問い合わせ",
+    [
+     "記事の誤りのご指摘や、ご意見は <a href=\"mailto:hi@seadice.win\">hi@seadice.win</a> までご連絡ください。"
+    ]
+   ]
+  ],
+  "sources": [
+   [
+    "使う出典",
+    [
+     "メーカー公式の資料（取扱説明・Wiki・材料の技術データシート）、査読のある学術論文、レビュー、公的機関（米国NIOSH・EPA、英国HSE、日本の消費者庁など）の資料を使います。個人のブログや販売ページは出典にしません。",
+     "各記事の末尾に、著者、発行年、タイトル、掲載誌、リンクを載せています。"
+    ]
+   ],
+   [
+    "検証の方法",
+    [
+     "1. 原典を開き、記事に書く数値と主張が原典に書かれていることを1件ずつ照合します。",
+     "2. 確認できなかった数値や主張は、記事から削除します。"
+    ]
+   ],
+   [
+    "写真",
+    [
+     "記事の写真は、Wikimedia Commons の自由に利用できるライセンスの素材を使い、撮影者とライセンスを各記事に表示しています。"
+    ]
+   ],
+   [
+    "訂正について",
+    [
+     "誤りがあれば、確認のうえ修正し、記事の日付を更新します。ご指摘は hi@seadice.win までお願いします。"
+    ]
+   ]
+  ],
+  "disclaimer": [
+   [
+    "情報の性質",
+    [
+     "{name}の記事は、メーカー資料と研究をもとにした一般的な情報です。機種ごとの細かい手順は、お使いの機種の取扱説明書を優先してください。"
+    ]
+   ],
+   [
+    "安全について",
+    [
+     "火災・やけど・換気に関わる内容は、メーカーの注意書きに従ってください。体調に異変を感じたら使用をやめ、医療機関に相談してください。"
+    ]
+   ]
+  ]
+ },
+ "mastheadHtml": "<div class=\"bh-mast\"><div class=\"bh-tape\" aria-hidden=\"true\"></div><div class=\"bh-main\"><div><p class=\"bh-kick\">Layer by layer</p><h1>3Dプリンター</h1><p class=\"bh-tag\">つまずきを、根拠で解く。</p><p class=\"bh-lead\">%LEAD%</p></div><ul class=\"bh-badges\" aria-label=\"このメディアの約束\"><li>SOURCES</li><li>NO ADS</li><li>REAL PRINTS</li></ul></div><dl class=\"bh-meta\"><div><dt>ARTICLES</dt><dd>%POSTS%</dd></div><div><dt>CATEGORIES</dt><dd>%CATS%</dd></div><div><dt>MACHINE</dt><dd>A1 mini</dd></div><div><dt>MADE BY</dt><dd>CRAFT</dd></div></dl></div>",
+ "extraCss": "body{background-image:linear-gradient(rgba(61,214,198,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(61,214,198,.045) 1px,transparent 1px);background-size:28px 28px} .nav-logo{font-family:ui-monospace,\"SFMono-Regular\",Menlo,monospace;font-size:12px;letter-spacing:.2em;background:none;-webkit-text-fill-color:var(--muted);color:var(--muted)} nav.top a.r{font-weight:900;font-size:16px;color:#0B0D10;background:#FF8A3D;padding:3px 12px;border-radius:2px;letter-spacing:.2em} .bh-mast{margin:0 0 36px;border:1px solid var(--border);background:linear-gradient(180deg,rgba(255,138,61,.06),transparent 60%),var(--card);position:relative} .bh-tape{height:16px;background:repeating-linear-gradient(-45deg,#FF8A3D 0 14px,#0B0D10 14px 28px)} .bh-main{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:30px 28px 26px} .bh-kick{font-family:ui-monospace,\"SFMono-Regular\",Menlo,monospace;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#FF8A3D} .bh-mast h1{font-size:clamp(72px,17vw,150px);font-weight:900;line-height:1;letter-spacing:.02em;margin:10px 0 6px;background:none;-webkit-text-fill-color:var(--text);color:var(--text);text-shadow:6px 6px 0 rgba(255,138,61,.18)} .bh-tag{font-size:18px;font-weight:800;color:var(--text)} .bh-lead{font-size:14.5px;color:var(--muted);margin-top:10px;max-width:560px;line-height:1.85} .bh-badges{list-style:none;display:flex;flex-direction:column;gap:8px} .bh-badges li{font-family:ui-monospace,\"SFMono-Regular\",Menlo,monospace;font-size:13px;font-weight:700;letter-spacing:.2em;color:#FF8A3D;border:2px solid #FF8A3D;padding:6px 14px;text-align:center;position:relative} .bh-badges li::before{content:\"\";position:absolute;left:8px;right:8px;top:50%;height:2px;background:#FF8A3D;transform:rotate(-12deg);opacity:.0} .bh-meta{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border)} .bh-meta div{padding:12px 20px;border-left:1px solid var(--border)}.bh-meta div:first-child{border-left:none} .bh-meta dt{font-family:ui-monospace,\"SFMono-Regular\",Menlo,monospace;font-size:12px;letter-spacing:.2em;color:var(--muted)} .bh-meta dd{font-size:28px;font-weight:900;color:var(--text);line-height:1.3}.bh-meta div:nth-child(n+3) dd{color:#FF8A3D} @media(max-width:700px){.bh-main{flex-direction:column;align-items:flex-start;padding:24px 18px}.bh-badges{flex-direction:row;flex-wrap:wrap}.bh-meta{grid-template-columns:1fr 1fr}.bh-meta div:nth-child(3){border-left:none}.bh-meta div:nth-child(n+3){border-top:1px solid var(--border)}} h2.sec{font-family:ui-monospace,\"SFMono-Regular\",Menlo,monospace;font-size:12px;letter-spacing:.3em;color:#FF8A3D;display:flex;align-items:center;gap:12px}h2.sec::after{content:\"\";flex:1;height:6px;background:repeating-linear-gradient(-45deg,#FF8A3D 0 14px,#0B0D10 14px 28px);opacity:.55} .card,.feat,.mhero,.about,.faq details,.empty,.srow{border-radius:4px} .card{border-top:3px solid #FF8A3D}.card .th img,.feat img{filter:saturate(.7) contrast(1.08)}.card:hover{border-color:#FF8A3D} .tile{border-radius:4px;position:relative;overflow:hidden}.tile::after{content:\"\";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(-45deg,var(--c) 0 8px,transparent 8px 16px)} .tile b{font-weight:900}.tag{border-radius:2px;font-weight:700} .ticker .lb{background:repeating-linear-gradient(-45deg,#FF8A3D 0 14px,#0B0D10 14px 28px);color:#0B0D10;font-weight:900;text-shadow:0 0 4px #FF8A3D,0 0 2px #FF8A3D} .sechead h2{font-weight:900}.trust div{border-left:4px solid #FF8A3D;border-radius:2px} .rank li::marker{color:#FF8A3D;font-weight:900}.two:has(.empty){grid-template-columns:1fr}.two section:has(.empty){display:none}",
+ "articleCss": "body{background-image:linear-gradient(rgba(61,214,198,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(61,214,198,.045) 1px,transparent 1px);background-size:28px 28px} nav a.r{font-weight:900;color:#0B0D10;background:#FF8A3D;padding:3px 12px;border-radius:2px;letter-spacing:.2em} h1{font-weight:900;letter-spacing:.01em} .summary{border:1px solid var(--border);border-radius:4px;background:var(--card);position:relative;overflow:hidden;padding-top:34px} .summary::before{content:\"\";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(-45deg,#FF8A3D 0 14px,#0B0D10 14px 28px)} .summary h2{font-family:ui-monospace,\"SFMono-Regular\",Menlo,monospace;letter-spacing:.2em} h2.sec .n{display:table;background:#FF8A3D;color:#0B0D10;padding:3px 10px;font-weight:900;border-radius:2px;font-family:ui-monospace,\"SFMono-Regular\",Menlo,monospace;letter-spacing:.14em;margin-bottom:10px} h2.sec .n::before{content:\"CHECK \"} .answer{background:rgba(255,138,61,.07);border-left:4px solid #FF8A3D;padding:12px 14px;border-radius:0 6px 6px 0} .stat{border-top:4px solid #FF8A3D;border-radius:3px}.study{border-radius:4px;border-left:3px solid #3DD6C6} .step{border-radius:4px;border-left:4px solid #FF8A3D}.step .num{border-radius:4px;font-family:ui-monospace,\"SFMono-Regular\",Menlo,monospace} .ai-badge{border-radius:4px;border-style:dashed}.tag{border-radius:2px;font-weight:700}"
+}

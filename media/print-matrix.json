@@ -1,0 +1,107 @@
+{
+ "cols": [
+  {
+   "id": "know",
+   "label": "知る",
+   "q": "それは何？ 何が起きている？"
+  },
+  {
+   "id": "why",
+   "label": "原因",
+   "q": "なぜ起きる？（メーカー資料・研究）"
+  },
+  {
+   "id": "do",
+   "label": "やり方",
+   "q": "前もってどうすればいい？"
+  },
+  {
+   "id": "fix",
+   "label": "直す",
+   "q": "失敗した・起きたらどう直す？"
+  },
+  {
+   "id": "use",
+   "label": "確かめる",
+   "q": "チェック表・計算・早見表"
+  }
+ ],
+ "rows": [
+  {
+   "id": "start",
+   "label": "はじめる・選ぶ",
+   "cells": {}
+  },
+  {
+   "id": "material",
+   "label": "材料（PLA・PETG・TPU）",
+   "cells": {}
+  },
+  {
+   "id": "moisture",
+   "label": "湿気と保管",
+   "cells": {}
+  },
+  {
+   "id": "adhesion",
+   "label": "1層目・定着",
+   "cells": {}
+  },
+  {
+   "id": "stringing",
+   "label": "糸引き",
+   "cells": {}
+  },
+  {
+   "id": "warp",
+   "label": "反り・割れ",
+   "cells": {}
+  },
+  {
+   "id": "clog",
+   "label": "詰まり・層ずれ",
+   "cells": {}
+  },
+  {
+   "id": "support",
+   "label": "サポート",
+   "cells": {}
+  },
+  {
+   "id": "data",
+   "label": "3Dデータ・スライス",
+   "cells": {}
+  },
+  {
+   "id": "finish",
+   "label": "仕上げ・組み立て",
+   "cells": {}
+  },
+  {
+   "id": "air",
+   "label": "煙・におい・換気",
+   "cells": {
+    "know": [
+     "3d-printer-fumes-ventilation"
+    ],
+    "why": [
+     "3d-printer-fumes-ventilation"
+    ],
+    "do": [
+     "3d-printer-fumes-ventilation"
+    ]
+   }
+  },
+  {
+   "id": "fire",
+   "label": "火・やけど・置き場所",
+   "cells": {}
+  },
+  {
+   "id": "cost",
+   "label": "電気代・材料費",
+   "cells": {}
+  }
+ ],
+ "research": []
+}

@@ -1,0 +1,129 @@
+# 3Dプリンター 全記事本文
+
+> 1層目・糸引き・反り・材料の違い・換気・電気代まで。家庭用3Dプリンターのつまずきを、メーカー公式資料と研究から解いて手順にするメディア。出典つき。
+
+出典: https://print.seadice.win/ (SEADICE運営)。引用の際は各記事のURLを示してください。
+
+---
+
+# 3Dプリンターの煙・においは体に悪い？ 研究でわかったことと、今日からできる換気
+
+URL: https://print.seadice.win/3d-printer-fumes-ventilation/
+カテゴリ: お金と安全
+公開日: 2026-12-11
+
+刷り始めると、ふわっと甘いにおいや、プラスチックが溶けたにおいがする。部屋に置いて大丈夫なのか、気になりますよね。研究でわかっていることと、家でできることを、こわがらせずに整理します。
+
+## 3行でわかる
+
+- 3Dプリンターは刷っている間、目に見えないほど小さな粒子と、においの成分を出す。
+
+- 出る量は材料で大きく変わり、PLAはABSより少なめ。ただしゼロではない。
+
+- 寝室で刷らない・刷っている間は換気する・できれば外へ排気する。この3つが研究で効くとされている。
+
+## 01 何が起きているか3Dプリンターから何が出ているの？
+
+溶かしたプラスチックから、100nm（0.0001mm）より小さい「超微粒子」と、においのもとになる揮発性の成分（VOC）が出ています。
+
+家庭用でいちばん多い、糸状の材料（フィラメント）を溶かして積む方式では、ノズルで熱して溶かしたプラスチックから、超微粒子（とても小さな粒子）とVOC（揮発性有機化合物。空気中に出ていく、においの成分）が出ます。
+
+どの成分がどれだけ出るかは材料で変わります。米国の実験では、ABSからはスチレン、PLAからはラクチド、ナイロン系からはカプロラクタムが多く出ていました[2]。
+
+## 02 研究でわかっていることどれくらい出て、体に悪いの？
+
+粒子の数は材料で大きく変わり、ABSはPLAの約4.6倍でした。VOCは職場の基準より低い報告が多い一方、長時間・何台も・換気が悪い条件では注意が必要です。
+
+約4.6倍ABSとPLAの、粒子の数の平均の差（研究のまとめ、2019年）
+
+100nm未満出る粒子の大半の大きさ（ABS・PLAとも）
+
+98%以上外へ出す排気で減った粒子の割合（米国NIOSHの実験、2025年）
+
+42本対策の効き目を調べた研究のまとめの対象（2022年）
+
+Byrleyら、米国環境保護庁（2019）[1]
+
+16本の研究をまとめると、出る粒子の大半は100nm未満でした。空気中の粒子の数の平均は、ABSが1cm³あたり約30万個、PLAが約6.5万個で、ABSのほうが多くなりました。
+
+対象: 3Dプリンターの放出を測った16本の論文 ／ 限界: 平均値を出せたのは7本だけで、測り方が研究ごとにばらばら。
+
+Azimiら（2016）[2]
+
+市販の5機種・最大9種類の材料で測ると、粒子が出る速さは1分あたり約1億〜1000億個と大きな幅があり、いちばん効いていたのは材料の種類でした。換気の悪い場所での使用には注意が必要だとしています。
+
+対象: 試験用の部屋で、5機種×最大9材料 ／ 限界: 2016年の機種。今の機種とは違う可能性がある。
+
+Baguleyら、英国安全衛生庁などのチーム（2026）[3]
+
+これまでの研究では、個々のVOCの濃度は英国の職場の基準より低く報告されていました。ただし測り方が基準と違うため安全とは言い切れず、長い印刷・複数台・換気が悪いと、吸う量が増えるとしています。
+
+対象: 3DプリンターのVOCを調べた研究のまとめ ／ 限界: 健康への長い影響は、まだはっきりしていない。
+
+## 03 今日からできる手順家ではどうすればいい？
+
+置く場所を選び、刷っている間は換気し、材料はまずPLAから。研究では、外へ出す排気がいちばん効きました。
+
+1. 寝室・子ども部屋で刷らない: 人が長くいる部屋、寝ている部屋には置かない。刷っている間は、同じ部屋に張りついていないようにする。
+所要 置き場所を決めるだけ
+
+2. 刷っている間は換気する: 窓を少し開ける、換気扇を回す。換気扇や窓の近くに置くと、出たものが部屋に広がりにくくなります。
+所要 1分
+
+3. 材料はまずPLAにする: 粒子の数はABSよりPLAのほうが少ない、という結果でした[1]。ABS・ASAなどを使うときは、囲いと排気を用意してから。
+所要 材料を選ぶだけ
+
+4. 長く刷る・何台も使うなら、外へ出す: 米国NIOSHの実験では、外へ出す排気がいちばん効き、粒子を98%以上減らしました[5]。囲うだけ（ケースに入れるだけ）より、排気と組み合わせるほうが効く、という研究のまとめもあります[4]。
+所要 半日（排気の準備）
+
+## 04 うまくいかないとき換気してもにおいが気になるときは？
+
+材料の温度がメーカーの推奨より高すぎないか確かめ、部屋から離れる時間を増やします。
+
+- ノズルの温度が、材料のメーカーが勧める範囲を超えていないか確かめる。
+
+- 刷り終わってもしばらく換気を続け、部屋の空気を入れ替えてから戻る。
+
+- 囲い（エンクロージャー）だけで済ませない。米国NIOSHの実験では、囲いだけだと減り方が67〜95%と幅がありました[5]。
+
+## 05 よくある質問
+
+Q. PLAなら安全と言っていい？
+A. 「ABSより少ない」とは言えますが「出ない」わけではありません。メタ分析ではPLAでも粒子の多くが100nm未満の小さなものでした[1]。PLAでも、寝室で刷らない・換気するは同じです。
+
+Q. 空気清浄機を置けば大丈夫？
+A. 米国NIOSHの実験では、HEPAフィルターと送風機を組み合わせた手作りの装置でも粒子の多くを減らせました[5]。ただしこれは試験用の箱の中の結果で、レビューでは実際の部屋では効き目が下がる傾向も報告されています[4]。清浄機だけに頼らず、換気と組み合わせるのが無難です。
+
+Q. 光造形（レジン）の3Dプリンターは？
+A. レジンも、刷っている間ににおいの成分（アクリル系の成分）を出します。英国の実験では、プリンターから0.5mの位置より2mの位置のほうが、においの成分の合計が71〜84%低くなりました[6]。離れること、換気することが効きます。
+
+Q. 子どもやペットがいる家では？
+A. レビューは、子ども・高齢の人・呼吸器の病気がある人など影響を受けやすい人への配慮が必要だとしています[3]。この人たちが長くいる部屋には置かず、刷っている間はその部屋から離すのが安心です。
+
+Q. 体調が悪くなったら？
+A. すぐに印刷を止めて部屋の空気を入れ替え、その部屋から離れてください。症状が続くときは医療機関に相談してください。
+
+SEADICE CRAFT
+
+運営もPLAで刷っています
+
+運営の SEADICE は A1 mini で毎日物を刷り、作った物と記録を公開しています。
+
+- SEADICE CRAFT を見る
+
+使っている機械: Bambu Lab A1 mini Combo（紹介リンク）
+
+## 出典
+
+- Byrley P, George BJ, Boyes WK, Rogers K (2019). Particle emissions from fused deposition modeling 3D printers: Evaluation and meta-analysis. Science of the Total Environment, 655, 395-407. https://doi.org/10.1016/j.scitotenv.2018.11.070
+
+- Azimi P, Zhao D, Pouzet C, Crain NE, Stephens B (2016). Emissions of Ultrafine Particles and Volatile Organic Compounds from Commercially Available Desktop Three-Dimensional Printers with Multiple Filaments. Environmental Science & Technology, 50(3), 1260-1268. https://doi.org/10.1021/acs.est.5b04983
+
+- Baguley DA, Evans GS, Bard D, Monks PS, Cordell RL (2026). Review of volatile organic compound (VOC) emissions from desktop 3D printers and associated health implications. Journal of Exposure Science & Environmental Epidemiology, 36(1), 149-166. https://doi.org/10.1038/s41370-025-00778-y
+
+- du Plessis J, du Preez S, Stefaniak AB (2022). Identification of effective control technologies for additive manufacturing. Journal of Toxicology and Environmental Health, Part B, 25(5), 211-249. https://doi.org/10.1080/10937404.2022.2092569
+
+- Barnes C, Dye N, O'Connor C, Hammond D (2025). Reducing particulate emissions from 3D printers using low-cost enclosures and engineering controls. Rapid Prototyping Journal, 32(4), 1-13. https://doi.org/10.1108/rpj-05-2025-0182
+
+- Baguley DA, Bard D, Evans GS, Monks PS, Cordell RL (2026). An Experimental Study of Volatile Organic Compound (VOC) Emissions from a Resin 3D Printer to Assess Exposure and Exposure Mitigation. Journal of Chemical Health & Safety, 33(1), 98-109. https://doi.org/10.1021/acs.chas.5c00167
+

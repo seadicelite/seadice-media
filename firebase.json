@@ -1663,6 +1663,78 @@
           ]
         }
       ]
+    },
+    {
+      "site": "seadice-3dprint",
+      "public": "sites/print",
+      "ignore": [
+        "firebase.json",
+        "**/.*"
+      ],
+      "trailingSlash": true,
+      "redirects": [
+        {
+          "source": "/apps/qr-guard{,/**}",
+          "destination": "/link-check/",
+          "type": 301
+        },
+        {
+          "source": "/apps/link-matta{,/**}",
+          "destination": "/link-check/",
+          "type": 301
+        }
+      ],
+      "headers": [
+        {
+          "source": "/sn-*.@(js|css)",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=31536000, immutable"
+            }
+          ]
+        },
+        {
+          "source": "/img/**",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "public, max-age=2592000"
+            }
+          ]
+        },
+        {
+          "source": "**/*.html",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        },
+        {
+          "source": "/sitemap.xml",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        },
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "strict-origin-when-cross-origin"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
