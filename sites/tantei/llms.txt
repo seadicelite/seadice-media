@@ -30,6 +30,7 @@
 - [家族の声でお金を頼む電話が来た。AI音声のなりすましを確かめる手順](https://tantei.seadice.win/ai-voice-family-call-check/): 研究では人はAIの声を確実には見抜けなかった。一度切って登録済みの番号にかけ直し、合言葉で確かめる。
 - [ディープフェイク動画を人は見抜けるのか。研究でわかった見抜く力の限界と確かめ方](https://tantei.seadice.win/deepfake-video-human-detection/): 人の正答率は約55%で、統計的に偶然と区別できない。見た目ではなく発信元・元映像・AIラベルで確かめる。
 - [その画像は本物？画像検索で出どころと最初に出た時期を調べる方法](https://tantei.seadice.win/reverse-image-search-check/): 加工写真やAIの顔は見た目では見抜きにくい。Google レンズと「この画像について」で出どころと初出の時期を調べる。
+- [マッチングアプリの相手の写真は本物？ロマンス詐欺の手口と、お金の話が出る前の確かめ方](https://tantei.seadice.win/romance-scam-photo-check/): 2024年のロマンス詐欺は3,824件・400.9億円。写真の画像検索と、会う前に送金しない原則で確かめる
 
 ### 偽サイト・偽レビュー
 
