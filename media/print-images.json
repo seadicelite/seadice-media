@@ -542,5 +542,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Cookie_cutter_made_with_a_3D_printer.jpg/500px-Cookie_cutter_made_with_a_3D_printer.jpg",
   "og": "https://print.seadice.win/img/fix-broken-3d-model-og.jpg",
   "local": true
+ },
+ "3d-printer-maintenance": {
+  "file": "File:Extruder Build, Part Two (Hot End) (5797089067).jpg",
+  "src": "/img/3d-printer-maintenance.webp",
+  "src640": "/img/3d-printer-maintenance-sm.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "3Dプリンターのノズルの周り",
+  "artist": "syvwlch",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Extruder_Build,_Part_Two_(Hot_End)_(5797089067).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Extruder_Build%2C_Part_Two_%28Hot_End%29_%285797089067%29.jpg/960px-Extruder_Build%2C_Part_Two_%28Hot_End%29_%285797089067%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Extruder_Build%2C_Part_Two_%28Hot_End%29_%285797089067%29.jpg/500px-Extruder_Build%2C_Part_Two_%28Hot_End%29_%285797089067%29.jpg",
+  "og": "https://print.seadice.win/img/3d-printer-maintenance-og.jpg",
+  "local": true
  }
 }

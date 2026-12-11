@@ -1,5 +1,13 @@
 [
   {
+    "slug": "hindsight-bias-negligence",
+    "category": "取り調べと冤罪",
+    "type": "guide",
+    "date": "2026-12-12",
+    "title": "結果を知ると「予見できたはず」と思うのはなぜか。後知恵バイアスは過失の判断を厳しくし、「気をつけて」と注意しても弱まらなかった",
+    "summary": "結果を知ると「防げたはず」と感じる後知恵バイアス。模擬裁判では過失の判断が厳しくなり、注意しても偏りは弱まらなかった。"
+  },
+  {
     "slug": "cognitive-interview-eyewitness",
     "category": "記憶と目撃証言",
     "type": "guide",

@@ -158,7 +158,11 @@
      "under-extrusion-fix"
     ],
     "do": [
-     "nozzle-clog-fix"
+     "nozzle-clog-fix",
+     "3d-printer-maintenance"
+    ],
+    "use": [
+     "3d-printer-maintenance"
     ]
    }
   },

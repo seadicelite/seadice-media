@@ -1953,5 +1953,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Desk-laptop-notebook-pen_%2823958719819%29.jpg/500px-Desk-laptop-notebook-pen_%2823958719819%29.jpg",
   "og": "https://hanzai.seadice.win/img/cognitive-interview-eyewitness-og.jpg",
   "local": true
+ },
+ "hindsight-bias-negligence": {
+  "file": "File:Water level gauge on the river.jpg",
+  "src": "/img/hindsight-bias-negligence.webp",
+  "src640": "/img/hindsight-bias-negligence-sm.webp",
+  "w": 960,
+  "h": 641,
+  "alt": "川の水位を測る目盛り",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Water_level_gauge_on_the_river.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Water_level_gauge_on_the_river.jpg/960px-Water_level_gauge_on_the_river.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Water_level_gauge_on_the_river.jpg/500px-Water_level_gauge_on_the_river.jpg",
+  "og": "https://hanzai.seadice.win/img/hindsight-bias-negligence-og.jpg",
+  "local": true
  }
 }

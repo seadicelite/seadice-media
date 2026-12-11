@@ -1547,5 +1547,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Reflection_Of_Old_Durbar_Square_in_Bike_Mirror.jpg/500px-Reflection_Of_Old_Durbar_Square_in_Bike_Mirror.jpg",
   "og": "https://tetsugaku.seadice.win/img/parfit-personal-identity-og.jpg",
   "local": true
+ },
+ "wittgenstein-tractatus-silence": {
+  "file": "File:Kakamigahara City Central Library bookshelves ac (4).jpg",
+  "src": "/img/wittgenstein-tractatus-silence.webp",
+  "src640": "/img/wittgenstein-tractatus-silence-sm.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "図書館の本棚に立てかけたはしご",
+  "artist": "Asturio Cantabrio",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kakamigahara_City_Central_Library_bookshelves_ac_(4).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Kakamigahara_City_Central_Library_bookshelves_ac_%284%29.jpg/960px-Kakamigahara_City_Central_Library_bookshelves_ac_%284%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Kakamigahara_City_Central_Library_bookshelves_ac_%284%29.jpg/500px-Kakamigahara_City_Central_Library_bookshelves_ac_%284%29.jpg",
+  "og": "https://tetsugaku.seadice.win/img/wittgenstein-tractatus-silence-og.jpg",
+  "local": true
  }
 }

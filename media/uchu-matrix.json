@@ -310,6 +310,9 @@
         ],
         "life": [
           "leap-year-leap-second"
+        ],
+        "history": [
+          "helium-from-sun"
         ]
       }
     },

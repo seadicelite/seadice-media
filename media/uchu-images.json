@@ -2599,5 +2599,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/The_Jump_to_Warp_Speed.jpg/500px-The_Jump_to_Warp_Speed.jpg",
   "og": "https://uchu.seadice.win/img/warp-drive-og.jpg",
   "local": true
+ },
+ "helium-from-sun": {
+  "file": "File:SDO Lunar Transit, Prominence Eruption, and M-Class Flare (12224949055).jpg",
+  "src": "/img/helium-from-sun.webp",
+  "src640": "/img/helium-from-sun-sm.webp",
+  "w": 960,
+  "h": 960,
+  "alt": "月が前を横切る太陽と、ふちから立ちのぼるプロミネンス（NASAの太陽観測衛星SDOの画像）",
+  "artist": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SDO_Lunar_Transit,_Prominence_Eruption,_and_M-Class_Flare_(12224949055).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/SDO_Lunar_Transit%2C_Prominence_Eruption%2C_and_M-Class_Flare_%2812224949055%29.jpg/960px-SDO_Lunar_Transit%2C_Prominence_Eruption%2C_and_M-Class_Flare_%2812224949055%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/SDO_Lunar_Transit%2C_Prominence_Eruption%2C_and_M-Class_Flare_%2812224949055%29.jpg/500px-SDO_Lunar_Transit%2C_Prominence_Eruption%2C_and_M-Class_Flare_%2812224949055%29.jpg",
+  "og": "https://uchu.seadice.win/img/helium-from-sun-og.jpg",
+  "local": true
  }
 }

@@ -126,6 +126,15 @@
   ]
  },
  {
+  "id": "katarienu-mono",
+  "term": "語りえぬもの",
+  "en": "What cannot be said (Tractatus)",
+  "def": "ウィトゲンシュタインの『論理哲学論考』の最後の命題7に出てくる言葉です。言葉で意味のある形で言えるのは世界の事実まで、という限界を示し、倫理や人生の意味のようにその外にあるものを言葉で言おうとするな、という主張です。",
+  "slugs": [
+   "wittgenstein-tractatus-silence"
+  ]
+ },
+ {
   "id": "vita-activa",
   "term": "活動的生（ヴィータ・アクティヴァ）",
   "en": "vita activa",

@@ -1,5 +1,13 @@
 [
  {
+  "slug": "3d-printer-maintenance",
+  "category": "失敗と直し方",
+  "type": "guide",
+  "date": "2026-12-12",
+  "title": "3Dプリンターのメンテナンスは何をどのくらい？ 掃除・注油・交換の頻度チェック表",
+  "summary": "くず取りは毎回、ファンは毎週、レールの注油は毎月。ノズルとギアは5巻ごとに掃除。メーカー資料の間隔を表にする"
+ },
+ {
   "slug": "fix-broken-3d-model",
   "category": "設定とデータ",
   "type": "guide",
