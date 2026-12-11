@@ -1,5 +1,13 @@
 [
   {
+    "slug": "mock-exam-same-time-as-real-exam",
+    "category": "勉強法",
+    "date": "2026-12-11",
+    "title": "「模試や過去問は本番と同じ時間帯に解くべき」は本当？試験の時間帯と点数の研究（疲れ・朝型夜型・場所の効果）",
+    "summary": "時間帯をそろえる効果を直接確かめた研究はない。ただ、遅い時間ほど点が下がり、夜型は朝の試験で不利だった。本番の時間で1回は通して確かめる。",
+    "type": "guide"
+  },
+  {
     "slug": "ai-text-to-speech-voice-learning",
     "category": "AIと独学",
     "date": "2026-12-11",
