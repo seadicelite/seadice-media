@@ -168,5 +168,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Job_Listings.jpg/500px-Job_Listings.jpg",
   "og": "https://tantei.seadice.win/img/ai-answer-fact-check-og.jpg",
   "local": true
+ },
+ "fake-review-check": {
+  "file": "File:Mini shopping cart placed on a table next to a laptop in a modern office setting.jpg",
+  "src": "/img/fake-review-check.webp",
+  "src640": "/img/fake-review-check-sm.webp",
+  "w": 960,
+  "h": 641,
+  "alt": "ノートパソコンと買い物かご",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg/960px-Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg/500px-Mini_shopping_cart_placed_on_a_table_next_to_a_laptop_in_a_modern_office_setting.jpg",
+  "og": "https://tantei.seadice.win/img/fake-review-check-og.jpg",
+  "local": true
  }
 }

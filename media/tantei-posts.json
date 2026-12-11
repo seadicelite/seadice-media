@@ -1,5 +1,13 @@
 [
   {
+    "slug": "fake-review-check",
+    "category": "偽サイト・偽レビュー",
+    "type": "guide",
+    "date": "2026-12-11",
+    "title": "通販のレビューはどこまで信じていい？偽レビューの研究と、買う前の見分け方",
+    "summary": "偽レビューを文章で見抜けた人は53〜62%。PRの表示・星1〜2・販売者の情報で確かめる手順"
+  },
+  {
     "slug": "ai-answer-fact-check",
     "category": "AIの落とし穴",
     "type": "guide",
