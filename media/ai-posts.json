@@ -1,5 +1,14 @@
 [
  {
+  "slug": "google-ai-overview-hide-web-filter",
+  "category": "Web・検索の変化",
+  "type": "guide",
+  "stage": "備える",
+  "date": "2026-12-11",
+  "title": "検索のAI要約を出さずに、ふつうのリンクだけで調べたい。Googleの「AIによる概要」はオフにできないが、「ウェブ」に切り替えるとリンクだけの結果になる",
+  "summary": "Googleの「AIによる概要」は無効にできないが、「ウェブ」に切り替えるとリンクだけになる。研究では生成AI検索の文の51.5%しか出典で裏づけられず、大事な調べものは先に切り替える。"
+ },
+ {
   "slug": "chatgpt-fake-app-how-to-tell",
   "category": "詐欺・なりすまし",
   "type": "guide",

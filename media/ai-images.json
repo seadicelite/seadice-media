@@ -3738,5 +3738,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Smartphone_with_case_cover_on_table.jpg/500px-Smartphone_with_case_cover_on_table.jpg",
   "og": "https://ai.seadice.win/img/chatgpt-fake-app-how-to-tell-og.jpg",
   "local": true
+ },
+ "google-ai-overview-hide-web-filter": {
+  "file": "File:Laptop and lamp on table (Unsplash).jpg",
+  "src": "/img/google-ai-overview-hide-web-filter.webp",
+  "src640": "/img/google-ai-overview-hide-web-filter-sm.webp",
+  "w": 960,
+  "h": 638,
+  "alt": "窓辺の机に置かれたノートパソコン",
+  "artist": "Tatiana Lapina veila",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Laptop_and_lamp_on_table_(Unsplash).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Laptop_and_lamp_on_table_%28Unsplash%29.jpg/960px-Laptop_and_lamp_on_table_%28Unsplash%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Laptop_and_lamp_on_table_%28Unsplash%29.jpg/500px-Laptop_and_lamp_on_table_%28Unsplash%29.jpg",
+  "og": "https://ai.seadice.win/img/google-ai-overview-hide-web-filter-og.jpg",
+  "local": true
  }
 }
