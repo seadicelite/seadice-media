@@ -301,5 +301,6 @@
   }
  ],
  "toolboxArticleIcon": false,
- "toolboxTop": false
+ "toolboxTop": false,
+ "ogImage": "/og.jpg"
 }

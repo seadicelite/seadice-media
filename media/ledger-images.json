@@ -2828,5 +2828,39 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Re-publica_23_-_Tag_2_%2852955296405%29.jpg/500px-Re-publica_23_-_Tag_2_%2852955296405%29.jpg",
   "og": "https://ledger.seadice.win/img/family-phone-unauthorized-subscription-check-order-og.jpg",
   "local": true
+ },
+ "debt-mental-bandwidth-number-of-accounts": {
+  "file": "File:Soroban (Abacus).JPG",
+  "src": "/img/debt-mental-bandwidth-number-of-accounts.webp",
+  "src640": "/img/debt-mental-bandwidth-number-of-accounts-sm.webp",
+  "w": 960,
+  "h": 385,
+  "alt": "そろばん",
+  "artist": "Fisle",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Soroban_(Abacus).JPG",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Soroban_%28Abacus%29.JPG/960px-Soroban_%28Abacus%29.JPG",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Soroban_%28Abacus%29.JPG/500px-Soroban_%28Abacus%29.JPG",
+  "og": "https://ledger.seadice.win/img/debt-mental-bandwidth-number-of-accounts-og.jpg",
+  "local": true
+ },
+ "oshikatsu-spending-self-check": {
+  "file": "File:DSC 6154 Colorful smiling flower toys glow inside clear balloons at a festive night market.jpg",
+  "src": "/img/oshikatsu-spending-self-check.webp",
+  "src640": "/img/oshikatsu-spending-self-check-sm.webp",
+  "w": 960,
+  "h": 639,
+  "alt": "夜市で光るキャラクターの風船とライト",
+  "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DSC_6154_Colorful_smiling_flower_toys_glow_inside_clear_balloons_at_a_festive_night_market.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DSC_6154_Colorful_smiling_flower_toys_glow_inside_clear_balloons_at_a_festive_night_market.jpg/960px-DSC_6154_Colorful_smiling_flower_toys_glow_inside_clear_balloons_at_a_festive_night_market.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DSC_6154_Colorful_smiling_flower_toys_glow_inside_clear_balloons_at_a_festive_night_market.jpg/500px-DSC_6154_Colorful_smiling_flower_toys_glow_inside_clear_balloons_at_a_festive_night_market.jpg",
+  "og": "https://ledger.seadice.win/img/oshikatsu-spending-self-check-og.jpg",
+  "local": true
  }
 }

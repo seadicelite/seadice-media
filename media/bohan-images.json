@@ -1834,5 +1834,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wireless_Mobile_Phone_Charger_Closed.jpg/500px-Wireless_Mobile_Phone_Charger_Closed.jpg",
   "og": "https://bohan.seadice.win/img/yami-baito-arrests-statistics-og.jpg",
   "local": true
+ },
+ "home-robbery-victim-aftercare": {
+  "file": "File:HK IFC FV The Henley showflat T3 32C bedroom curtain wall window October 2021 SS2 02.jpg",
+  "src": "/img/home-robbery-victim-aftercare.webp",
+  "src640": "/img/home-robbery-victim-aftercare-sm.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "カーテンのかかった寝室の窓",
+  "artist": "SZE SHEU gtm 001",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HK_IFC_FV_The_Henley_showflat_T3_32C_bedroom_curtain_wall_window_October_2021_SS2_02.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/HK_IFC_FV_The_Henley_showflat_T3_32C_bedroom_curtain_wall_window_October_2021_SS2_02.jpg/960px-HK_IFC_FV_The_Henley_showflat_T3_32C_bedroom_curtain_wall_window_October_2021_SS2_02.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/HK_IFC_FV_The_Henley_showflat_T3_32C_bedroom_curtain_wall_window_October_2021_SS2_02.jpg/500px-HK_IFC_FV_The_Henley_showflat_T3_32C_bedroom_curtain_wall_window_October_2021_SS2_02.jpg",
+  "og": "https://bohan.seadice.win/img/home-robbery-victim-aftercare-og.jpg",
+  "local": true
  }
 }

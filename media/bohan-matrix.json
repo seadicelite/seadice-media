@@ -101,7 +101,9 @@
     "notice": [
      "noise-at-home-burglar-robbery-response"
     ],
-    "after": [],
+    "after": [
+     "home-robbery-victim-aftercare"
+    ],
     "use": []
    }
   },
