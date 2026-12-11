@@ -131,7 +131,8 @@
           "rosemary-scent-memory-before-exam",
           "multiple-choice-longest-answer-guessing-myth",
           "easy-questions-first-exam-order",
-          "open-book-practice-questions-memory"
+          "open-book-practice-questions-memory",
+          "mock-exam-same-time-as-real-exam"
         ],
         "use": [
           "https://dokugaku.seadice.win/templates/review-calendar/",
@@ -563,7 +564,8 @@
           "ai-writing-feedback-revision",
           "self-explanation-vs-ai-explanation",
           "ai-grading-vs-self-grading-accuracy",
-          "ai-made-flashcards-vs-self-made"
+          "ai-made-flashcards-vs-self-made",
+          "ai-text-to-speech-voice-learning"
         ],
         "how": [
           "ai-practice-questions-how-to",

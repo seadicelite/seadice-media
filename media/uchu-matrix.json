@@ -503,6 +503,12 @@
         ],
         "num": [
           "asteroid-belt-crowded"
+        ],
+        "how": [
+          "interstellar-blackhole-image"
+        ],
+        "what": [
+          "warp-drive"
         ]
       }
     }

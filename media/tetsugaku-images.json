@@ -1513,5 +1513,39 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ancient_Messene_%286%29.jpg/500px-Ancient_Messene_%286%29.jpg",
   "og": "https://tetsugaku.seadice.win/img/protagoras-man-is-the-measure-og.jpg",
   "local": true
+ },
+ "diogenes-cynic-freedom": {
+  "file": "File:Jean-Léon Gérôme - Diogenes - Walters 37131.jpg",
+  "src": "/img/diogenes-cynic-freedom.webp",
+  "src640": "/img/diogenes-cynic-freedom-sm.webp",
+  "w": 960,
+  "h": 705,
+  "alt": "ジャン＝レオン・ジェローム『ディオゲネス』（かめの中でランプを手入れする姿と犬たち）",
+  "artist": "Jean-Léon Gérôme",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg/960px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg/500px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg",
+  "og": "https://tetsugaku.seadice.win/img/diogenes-cynic-freedom-og.jpg",
+  "local": true
+ },
+ "parfit-personal-identity": {
+  "file": "File:Reflection Of Old Durbar Square in Bike Mirror.jpg",
+  "src": "/img/parfit-personal-identity.webp",
+  "src640": "/img/parfit-personal-identity-sm.webp",
+  "w": 960,
+  "h": 641,
+  "alt": "バイクのミラーに映る寺院の塔",
+  "artist": "Touristvlogs",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reflection_Of_Old_Durbar_Square_in_Bike_Mirror.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Reflection_Of_Old_Durbar_Square_in_Bike_Mirror.jpg/960px-Reflection_Of_Old_Durbar_Square_in_Bike_Mirror.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Reflection_Of_Old_Durbar_Square_in_Bike_Mirror.jpg/500px-Reflection_Of_Old_Durbar_Square_in_Bike_Mirror.jpg",
+  "og": "https://tetsugaku.seadice.win/img/parfit-personal-identity-og.jpg",
+  "local": true
  }
 }

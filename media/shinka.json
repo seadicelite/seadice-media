@@ -143,5 +143,6 @@
   "dailyPick": {
     "col": "odd",
     "title": "今日の進化の意外な話"
-  }
+  },
+ "ogImage": "/og.jpg"
 }

@@ -315,5 +315,14 @@
     "slugs": [
       "why-old-habits-block-new-methods-relearning"
     ]
+  },
+  {
+    "id": "voice-effect",
+    "term": "音声の効果（ボイス効果）",
+    "en": "Voice effect",
+    "def": "説明を機械の合成音声より人の声で聞いたほうがよく学べるという現象。昔の合成音声で確かめられたもので、今の自然な合成音声では差がほぼ見られなくなっています。",
+    "slugs": [
+      "ai-text-to-speech-voice-learning"
+    ]
   }
 ]
