@@ -1919,5 +1919,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/UNI_COLOR_%2814352551000%29_%28cropped%29.jpg/500px-UNI_COLOR_%2814352551000%29_%28cropped%29.jpg",
   "og": "https://hanzai.seadice.win/img/milgram-disobedience-who-refused-og.jpg",
   "local": true
+ },
+ "stockholm-syndrome-evidence": {
+  "file": "File:Cleveland FRB Vault Door - brightened.jpg",
+  "src": "/img/stockholm-syndrome-evidence.webp",
+  "src640": "/img/stockholm-syndrome-evidence-sm.webp",
+  "w": 960,
+  "h": 745,
+  "alt": "銀行の金庫室の扉",
+  "artist": "Spamguy at English Wikipedia",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Cleveland_FRB_Vault_Door_-_brightened.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cleveland_FRB_Vault_Door_-_brightened.jpg/960px-Cleveland_FRB_Vault_Door_-_brightened.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cleveland_FRB_Vault_Door_-_brightened.jpg/500px-Cleveland_FRB_Vault_Door_-_brightened.jpg",
+  "og": "https://hanzai.seadice.win/img/stockholm-syndrome-evidence-og.jpg",
+  "local": true
  }
 }
