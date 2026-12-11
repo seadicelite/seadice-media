@@ -113,7 +113,8 @@
      "unconscious-thought-choice"
     ],
     "dark": [
-     "cookie-consent-banner"
+     "cookie-consent-banner",
+     "scarcity-countdown-timer"
     ],
     "case": [
      "web-online-experiments"
@@ -244,6 +245,9 @@
     "dark": [
      "subliminal-advertising",
      "fear-appeal-ads"
+    ],
+    "use": [
+     "replication-check"
     ]
    }
   }

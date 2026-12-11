@@ -3738,5 +3738,39 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Smartphone_with_case_cover_on_table.jpg/500px-Smartphone_with_case_cover_on_table.jpg",
   "og": "https://ai.seadice.win/img/chatgpt-fake-app-how-to-tell-og.jpg",
   "local": true
+ },
+ "google-ai-overview-hide-web-filter": {
+  "file": "File:Laptop and lamp on table (Unsplash).jpg",
+  "src": "/img/google-ai-overview-hide-web-filter.webp",
+  "src640": "/img/google-ai-overview-hide-web-filter-sm.webp",
+  "w": 960,
+  "h": 638,
+  "alt": "窓辺の机に置かれたノートパソコン",
+  "artist": "Tatiana Lapina veila",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Laptop_and_lamp_on_table_(Unsplash).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Laptop_and_lamp_on_table_%28Unsplash%29.jpg/960px-Laptop_and_lamp_on_table_%28Unsplash%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Laptop_and_lamp_on_table_%28Unsplash%29.jpg/500px-Laptop_and_lamp_on_table_%28Unsplash%29.jpg",
+  "og": "https://ai.seadice.win/img/google-ai-overview-hide-web-filter-og.jpg",
+  "local": true
+ },
+ "search-confidence-lost-relearn-checking": {
+  "file": "File:Computer desk Before.jpg",
+  "src": "/img/search-confidence-lost-relearn-checking.webp",
+  "src640": "/img/search-confidence-lost-relearn-checking-sm.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "机の上のノート",
+  "artist": "Stefan Ledwina",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Computer_desk_Before.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Computer_desk_Before.jpg/960px-Computer_desk_Before.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Computer_desk_Before.jpg/500px-Computer_desk_Before.jpg",
+  "og": "https://ai.seadice.win/img/search-confidence-lost-relearn-checking-og.jpg",
+  "local": true
  }
 }

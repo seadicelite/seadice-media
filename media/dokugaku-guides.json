@@ -117,7 +117,8 @@
         "study-hours-not-improving-scores",
         "exam-close-not-enough-time",
         "calendar-time-blocking-vs-todo-list",
-        "working-adults-study-time-average-statistics"
+        "working-adults-study-time-average-statistics",
+        "mock-exam-same-time-as-real-exam"
       ]
     },
     {
@@ -135,7 +136,8 @@
         "learning-by-teaching-protege-effect",
         "ai-writing-feedback-revision",
         "ai-grading-vs-self-grading-accuracy",
-        "ai-era-skills-worth-learning"
+        "ai-era-skills-worth-learning",
+        "ai-text-to-speech-voice-learning"
       ]
     },
     {

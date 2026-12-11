@@ -32,6 +32,8 @@ PICTO = {  # 24x24 の線画（トップページ p/index.html の .picto と同
     "tantei": '<rect x="3.5" y="4.5" width="17" height="12" rx="1.5"/><path d="M8.5 20.5h7"/><circle cx="11" cy="10" r="2.5"/><path d="M12.8 11.8l2.7 2.7"/>',
     "tetsugaku": '<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.8" r=".9" fill="currentColor" stroke="none"/>',
     "tetsugaku-nyumon": '<path d="M4.5 20.5h15M6 17.5h12M7.5 17.5v-8M12 17.5v-8M16.5 17.5v-8M4.5 9.5h15L12 4z"/>',
+    "print": '<path d="M3.5 3.5h17v17h-17z"/><path d="M3.5 7.5h17M10.5 7.5v2.5h3V7.5M12 10v1.5"/><path d="M8 20.5v-2h8v2M9.5 18.5v-2h5v2M10.5 16.5v-2h3v2"/>',
+    "uchu": '<circle cx="12" cy="12" r="5.5"/><path d="M7 13.9C4 15.8 2.6 17.6 3.2 18.5c.9 1.3 6-.5 11.2-4s8.4-7.2 7.5-8.5c-.6-.8-2.5-.5-5 .8"/>',  # ファビコンは ART の絵。共有画像(og_image.py)用
     "umbra": '<path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.5"/>',
 }
 # 色つきの絵のファビコン（線画1色でなく、絵にしたいメディアだけ。64x64・角丸8以下・16px表示で形が残るもの）
