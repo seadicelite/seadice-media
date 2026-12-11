@@ -418,7 +418,9 @@
    "id": "yami-baito",
    "label": "闇バイトへの勧誘",
    "cells": {
-    "data": [],
+    "data": [
+     "yami-baito-arrests-statistics"
+    ],
     "why": [
      "yami-baito-recruitment-signs"
     ],

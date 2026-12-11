@@ -1,10 +1,10 @@
 ---
-description: 親が年をとったら（親の老いに向き合う子ども世代のための、研究データのメディア）の記事ルール。/media oya から参照される
+description: 親のためにできること（親の老いに向き合う子ども世代のための、研究データのメディア）の記事ルール。/media oya から参照される
 ---
 
-# 親が年をとったら の記事ルール
+# 親のためにできること の記事ルール
 
-基本は `.claude/commands/research.md` の「読者」「鉄則（信頼性）」「手順」に従う。テンプレートは `.claude/commands/oya-template.html`。以下は親が年をとったら固有の追加・上書きルール。
+基本は `.claude/commands/research.md` の「読者」「鉄則（信頼性）」「手順」に従う。テンプレートは `.claude/commands/oya-template.html`。以下は親のためにできること固有の追加・上書きルール。
 
 ## 立ち位置（最重要）
 

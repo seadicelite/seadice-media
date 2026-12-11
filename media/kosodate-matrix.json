@@ -290,7 +290,9 @@
     "data": [
      "school-refusal-first-signs-parents"
     ],
-    "effect": [],
+    "effect": [
+     "small-class-size-academic-effect"
+    ],
     "how": [
      "school-refusal-first-signs-parents",
      "child-friend-trouble-parent-intervene"
