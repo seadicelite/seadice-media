@@ -584,8 +584,8 @@ def symptoms(cfg, posts, cats, theme, favicon, css):
     def row(no, p):
         lab = stages.get(p.get("stage", ""), p.get("stage", ""))
         return (f'<div class="sr"><div class="no">{no}</div><div class="tx"><a href="/{p["slug"]}/">{E(_symptom(p["title"]))}</a>'
-                + (f'<small>{E(lab)}</small>' if lab else "") + f'<p>{E(p.get("summary", ""))}</p></div></div>')
-    head = '<div class="sh"><div>番号</div><div>症状とまずやること</div></div>'
+                + (f'<small>{E(lab)}</small>' if lab else "") + ("" if st.get("titlesOnly") else f'<p>{E(p.get("summary", ""))}</p>') + '</div></div>')
+    head = '<div class="sh"><div>番号</div><div>' + ("困りごと" if st.get("titlesOnly") else "症状とまずやること") + '</div></div>'
     n = sum(len(v) for v in rows.values())
     title = st.get("title", "症状と対処の一覧")
     body = [f'<h1>{E(title)}</h1>', f'<p class="xlead">{E(st.get("lead", "").replace("{n}", str(n)))}</p>']
