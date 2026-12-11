@@ -212,7 +212,7 @@ def top_links(cfg):
     m = t.find("<!--mastend-->")  # mastheadHtml を使うメディアは、このマーカーの直後に置く
     if m >= 0:
         t = t[:m] + nav + t[m:]
-        if ".gnav{" not in t:
+        if ".gnav{display:flex" not in t:  # テーマの extraCss に .gnav{...} の上書きだけがあっても土台を入れる
             t = t.replace("</style>", EXTRA_CSS + "</style>", 1)
         f.write_text(t)
         return
@@ -223,7 +223,7 @@ def top_links(cfg):
         return
     j = t.find(k, i) + len(k)
     t = t[:j] + nav + t[j:]
-    if ".gnav{" not in t:
+    if ".gnav{display:flex" not in t:  # テーマの extraCss に .gnav{...} の上書きだけがあっても土台を入れる
         t = t.replace("</style>", EXTRA_CSS + "</style>", 1)
     f.write_text(t)
 
@@ -584,8 +584,8 @@ def symptoms(cfg, posts, cats, theme, favicon, css):
     def row(no, p):
         lab = stages.get(p.get("stage", ""), p.get("stage", ""))
         return (f'<div class="sr"><div class="no">{no}</div><div class="tx"><a href="/{p["slug"]}/">{E(_symptom(p["title"]))}</a>'
-                + (f'<small>{E(lab)}</small>' if lab else "") + f'<p>{E(p.get("summary", ""))}</p></div></div>')
-    head = '<div class="sh"><div>番号</div><div>症状とまずやること</div></div>'
+                + (f'<small>{E(lab)}</small>' if lab else "") + ("" if st.get("titlesOnly") else f'<p>{E(p.get("summary", ""))}</p>') + '</div></div>')
+    head = '<div class="sh"><div>番号</div><div>' + ("困りごと" if st.get("titlesOnly") else "症状とまずやること") + '</div></div>'
     n = sum(len(v) for v in rows.values())
     title = st.get("title", "症状と対処の一覧")
     body = [f'<h1>{E(title)}</h1>', f'<p class="xlead">{E(st.get("lead", "").replace("{n}", str(n)))}</p>']
@@ -604,7 +604,7 @@ def symptoms(cfg, posts, cats, theme, favicon, css):
                   {"@type": "ListItem", "position": i + 1, "name": f"{no} {_symptom(p['title'])}", "url": f"{url}{p['slug']}/"}
                   for i, (no, p) in enumerate(items)]}}]
     purl = _page(cfg, theme, favicon, css, rel, f'{title} | {cfg["name"]}', st.get("desc", "").replace("{n}", str(n)),
-                 "\n".join(body), graph, [(title, url + rel)], SYM_CSS)
+                 "\n".join(body), graph, [(title, url + rel)], SYM_CSS + st.get("css", ""))
     # トップ: 「起きた」段階の新しい順に top 件（無ければ全記事の新しい順）
     k = st.get("top", 6)
     allr = [r for rs in rows.values() for r in rs]
@@ -613,11 +613,11 @@ def symptoms(cfg, posts, cats, theme, favicon, css):
     f = ROOT / cfg["path"] / "index.html"
     t = f.read_text()
     block = (f'<h2 class="symh">{E(st.get("topTitle", "よくある症状と対処"))}</h2><div class="sym">{head}'
-             + "".join(row(no, p) for no, p in pick) + f'</div><a class="symall" href="/{rel}">症状と対処をすべて見る（{n}件）</a>')
+             + "".join(row(no, p) for no, p in pick) + f'</div><a class="symall" href="/{rel}">{E(st.get("allLabel", "症状と対処をすべて見る"))}（{n}件）</a>')
     i = t.find('<h2 class="sec">')
     if i >= 0 and pick:
         t = t[:i] + block + t[i:]
-        t = t.replace("</style>", SYM_CSS + "</style>", 1)
+        t = t.replace("</style>", SYM_CSS + st.get("css", "") + "</style>", 1)
         f.write_text(t)
     return [purl]
 

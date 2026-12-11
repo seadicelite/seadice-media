@@ -239,5 +239,6 @@
   "dailyPick": {
     "col": "odd",
     "title": "今日の宇宙の意外な話"
-  }
+  },
+ "ogImage": "/og.jpg"
 }

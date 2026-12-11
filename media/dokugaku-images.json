@@ -5964,5 +5964,39 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/JLab_Studio_Black_Headphones.jpg/500px-JLab_Studio_Black_Headphones.jpg",
   "og": "https://dokugaku.seadice.win/img/listening-test-question-preview-og.jpg",
   "local": true
+ },
+ "ai-text-to-speech-voice-learning": {
+  "file": "File:Passport documents desk (Unsplash).jpg",
+  "src": "/img/ai-text-to-speech-voice-learning.webp",
+  "src640": "/img/ai-text-to-speech-voice-learning-sm.webp",
+  "w": 960,
+  "h": 640,
+  "alt": "机の上のイヤホンとスマートフォン",
+  "artist": "Alex Robert alexrobert",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Passport_documents_desk_(Unsplash).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Passport_documents_desk_%28Unsplash%29.jpg/960px-Passport_documents_desk_%28Unsplash%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Passport_documents_desk_%28Unsplash%29.jpg/500px-Passport_documents_desk_%28Unsplash%29.jpg",
+  "og": "https://dokugaku.seadice.win/img/ai-text-to-speech-voice-learning-og.jpg",
+  "local": true
+ },
+ "mock-exam-same-time-as-real-exam": {
+  "file": "File:East Slovak Museum in Košice - 'Lehrner Kassán' temporary exhibition - Travel alarm clock by Lehrner from 1825 (01).jpg",
+  "src": "/img/mock-exam-same-time-as-real-exam.webp",
+  "src640": "/img/mock-exam-same-time-as-real-exam-sm.webp",
+  "w": 960,
+  "h": 719,
+  "alt": "アンティークの旅行用目覚まし時計",
+  "artist": "ZemplinTemplar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:East_Slovak_Museum_in_Ko%C5%A1ice_-_%27Lehrner_Kass%C3%A1n%27_temporary_exhibition_-_Travel_alarm_clock_by_Lehrner_from_1825_(01).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/East_Slovak_Museum_in_Ko%C5%A1ice_-_%27Lehrner_Kass%C3%A1n%27_temporary_exhibition_-_Travel_alarm_clock_by_Lehrner_from_1825_%2801%29.jpg/960px-East_Slovak_Museum_in_Ko%C5%A1ice_-_%27Lehrner_Kass%C3%A1n%27_temporary_exhibition_-_Travel_alarm_clock_by_Lehrner_from_1825_%2801%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/East_Slovak_Museum_in_Ko%C5%A1ice_-_%27Lehrner_Kass%C3%A1n%27_temporary_exhibition_-_Travel_alarm_clock_by_Lehrner_from_1825_%2801%29.jpg/500px-East_Slovak_Museum_in_Ko%C5%A1ice_-_%27Lehrner_Kass%C3%A1n%27_temporary_exhibition_-_Travel_alarm_clock_by_Lehrner_from_1825_%2801%29.jpg",
+  "og": "https://dokugaku.seadice.win/img/mock-exam-same-time-as-real-exam-og.jpg",
+  "local": true
  }
 }

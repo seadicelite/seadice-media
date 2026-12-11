@@ -1,5 +1,23 @@
 [
  {
+  "slug": "search-confidence-lost-relearn-checking",
+  "category": "Web・検索の変化",
+  "type": "guide",
+  "stage": "立て直す",
+  "date": "2026-12-11",
+  "title": "検索がAIの答え中心になり、自分で調べる自信をなくした。研究では、元の情報をたどる確かめ方は授業で身につき、正しく見分ける人が増えていた",
+  "summary": "米国の大学の研究では、元の情報をたどる「横読み」を授業で学んだ学生は、情報の信頼性を正しく見分けやすくなっていた。調べる自信を取り戻す3つの問いと、1日1回の練習。"
+ },
+ {
+  "slug": "google-ai-overview-hide-web-filter",
+  "category": "Web・検索の変化",
+  "type": "guide",
+  "stage": "備える",
+  "date": "2026-12-11",
+  "title": "検索のAI要約を出さずに、ふつうのリンクだけで調べたい。Googleの「AIによる概要」はオフにできないが、「ウェブ」に切り替えるとリンクだけの結果になる",
+  "summary": "Googleの「AIによる概要」は無効にできないが、「ウェブ」に切り替えるとリンクだけになる。研究では生成AI検索の文の51.5%しか出典で裏づけられず、大事な調べものは先に切り替える。"
+ },
+ {
   "slug": "chatgpt-fake-app-how-to-tell",
   "category": "詐欺・なりすまし",
   "type": "guide",

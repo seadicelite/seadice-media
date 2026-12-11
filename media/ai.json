@@ -311,7 +311,7 @@
   {
    "name": "詐欺チェッカー",
    "desc": "届いたSMS・メールの文面が怪しいかを、その場で無料で確かめる",
-   "href": "https://tantei.seadice.win/check/",
+   "href": "https://seadice-tantei.web.app/check/",
    "cats": [
     "詐欺・なりすまし",
     "偽情報・ディープフェイク"
@@ -406,5 +406,6 @@
   "top": 6,
   "topStage": "起きた",
   "topTitle": "よくある症状と対処"
- }
+ },
+ "ogImage": "/og.jpg"
 }

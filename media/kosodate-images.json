@@ -1834,5 +1834,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Classroom_142604.jpg/500px-Classroom_142604.jpg",
   "og": "https://kosodate.seadice.win/img/small-class-size-academic-effect-og.jpg",
   "local": true
+ },
+ "parents-different-parenting-policy-coparenting": {
+  "file": "File:Drawing, Stage Design, Kitchen, 1815–30 (CH 18544297).jpg",
+  "src": "/img/parents-different-parenting-policy-coparenting.webp",
+  "src640": "/img/parents-different-parenting-policy-coparenting-sm.webp",
+  "w": 960,
+  "h": 629,
+  "alt": "台所を描いた舞台美術の素描（1815〜30年）",
+  "artist": "Unknown artistUnknown artist",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Drawing,_Stage_Design,_Kitchen,_1815%E2%80%9330_(CH_18544297).jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Drawing%2C_Stage_Design%2C_Kitchen%2C_1815%E2%80%9330_%28CH_18544297%29.jpg/960px-Drawing%2C_Stage_Design%2C_Kitchen%2C_1815%E2%80%9330_%28CH_18544297%29.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Drawing%2C_Stage_Design%2C_Kitchen%2C_1815%E2%80%9330_%28CH_18544297%29.jpg/500px-Drawing%2C_Stage_Design%2C_Kitchen%2C_1815%E2%80%9330_%28CH_18544297%29.jpg",
+  "og": "https://kosodate.seadice.win/img/parents-different-parenting-policy-coparenting-og.jpg",
+  "local": true
  }
 }

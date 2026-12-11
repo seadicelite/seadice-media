@@ -276,7 +276,9 @@
      "father-involvement-child-development",
      "sibling-differential-treatment-fairness"
     ],
-    "how": [],
+    "how": [
+     "parents-different-parenting-policy-coparenting"
+    ],
     "trouble": [],
     "use": [
      "https://kosodate.seadice.win/iikae/"

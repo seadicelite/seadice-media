@@ -1,5 +1,21 @@
 [
  {
+  "slug": "oshikatsu-spending-self-check",
+  "category": "浪費・衝動買い",
+  "type": "guide",
+  "date": "2026-12-11",
+  "title": "推し活でお金を使いすぎていない？研究の質問票から作った8つの振り返り",
+  "summary": "推し活にお金を使う人は10代後半で42.1%。困るほどの人は少数でも、「気分を変えるために買う」「減らせない」が目印。買い物とファン活動の質問票から8問にした。"
+ },
+ {
+  "slug": "debt-mental-bandwidth-number-of-accounts",
+  "category": "お金の不安",
+  "type": "guide",
+  "date": "2026-12-11",
+  "title": "借金があると頭がいっぱいで判断が鈍るのはなぜ？返済先が1件減ると不安が減った研究",
+  "summary": "借金を肩代わりした研究では、金額より返済先の件数が効き、1件減るごとに注意の力が上がり不安が減りました。借り先の書き出し方と相談先も。"
+ },
+ {
   "slug": "family-phone-unauthorized-subscription-check-order",
   "category": "サブスク・固定費",
   "type": "guide",

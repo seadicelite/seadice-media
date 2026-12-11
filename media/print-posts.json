@@ -1,5 +1,21 @@
 [
  {
+  "slug": "fix-broken-3d-model",
+  "category": "設定とデータ",
+  "type": "guide",
+  "date": "2026-12-11",
+  "title": "STLデータのエラーを直すには？ 穴・面の向き・非多様体の意味とスライサーでの修復",
+  "summary": "表面が閉じていないと一部が刷られない。スライサーの修復→プレビュー確認→無料の修復ソフト→作り直しの順に試す"
+ },
+ {
+  "slug": "elephant-foot-first-layer",
+  "category": "失敗と直し方",
+  "type": "guide",
+  "date": "2026-12-11",
+  "title": "3Dプリントの底が広がる「象の足」はなぜ起きる？ 原因と直し方・補正値の測り方",
+  "summary": "熱でやわらかい1層目がつぶれて広がる。ノズルの高さ→ベッド温度→補正（0.2mm前後）の順に直し、寸法は測って決める"
+ },
+ {
   "slug": "what-can-3d-printer-make",
   "category": "はじめる",
   "type": "guide",
