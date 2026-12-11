@@ -189,7 +189,9 @@
       "id": "gift",
       "label": "誰かにあげたくなる",
       "cells": {
-        "why": [],
+        "why": [
+          "giving-chocolate-happiness"
+        ],
         "myth": [
           "assortment-variety"
         ],
