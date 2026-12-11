@@ -525,5 +525,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/3D-Printed_Biodegradable_Human_Bone_Scaffold_4.jpg/500px-3D-Printed_Biodegradable_Human_Bone_Scaffold_4.jpg",
   "og": "https://print.seadice.win/img/elephant-foot-first-layer-og.jpg",
   "local": true
+ },
+ "fix-broken-3d-model": {
+  "file": "File:Cookie cutter made with a 3D printer.jpg",
+  "src": "/img/fix-broken-3d-model.webp",
+  "src640": "/img/fix-broken-3d-model-sm.webp",
+  "w": 960,
+  "h": 558,
+  "alt": "3Dプリンターで作ったクッキー型",
+  "artist": "Dbsnp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cookie_cutter_made_with_a_3D_printer.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Cookie_cutter_made_with_a_3D_printer.jpg/960px-Cookie_cutter_made_with_a_3D_printer.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Cookie_cutter_made_with_a_3D_printer.jpg/500px-Cookie_cutter_made_with_a_3D_printer.jpg",
+  "og": "https://print.seadice.win/img/fix-broken-3d-model-og.jpg",
+  "local": true
  }
 }

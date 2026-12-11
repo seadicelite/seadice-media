@@ -53,6 +53,7 @@
 ### 設定とデータ
 
 - [刷る向きで強さは変わる？ 層の方向と割れやすさ（研究）](https://print.seadice.win/3d-print-strength-orientation/): 縦に立てて刷ると強さは平置きの約4割。層の境目が弱いので、力が層をはがす向きにかからないよう置くのがコツ。
+- [STLデータのエラーを直すには？ 穴・面の向き・非多様体の意味とスライサーでの修復](https://print.seadice.win/fix-broken-3d-model/): 表面が閉じていないと一部が刷られない。スライサーの修復→プレビュー確認→無料の修復ソフト→作り直しの順に試す
 - [インフィルと壁の数、強くするにはどちらを増やす？ 研究で比べた結果](https://print.seadice.win/infill-walls-strength/): まず壁を増やすのが近道。研究では壁を厚くしても時間は増えず、インフィル50→100%は大きく強くなるが時間が24%増えた。
 - [層の高さ（積層ピッチ）はどう選ぶ？ きれいさと時間の関係](https://print.seadice.win/layer-height-guide/): 層を0.2mmから0.1mmにすると時間は約2倍、強さはほぼ同じ。ふだんは0.2mm、見た目が大事な物だけ細かく。
 - [STL・3MF・OBJの違いは？ 3Dデータはどれで保存・共有すればいい](https://print.seadice.win/stl-3mf-obj-difference/): STLは形だけ、3MFは色や設定まで1つに。OBJは色を別ファイルで持つ。保存は3MF、渡すときはSTLも添えると確実。

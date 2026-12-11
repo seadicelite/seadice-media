@@ -204,6 +204,9 @@
      "layer-height-guide",
      "infill-walls-strength",
      "3d-print-strength-orientation"
+    ],
+    "fix": [
+     "fix-broken-3d-model"
     ]
    }
   },
