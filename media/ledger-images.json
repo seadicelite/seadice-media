@@ -2862,5 +2862,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DSC_6154_Colorful_smiling_flower_toys_glow_inside_clear_balloons_at_a_festive_night_market.jpg/500px-DSC_6154_Colorful_smiling_flower_toys_glow_inside_clear_balloons_at_a_festive_night_market.jpg",
   "og": "https://ledger.seadice.win/img/oshikatsu-spending-self-check-og.jpg",
   "local": true
+ },
+ "cart-abandonment-self-check": {
+  "file": "File:DZ6 2587 Shopping carts lined up outside a supermarket at night ready for the next days customers.jpg",
+  "src": "/img/cart-abandonment-self-check.webp",
+  "src640": "/img/cart-abandonment-self-check-sm.webp",
+  "w": 960,
+  "h": 639,
+  "alt": "並んだショッピングカート",
+  "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DZ6_2587_Shopping_carts_lined_up_outside_a_supermarket_at_night_ready_for_the_next_days_customers.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/DZ6_2587_Shopping_carts_lined_up_outside_a_supermarket_at_night_ready_for_the_next_days_customers.jpg/960px-DZ6_2587_Shopping_carts_lined_up_outside_a_supermarket_at_night_ready_for_the_next_days_customers.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/DZ6_2587_Shopping_carts_lined_up_outside_a_supermarket_at_night_ready_for_the_next_days_customers.jpg/500px-DZ6_2587_Shopping_carts_lined_up_outside_a_supermarket_at_night_ready_for_the_next_days_customers.jpg",
+  "og": "https://ledger.seadice.win/img/cart-abandonment-self-check-og.jpg",
+  "local": true
  }
 }

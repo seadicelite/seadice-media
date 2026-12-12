@@ -41,7 +41,8 @@
      "payday-spending-spike"
     ],
     "notice": [
-     "impulse-buying-self-check"
+     "impulse-buying-self-check",
+     "cart-abandonment-self-check"
     ],
     "fix": [
      "online-impulse-buying-tips"

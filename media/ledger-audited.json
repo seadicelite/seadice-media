@@ -601,5 +601,9 @@
  {
   "slug": "cashless-weekly-spending-log",
   "date": "2026-12-01"
+ },
+ {
+  "slug": "cart-abandonment-self-check",
+  "date": "2026-12-12"
  }
 ]
