@@ -563,6 +563,15 @@
   ]
  },
  {
+  "id": "detarame-bullshit",
+  "term": "でたらめ（バルシット）",
+  "en": "Bullshit (Frankfurt)",
+  "def": "フランクファートが「ウンコな議論」で論じた概念です。嘘をつく人は真実を知っていてそれを隠しますが、でたらめを言う人は真実かどうかに関心がなく、ただ印象を作ろうとします。フランクファートは、こちらのほうが真実にとって厄介だとしました。",
+  "slugs": [
+   "frankfurt-on-bullshit"
+  ]
+ },
+ {
   "id": "toujin",
   "term": "蕩尽",
   "en": "Expenditure (dépense)",

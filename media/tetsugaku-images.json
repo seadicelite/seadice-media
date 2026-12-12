@@ -1564,5 +1564,22 @@
   "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Kakamigahara_City_Central_Library_bookshelves_ac_%284%29.jpg/500px-Kakamigahara_City_Central_Library_bookshelves_ac_%284%29.jpg",
   "og": "https://tetsugaku.seadice.win/img/wittgenstein-tractatus-silence-og.jpg",
   "local": true
+ },
+ "frankfurt-on-bullshit": {
+  "file": "File:Hot air balloon and moon.jpg",
+  "src": "/img/frankfurt-on-bullshit.webp",
+  "src640": "/img/frankfurt-on-bullshit-sm.webp",
+  "w": 960,
+  "h": 752,
+  "alt": "青空に浮かぶカラフルな熱気球と月",
+  "artist": "Tomascastelazo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_and_moon.jpg",
+  "source_label": "Wikimedia Commons",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Hot_air_balloon_and_moon.jpg/960px-Hot_air_balloon_and_moon.jpg",
+  "remote640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Hot_air_balloon_and_moon.jpg/500px-Hot_air_balloon_and_moon.jpg",
+  "og": "https://tetsugaku.seadice.win/img/frankfurt-on-bullshit-og.jpg",
+  "local": true
  }
 }
